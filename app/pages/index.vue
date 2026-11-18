@@ -15,14 +15,6 @@ const jsonLdWebSite = {
   name: 'Sukuro',
   url: SITE_URL,
   description: 'Master Japanese vocabulary, kanji, and grammar with Sukuro.',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: `${SITE_URL}/about`,
-    },
-    'query-input': 'required name=search_term_string',
-  },
 }
 
 const jsonLdApp = {
@@ -31,10 +23,10 @@ const jsonLdApp = {
   name: 'Sukuro',
   url: SITE_URL,
   description: 'Master Japanese vocabulary, kanji, and grammar with Sukuro.',
-  image: `${SITE_URL}/og-image.png`,
+  image: `${SITE_URL}/app_icon.png`,
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'ANDROID, IOS',
-  inLanguage: ['en', 'ja', 'zh', 'es', 'fr', 'vi', 'tl', 'ko', 'ru'],
+  inLanguage: ['en', 'ja', 'zh', 'es', 'fr', 'vi', 'tl', 'ko', 'ru', 'hi', 'de'],
   offers: {
     '@type': 'Offer',
     price: '0',

@@ -25,18 +25,18 @@ useHead(() => ({
 useSeoMeta({
   ogTitle: 'Sukuro - Learn Japanese',
   ogDescription: 'Master Japanese vocabulary, kanji, and grammar with Sukuro.',
-  ogImage: `${SITE_URL}/og-image.png`,
+  ogImage: `${SITE_URL}/app_icon.png`,
   ogImageAlt: 'Sukuro — Learn Japanese App',
-  ogImageWidth: 1200,
-  ogImageHeight: 630,
+  ogImageWidth: 512,
+  ogImageHeight: 512,
   ogType: 'website',
   ogSiteName: 'Sukuro',
   ogUrl: computed(() => `${SITE_URL}${route.path}`),
-  twitterCard: 'summary_large_image',
+  twitterCard: 'summary',
   twitterSite: '@sukuroapp',
   twitterTitle: 'Sukuro - Learn Japanese',
   twitterDescription: 'Master Japanese vocabulary, kanji, and grammar with Sukuro.',
-  twitterImage: `${SITE_URL}/og-image.png`,
+  twitterImage: `${SITE_URL}/app_icon.png`,
 })
 </script>
 
