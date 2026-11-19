@@ -24,38 +24,62 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "lastUpdated": "Última actualización: 14 de mayo de 2026",
+    "lastUpdated": "Última actualización: 19 de noviembre de 2026",
     "intro": {
       "title": "1. Introducción",
-      "text": "Bienvenido/a a Sukuro. Tu privacidad nos importa. Esta política explica qué datos gestiona la aplicación y cómo los usamos. Sukuro no requiere que crees una cuenta. La app es gratuita y se financia con publicidad: los anuncios son gestionados por Google AdMob, que puede recopilar ciertos identificadores del dispositivo tal como se describe a continuación."
+      "text": "Esta política describe cómo Sukuro — la aplicación móvil y el sitio sukuro-app.com — trata la información. El responsable del tratamiento es Florian Budniewski, desarrollador independiente. Sukuro no pide crear una cuenta. La aplicación es gratuita y se financia con publicidad."
     },
     "data": {
-      "title": "2. Datos que recopilamos",
-      "text": "Sukuro no recopila información personal como tu nombre, dirección de correo electrónico o credenciales de cuenta. Los datos generados por la aplicación son:",
-      "local": "Preferencias y progreso de aprendizaje (favoritos, filtros, créditos de IA, configuración de idioma): almacenados exclusivamente en tu dispositivo mediante almacenamiento local y nunca transmitidos a nuestros servidores.",
-      "technical": "Informes de fallos y estadísticas de uso anónimas: pueden ser recopilados por las plataformas Google Play Store o Apple App Store según sus respectivas políticas de privacidad.",
-      "ads": "Datos publicitarios: Google AdMob puede recopilar tu identificador publicitario (IDFA en iOS / GAID en Android), información del dispositivo, ubicación aproximada (a través de la dirección IP) y datos de interacción con los anuncios (impresiones, clics) para mostrar y medir la publicidad. En iOS, se te pedirá tu consentimiento a través de un diálogo de App Tracking Transparency (ATT) antes de que comience cualquier seguimiento."
+      "title": "2. Datos que tratamos",
+      "text": "Sukuro no pide tu nombre, tu correo electrónico ni credenciales de cuenta. La información afectada es:",
+      "local": "Preferencias y progreso de aprendizaje (favoritos, filtros, créditos de IA, idioma, visualización y las tarjetas que has denunciado): permanecen en tu dispositivo. No se envían a nuestros servidores como un perfil.",
+      "reports": "Contadores de contenido: cuando se muestra una tarjeta, la aplicación envía su identificador para contar las apariciones. Cuando denuncias una tarjeta, la aplicación envía su identificador y las categorías de motivo elegidas, para aumentar un contador de esa tarjeta. Estos envíos no incluyen tu nombre, una cuenta ni un identificador de dispositivo que conservemos.",
+      "technical": "Datos técnicos: Google Play o la App Store pueden recoger informes de fallos y estadísticas de uso básicas según sus propias políticas. Sukuro no utiliza un servicio de analítica propio.",
+      "ads": "Publicidad: Google AdMob puede tratar tu identificador publicitario (IDFA en iOS, ID de publicidad en Android), información del dispositivo, la dirección IP (ubicación aproximada y prevención del fraude) y las interacciones con los anuncios (impresiones y clics). En el Espacio Económico Europeo y el Reino Unido se muestra un formulario de consentimiento antes de los anuncios. Si rechazas el consentimiento cuando es necesario, los anuncios no se cargan. En iOS, el aviso de App Tracking Transparency solo aparece si ese consentimiento permite el seguimiento. Puedes cambiar esta elección más tarde en los ajustes de la aplicación, cuando se muestre la entrada de opciones de privacidad.",
+      "website": "Sitio web: sukuro-app.com guarda una cookie llamada sukuro_locale para recordar el idioma. No se usa para publicidad ni para analítica. El sitio no utiliza una herramienta de seguimiento o de analítica."
     },
     "ai": {
-      "title": "3. Uso de inteligencia artificial (IA)",
-      "text": "Sukuro utiliza Google Gemini (Google Generative AI) para generar contenido educativo, como explicaciones y frases de ejemplo.",
-      "point1": "Cuando solicitas una explicación de IA, el texto de la tarjeta correspondiente se envía a los servidores de Google para su procesamiento. No se incluye información personal en estas solicitudes.",
-      "point2": "Según los términos estándar de uso de la API de Google, estos datos no se utilizan para entrenar sus modelos y se procesan únicamente para generar la respuesta inmediata mostrada en la aplicación."
+      "title": "3. Inteligencia artificial",
+      "text": "Cuando pides una explicación, Sukuro envía el texto de la tarjeta correspondiente — y, en una explicación de cuestionario, el texto construido a partir de esa tarjeta — a Google Gemini a través de nuestro servidor. El envío sirve para generar la explicación que se muestra en la aplicación.",
+      "point1": "Estas solicitudes no incluyen tu nombre, tu correo ni una cuenta. Contienen el contenido didáctico necesario, como la palabra, la lectura, la traducción o el ejemplo de la tarjeta.",
+      "point2": "Google trata ese contenido para producir la respuesta. Que Google lo use para mejorar sus modelos depende de las condiciones vigentes de la API de Gemini. Sukuro no conserva un historial de tus preguntas ni entrena un modelo con ese contenido."
+    },
+    "legal": {
+      "title": "4. Finalidades y bases jurídicas",
+      "text": "Cuando se aplica el RGPD o el RGPD del Reino Unido:",
+      "point1": "Ofrecer la aplicación y la explicación de IA que solicitas es necesario para prestar el servicio.",
+      "point2": "Los contadores de apariciones y de denuncias se basan en nuestro interés legítimo de corregir y seguir las tarjetas. El dato almacenado es un contador vinculado a la tarjeta, no un perfil tuyo.",
+      "point3": "La publicidad personalizada y el seguimiento se basan en tu consentimiento, recogido mediante el formulario de Google y, en iOS, mediante App Tracking Transparency. Puedes retirar ese consentimiento desde las opciones de privacidad de la aplicación, cuando se muestren.",
+      "point4": "La cookie de idioma se basa en nuestro interés legítimo de mostrar el sitio en el idioma elegido."
     },
     "sharing": {
-      "title": "4. Servicios de terceros",
-      "text": "No vendemos, intercambiamos ni compartimos datos personales. Los servicios de terceros utilizados por Sukuro son:",
-      "google": "API de Google Gemini: se utiliza para generar explicaciones con IA. El texto de la tarjeta correspondiente se envía a los servidores de Google para su procesamiento. No se incluye información personal. Consulte la Política de privacidad de Google para más detalles.",
-      "admob": "Google AdMob: se utiliza para mostrar anuncios. AdMob puede recopilar identificadores publicitarios, información del dispositivo, ubicación aproximada (vía IP) y datos de interacción con los anuncios. En iOS, se solicita tu consentimiento a través de un aviso de App Tracking Transparency (ATT) antes de iniciar el seguimiento. Consulte la Política de privacidad de Google para más detalles.",
-      "note": "No se utilizan otros servicios de análisis o seguimiento de terceros."
+      "title": "5. Destinatarios y transferencias",
+      "text": "No vendemos datos personales. Los servicios que pueden recibir datos son:",
+      "google": "Google Gemini (Google LLC y sus filiales): recibe el texto de la tarjeta necesario para la explicación. Consulta la política de privacidad de Google.",
+      "admob": "Google AdMob (Google LLC): recibe identificadores publicitarios, datos del dispositivo y de la IP, e interacciones con los anuncios, según tus elecciones de consentimiento. Consulta la política de privacidad de Google.",
+      "supabase": "Supabase: aloja la base que contiene las tarjetas y los contadores anónimos, y retransmite las solicitudes de IA. Los registros de conexión pueden incluir brevemente una dirección IP, como en cualquier servidor. No usamos esos registros para identificarte.",
+      "note": "Sukuro no utiliza ningún otro SDK de analítica, publicidad o seguimiento.",
+      "transfers": "Google y Supabase pueden tratar datos fuera de tu país, incluso en Estados Unidos. Cuando el RGPD lo exige, esas transferencias se apoyan en las garantías del proveedor, en particular las cláusulas contractuales tipo de la Comisión Europea."
     },
     "storage": {
-      "title": "5. Almacenamiento y eliminación de datos",
-      "text": "Tus preferencias y progreso de aprendizaje se almacenan localmente en tu dispositivo. Nuestro servidor solo almacena datos anónimos y no identificables (estadísticas agregadas de tarjetas y reportes de contenido) que no pueden vincularse a ningún usuario. No se almacena ninguna información personal en el servidor. Para eliminar todos los datos locales de la aplicación, simplemente desinstala Sukuro de tu dispositivo."
+      "title": "6. Conservación",
+      "text": "Los datos de aprendizaje permanecen en el dispositivo hasta que borras los datos de la aplicación o la desinstalas. Los contadores siguen vinculados a la tarjeta mientras sean útiles para el contenido. Sukuro no conserva el historial de las preguntas enviadas a la IA. Las elecciones publicitarias permanecen en el dispositivo, en las herramientas de consentimiento de Google, hasta que las cambies. La cookie de idioma dura como máximo un año."
+    },
+    "rights": {
+      "title": "7. Tus derechos",
+      "text": "Si estás en el Espacio Económico Europeo, el Reino Unido o un país con derechos similares, puedes solicitar el acceso, la rectificación o la supresión de los datos personales que tengamos sobre ti, oponerte a determinados tratamientos o pedir su limitación, y retirar el consentimiento publicitario sin afectar a los tratamientos ya realizados. Sukuro no tiene cuentas: la mayoría de los datos están en tu dispositivo. Desinstalar la aplicación los borra, y las opciones de privacidad de la aplicación permiten cambiar el consentimiento publicitario cuando se muestran. También puedes reclamar ante la autoridad de protección de datos de tu país. Para ejercer un derecho, escríbenos. Como no almacenamos una identidad, podemos necesitar detalles para localizar un dato."
+    },
+    "children": {
+      "title": "8. Menores",
+      "text": "Sukuro es una aplicación de público general para aprender japonés. No está dirigida a menores de 16 años y no recopilamos a sabiendas datos personales de ellos. Si crees que un menor nos ha enviado datos personales, contáctanos: los eliminaremos si los tenemos."
+    },
+    "changes": {
+      "title": "9. Cambios",
+      "text": "Podemos actualizar esta política cuando cambien la aplicación o el sitio. La fecha de la parte superior de la página es la de la versión vigente. Esa versión se aplica a los tratamientos realizados después de su publicación."
     },
     "contact": {
-      "title": "6. Contacto",
-      "text": "Si tiene preguntas sobre esta política de privacidad, contáctenos en:",
+      "title": "10. Contacto",
+      "text": "Para una pregunta sobre esta política o una solicitud sobre tus datos:",
       "name": "Florian Budniewski",
       "email": "Correo electrónico: {email}"
     }

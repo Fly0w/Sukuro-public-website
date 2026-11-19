@@ -12,13 +12,11 @@ useSeoMeta({
 <template>
   <div class="container mx-auto px-4 md:px-6 py-12 md:py-16 max-w-3xl">
 
-    <!-- En-tête -->
     <div class="animate-fade-up mb-12">
       <h1 class="text-3xl font-bold tracking-tight mb-2">{{ t('privacy.title') }}</h1>
       <p class="text-sm text-muted-foreground">{{ t('privacy.lastUpdated') }}</p>
     </div>
 
-    <!-- Sections -->
     <div class="animate-fade-up animation-delay-100 space-y-10">
 
       <section>
@@ -39,8 +37,10 @@ useSeoMeta({
         </p>
         <ul class="list-disc list-outside ml-5 space-y-2 marker:text-primary/50">
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.local') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.reports') }}</li>
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.technical') }}</li>
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.ads') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.website') }}</li>
         </ul>
       </section>
 
@@ -59,6 +59,21 @@ useSeoMeta({
 
       <section>
         <h2 class="text-base font-semibold text-foreground mb-3 pb-2 border-b border-border/60">
+          {{ t('privacy.legal.title') }}
+        </h2>
+        <p class="text-[15px] text-muted-foreground leading-relaxed mb-3">
+          {{ t('privacy.legal.text') }}
+        </p>
+        <ul class="list-disc list-outside ml-5 space-y-2 marker:text-primary/50">
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.legal.point1') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.legal.point2') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.legal.point3') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.legal.point4') }}</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-base font-semibold text-foreground mb-3 pb-2 border-b border-border/60">
           {{ t('privacy.sharing.title') }}
         </h2>
         <p class="text-[15px] text-muted-foreground leading-relaxed mb-3">
@@ -67,9 +82,13 @@ useSeoMeta({
         <ul class="list-disc list-outside ml-5 space-y-2 marker:text-primary/50">
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.sharing.google') }}</li>
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.sharing.admob') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.sharing.supabase') }}</li>
         </ul>
         <p class="text-[15px] text-muted-foreground leading-relaxed mt-3 italic">
           {{ t('privacy.sharing.note') }}
+        </p>
+        <p class="text-[15px] text-muted-foreground leading-relaxed mt-3">
+          {{ t('privacy.sharing.transfers') }}
         </p>
       </section>
 
@@ -82,7 +101,33 @@ useSeoMeta({
         </p>
       </section>
 
-      <!-- Contact — mis en valeur avec une card -->
+      <section>
+        <h2 class="text-base font-semibold text-foreground mb-3 pb-2 border-b border-border/60">
+          {{ t('privacy.rights.title') }}
+        </h2>
+        <p class="text-[15px] text-muted-foreground leading-relaxed">
+          {{ t('privacy.rights.text') }}
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-base font-semibold text-foreground mb-3 pb-2 border-b border-border/60">
+          {{ t('privacy.children.title') }}
+        </h2>
+        <p class="text-[15px] text-muted-foreground leading-relaxed">
+          {{ t('privacy.children.text') }}
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-base font-semibold text-foreground mb-3 pb-2 border-b border-border/60">
+          {{ t('privacy.changes.title') }}
+        </h2>
+        <p class="text-[15px] text-muted-foreground leading-relaxed">
+          {{ t('privacy.changes.text') }}
+        </p>
+      </section>
+
       <section>
         <h2 class="text-base font-semibold text-foreground mb-4 pb-2 border-b border-border/60">
           {{ t('privacy.contact.title') }}

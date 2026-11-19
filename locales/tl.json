@@ -24,38 +24,62 @@
   },
   "privacy": {
     "title": "Patakaran sa Pagkapribado",
-    "lastUpdated": "Huling na-update: Mayo 14, 2026",
+    "lastUpdated": "Huling na-update: Nobyembre 19, 2026",
     "intro": {
       "title": "1. Panimula",
-      "text": "Maligayang pagdating sa Sukuro. Mahalaga sa amin ang iyong pagkapribado. Ipinaliwanag ng patakarang ito kung anong datos ang hinahawakan ng app at paano ito ginagamit. Hindi kailangang lumikha ng account sa Sukuro. Ang app ay libre at sinusuportahan ng mga advertisement: ang mga ad ay ibinibigay ng Google AdMob, na maaaring mangolekta ng ilang identifier ng device gaya ng inilarawan sa ibaba."
+      "text": "Inilalarawan ng patakarang ito kung paano pinangangasiwaan ng Sukuro — ang mobile app at ang website na sukuro-app.com — ang impormasyon. Ang controller ay si Florian Budniewski, isang independiyenteng developer. Hindi hinihiling ng Sukuro na gumawa ng account. Libre ang app at pinopondohan ng advertising."
     },
     "data": {
-      "title": "2. Data na kinokolekta namin",
-      "text": "Hindi kinokolekta ng Sukuro ang personal na impormasyon tulad ng iyong pangalan, email address, o mga kredensyal ng account. Ang data na nililikha ng app ay:",
-      "local": "Mga kagustuhan at progreso sa pag-aaral (mga paborito, filter, AI credits, mga setting ng wika): iniimbak lamang sa iyong device gamit ang local storage at hindi kailanman ipinapadala sa aming mga server.",
-      "technical": "Mga ulat ng pag-crash at anonymous na istatistika ng paggamit: maaaring kolektahin ng mga platapormang Google Play Store o Apple App Store alinsunod sa kani-kanilang mga patakaran sa pagkapribado.",
-      "ads": "Data ng advertising: Maaaring mangolekta ang Google AdMob ng iyong advertising identifier (IDFA sa iOS / GAID sa Android), impormasyon ng device, tinatayang lokasyon (sa pamamagitan ng IP address), at data ng pakikipag-ugnayan sa ad (mga impression, click) upang maghatid at masukat ng mga advertisement. Sa iOS, hihilingin ang iyong pahintulot sa pamamagitan ng App Tracking Transparency (ATT) na dialog bago magsimula ang anumang tracking."
+      "title": "2. Data na pinoproseso namin",
+      "text": "Hindi hinihingi ng Sukuro ang iyong pangalan, email address, o mga kredensyal ng account. Ang mga impormasyong kasangkot ay:",
+      "local": "Mga kagustuhan at progreso sa pag-aaral (mga paborito, filter, AI credit, wika, display, at mga card na iniulat mo): nananatili sa iyong device. Hindi ipinapadala ang mga ito sa aming server bilang isang profile.",
+      "reports": "Mga counter ng nilalaman: kapag ipinakita ang isang card, ipinapadala ng app ang identifier nito upang mabilang ang mga paglitaw. Kapag nag-ulat ka ng card, ipinapadala ng app ang identifier nito at ang mga kategorya ng dahilan na pinili mo, upang taasan ang counter sa card na iyon. Walang pangalan, account, o identifier ng device na iniimbak namin sa mga kahilingang ito.",
+      "technical": "Teknikal na data: maaaring mangolekta ang Google Play o ang App Store ng mga ulat ng pag-crash at pangunahing istatistika ng paggamit sa ilalim ng sarili nilang patakaran. Walang hiwalay na serbisyo ng analytics ang Sukuro.",
+      "ads": "Advertising: maaaring iproseso ng Google AdMob ang iyong advertising identifier (IDFA sa iOS, advertising ID sa Android), impormasyon ng device, IP address (tinatayang lokasyon at pag-iwas sa pandaraya), at mga interaksiyon sa ad (mga impression at click). Sa European Economic Area at sa United Kingdom, may form ng pahintulot bago ang mga ad. Kung tumanggi ka kung saan kailangan ang pahintulot, hindi niloload ang mga ad. Sa iOS, lumalabas ang prompt ng App Tracking Transparency kung pinapayagan ng pahintulot na iyon ang tracking. Maaari mong baguhin ang pagpiling ito sa mga setting ng app, kapag ipinapakita ang entry ng mga opsyon sa pagkapribado.",
+      "website": "Website: nag-iimbak ang sukuro-app.com ng cookie na pinangalang sukuro_locale upang tandaan ang wika. Hindi ito ginagamit para sa advertising o analytics. Walang tracking o analytics tool ang site."
     },
     "ai": {
-      "title": "3. Paggamit ng Artificial Intelligence (AI)",
-      "text": "Gumagamit ang Sukuro ng Google Gemini (Google Generative AI) upang makabuo ng educational content tulad ng mga paliwanag at halimbawang pangungusap.",
-      "point1": "Kapag humiling ka ng paliwanag mula sa AI, ang teksto ng nauugnay na flashcard ay ipinapadala sa mga server ng Google para iproseso. Walang personal na impormasyon na kasama sa mga kahilingang ito.",
-      "point2": "Ayon sa pamantayang mga tuntunin ng paggamit ng API ng Google, ang data na ito ay hindi ginagamit upang sanayin ang kanilang mga modelo at ipinoproseso lamang upang makabuo ng agarang tugon na ipinapakita sa app."
+      "title": "3. Artificial intelligence",
+      "text": "Kapag humiling ka ng paliwanag, ipinapadala ng Sukuro ang teksto ng kaukulang card — at para sa paliwanag ng quiz, ang tekstong binuo mula sa card na iyon — sa Google Gemini sa pamamagitan ng aming server. Ginagamit ang kahilingan upang likhain ang paliwanag na ipinapakita sa app.",
+      "point1": "Walang pangalan, email, o account sa mga kahilingang ito. Naglalaman ang mga ito ng nilalamang pampag-aaral na kailangan para sumagot, gaya ng salita, pagbasa, salin, o halimbawa sa card.",
+      "point2": "Pinoproseso ng Google ang nilalamang ito upang gumawa ng tugon. Kung gagamitin ito ng Google upang pagbutihin ang mga modelo nito, nakasalalay iyon sa kasalukuyang mga tuntunin ng Gemini API. Hindi nag-iingat ang Sukuro ng kasaysayan ng iyong mga tanong at hindi nagsasanay ng modelo gamit ang nilalamang ito."
+    },
+    "legal": {
+      "title": "4. Mga layunin at legal na batayan",
+      "text": "Kung nalalapat ang GDPR o ang UK GDPR:",
+      "point1": "Ang pagbibigay ng app at ng paliwanag ng AI na hinihiling mo ay kailangan upang maisagawa ang serbisyo.",
+      "point2": "Ang mga counter ng paglitaw at ng ulat ay batay sa aming lehitimong interes na itama at subaybayan ang mga card. Ang nakaimbak na data ay counter sa card, hindi profile mo.",
+      "point3": "Ang personalized na advertising at tracking ay umaasa sa iyong pahintulot, na kinokolekta sa form ng Google at, sa iOS, sa App Tracking Transparency. Maaari mong bawiin ang pahintulot na iyon sa mga opsyon sa pagkapribado ng app kapag ipinapakita ang mga ito.",
+      "point4": "Ang cookie ng wika ay batay sa aming lehitimong interes na ipakita ang site sa piniling wika."
     },
     "sharing": {
-      "title": "4. Mga serbisyo ng third party",
-      "text": "Hindi kami nagbebenta, nagpapalitan, o nagbabahagi ng personal na data. Ang mga third-party na serbisyo na ginagamit ng Sukuro ay:",
-      "google": "Google Gemini API: Ginagamit upang makabuo ng mga paliwanag na pinapagana ng AI. Ang teksto ng nauugnay na flashcard ay ipinapadala sa mga server ng Google para iproseso. Walang personal na impormasyon na kasama. Tingnan ang Patakaran sa Pagkapribado ng Google para sa mga detalye.",
-      "admob": "Google AdMob: Ginagamit upang magpakita ng mga advertisement. Maaaring mangolekta ang AdMob ng mga advertising identifier, impormasyon ng device, tinatayang lokasyon (sa pamamagitan ng IP), at data ng pakikipag-ugnayan sa ad. Sa iOS, hihilingin ang iyong pahintulot sa pamamagitan ng App Tracking Transparency (ATT) prompt bago magsimula ang tracking. Tingnan ang Patakaran sa Pagkapribado ng Google para sa mga detalye.",
-      "note": "Walang iba pang third-party na analytics o tracking na serbisyo ang ginagamit."
+      "title": "5. Mga tatanggap at paglilipat",
+      "text": "Hindi kami nagbebenta ng personal na data. Ang mga serbisyong maaaring makatanggap ng data ay:",
+      "google": "Google Gemini (Google LLC at mga kaugnay nito): tumatanggap ng teksto ng card na kailangan para sa paliwanag. Tingnan ang patakaran sa pagkapribado ng Google.",
+      "admob": "Google AdMob (Google LLC): tumatanggap ng mga advertising identifier, data ng device at IP, at mga interaksiyon sa ad, ayon sa iyong mga pagpili ng pahintulot. Tingnan ang patakaran sa pagkapribado ng Google.",
+      "supabase": "Supabase: nagho-host ng database na may mga flashcard at anonymous na counter, at nagpapasa ng mga kahilingan sa AI. Maaaring may IP address sandali ang mga log ng koneksyon, gaya ng anumang server. Hindi namin ginagamit ang mga log na iyon upang kilalanin ka.",
+      "note": "Walang ibang analytics, advertising, o tracking SDK ang Sukuro.",
+      "transfers": "Maaaring iproseso ng Google at ng Supabase ang data sa labas ng iyong bansa, kasama ang Estados Unidos. Kung hinihingi ng GDPR, umaasa ang mga paglilipat na ito sa mga pananggalang ng provider, gaya ng mga standard contractual clause ng European Commission."
     },
     "storage": {
-      "title": "5. Pag-iimbak at pagtanggal ng data",
-      "text": "Ang iyong mga kagustuhan at progreso sa pag-aaral ay iniimbak nang lokal sa iyong device. Ang aming server ay nag-iimbak lamang ng anonymous, hindi makilalang data (pinagsama-samang istatistika ng flashcard at mga ulat sa nilalaman) na hindi maiugnay sa sinumang indibidwal. Walang personal na impormasyon ang nakaimbak sa server. Upang tanggalin ang lahat ng lokal na data ng app, i-uninstall lamang ang Sukuro mula sa iyong device."
+      "title": "6. Pagpapanatili",
+      "text": "Nananatili ang data ng pag-aaral sa device hanggang burahin mo ang data ng app o i-uninstall ang Sukuro. Nananatiling nakakabit ang mga counter sa card habang kapaki-pakinabang ang mga ito para sa nilalaman. Hindi nag-iingat ang Sukuro ng kasaysayan ng mga tanong na ipinadala sa AI. Ang mga pagpili sa ad ay iniingatan ng mga tool ng pahintulot ng Google sa device hanggang baguhin mo ang mga ito. Ang cookie ng wika ay tumatagal nang hanggang isang taon."
+    },
+    "rights": {
+      "title": "7. Mga karapatan mo",
+      "text": "Kung nasa European Economic Area ka, sa United Kingdom, o sa bansang may katulad na mga patakaran, maaari kang humiling ng access, pagwawasto, o pagbura ng personal na data na hawak namin tungkol sa iyo, tumutol o magpahiling ng paghihigpit sa ilang pagproseso, at bawiin ang pahintulot sa advertising nang hindi naaapektuhan ang nagawang pagproseso. Walang account ang Sukuro, kaya karamihan ng data ay nasa device mo: binubura ito ng pag-uninstall, at hinahayaan ka ng mga opsyon sa pagkapribado sa app na baguhin ang pahintulot sa ad kapag ipinapakita ang mga ito. Maaari ka ring magsampa ng reklamo sa awtoridad sa proteksyon ng data ng iyong bansa. Upang gamitin ang isang karapatan, mag-email sa amin. Dahil hindi kami nag-iimbak ng pagkakakilanlan, maaaring kailanganin ang sapat na detalye upang mahanap ang data."
+    },
+    "children": {
+      "title": "8. Mga bata",
+      "text": "Ang Sukuro ay app para sa pangkalahatang madla na nag-aaral ng Japanese. Hindi ito nakatuon sa mga batang wala pang 16, at hindi kami sinasadyang nangongolekta ng personal na data mula sa kanila. Kung naniniwala kang nagpadala ang isang bata ng personal na data sa amin, makipag-ugnayan: buburahin namin ito kung hawak namin."
+    },
+    "changes": {
+      "title": "9. Mga pagbabago",
+      "text": "Maaari naming i-update ang patakarang ito kapag nagbago ang app o ang site. Ang petsa sa itaas ng pahina ay ang petsa ng kasalukuyang bersyon. Nalalapat ang bersyong iyon sa pagprosesong nangyayari pagkatapos itong mailathala."
     },
     "contact": {
-      "title": "6. Makipag-ugnayan",
-      "text": "Kung mayroon kang mga tanong tungkol sa patakaran sa pagkapribado na ito, mangyaring makipag-ugnayan sa amin sa:",
+      "title": "10. Makipag-ugnayan",
+      "text": "Para sa tanong tungkol sa patakarang ito, o sa kahilingan tungkol sa iyong data:",
       "name": "Florian Budniewski",
       "email": "Email: {email}"
     }
