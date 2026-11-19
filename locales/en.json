@@ -319,7 +319,7 @@
       "local": "Learning preferences and progress (favorites, filters, AI credits, language and display settings, and which cards you have reported): kept on your device. They are not sent to our servers as a profile.",
       "reports": "Content counters: when a card is shown, the app sends its identifier so we can count appearances. When you report a card, the app sends its identifier and the reason categories you selected, so we can increase a counter on that card. These requests do not include your name, an account, or a device identifier that we store.",
       "technical": "Technical data: Google Play or the App Store may collect crash reports and basic usage statistics under their own privacy policies. Sukuro does not use a separate analytics service.",
-      "ads": "Advertising: Google AdMob may process your advertising identifier (IDFA on iOS, advertising ID on Android), device information, IP address (used for coarse location and fraud prevention), and ad interactions (impressions and clicks). In the European Economic Area and the United Kingdom, a consent form is shown before ads. If you refuse where consent is required, ads are not loaded. On iOS, the App Tracking Transparency prompt appears only if that consent allows tracking. You can change this choice later in the app settings, when the privacy options entry is shown.",
+      "ads": "Advertising: Google AdMob may process your advertising identifier (IDFA on iOS, advertising ID on Android), device information, IP address (used for coarse location and fraud prevention), and ad interactions (impressions and clicks). In the European Economic Area and the United Kingdom, a consent form is shown before ads. If you refuse where consent is required, ads are not loaded. On iOS, the App Tracking Transparency prompt appears only if that consent allows tracking. In applicable US states, the message is not shown at launch: Privacy choices in the app settings let you opt out of personalized ads, and ads keep loading. You can change these choices later in the app settings, when the privacy options entry is shown.",
       "website": "Website: sukuro-app.com stores a cookie named sukuro_locale to remember your language. It is not used for advertising or analytics. The site does not use a tracking or analytics tool."
     },
     "ai": {
@@ -333,7 +333,7 @@
       "text": "Where the GDPR or the UK GDPR applies:",
       "point1": "Providing the app and the AI explanation you request is necessary to perform the service.",
       "point2": "Appearance and report counters are based on our legitimate interest in correcting and monitoring flashcards. The stored data is a counter on the card, not a profile of you.",
-      "point3": "Personalized advertising and tracking rely on your consent, collected through Google's consent form and, on iOS, App Tracking Transparency. You can withdraw that consent from the app's privacy options when they are shown.",
+      "point3": "Personalized advertising and tracking rely on your consent, collected through Google's consent form and, on iOS, App Tracking Transparency. In applicable US states, the same privacy choices let you opt out of ad personalization. You can change these choices from the app's privacy options when they are shown.",
       "point4": "The language cookie is based on our legitimate interest in showing the site in the language you chose."
     },
     "sharing": {

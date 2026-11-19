@@ -35,7 +35,7 @@
       "local": "Tùy chọn và tiến trình học (mục yêu thích, bộ lọc, tín dụng AI, ngôn ngữ, cách hiển thị và các thẻ bạn đã báo cáo): nằm trên thiết bị của bạn. Chúng không được gửi tới máy chủ của chúng tôi như một hồ sơ.",
       "reports": "Bộ đếm nội dung: khi một thẻ được hiển thị, ứng dụng gửi mã định danh của thẻ để đếm số lần xuất hiện. Khi bạn báo cáo một thẻ, ứng dụng gửi mã định danh và các nhóm lý do đã chọn, để tăng bộ đếm trên thẻ đó. Các yêu cầu này không gồm tên, tài khoản, hay mã định danh thiết bị mà chúng tôi lưu.",
       "technical": "Dữ liệu kỹ thuật: Google Play hoặc App Store có thể thu thập báo cáo sự cố và thống kê sử dụng cơ bản theo chính sách của họ. Sukuro không dùng dịch vụ phân tích riêng.",
-      "ads": "Quảng cáo: Google AdMob có thể xử lý mã định danh quảng cáo (IDFA trên iOS, ID quảng cáo trên Android), thông tin thiết bị, địa chỉ IP (vị trí gần đúng và chống gian lận) cùng tương tác với quảng cáo (lượt hiển thị, lượt nhấp). Tại Khu vực Kinh tế Châu Âu và Vương quốc Anh, một biểu mẫu đồng ý hiện ra trước quảng cáo. Nếu bạn từ chối khi cần có sự đồng ý, quảng cáo không được tải. Trên iOS, hộp thoại App Tracking Transparency chỉ hiện nếu sự đồng ý đó cho phép theo dõi. Bạn có thể đổi lựa chọn này sau trong phần cài đặt ứng dụng, khi mục tùy chọn quyền riêng tư được hiển thị.",
+      "ads": "Quảng cáo: Google AdMob có thể xử lý mã định danh quảng cáo (IDFA trên iOS, ID quảng cáo trên Android), thông tin thiết bị, địa chỉ IP (vị trí gần đúng và chống gian lận) cùng tương tác với quảng cáo (lượt hiển thị, lượt nhấp). Tại Khu vực Kinh tế Châu Âu và Vương quốc Anh, một biểu mẫu đồng ý hiện ra trước quảng cáo. Nếu bạn từ chối khi cần có sự đồng ý, quảng cáo không được tải. Trên iOS, hộp thoại App Tracking Transparency chỉ hiện nếu sự đồng ý đó cho phép theo dõi. Tại các tiểu bang Hoa Kỳ áp dụng, thông báo không hiện lúc mở ứng dụng: mục Tùy chọn quyền riêng tư trong phần cài đặt cho phép từ chối quảng cáo được cá nhân hóa, và quảng cáo vẫn được tải. Bạn có thể đổi các lựa chọn này sau trong phần cài đặt ứng dụng, khi mục tùy chọn quyền riêng tư được hiển thị.",
       "website": "Trang web: sukuro-app.com lưu một cookie tên sukuro_locale để nhớ ngôn ngữ. Cookie này không dùng cho quảng cáo hay phân tích. Trang không dùng công cụ theo dõi hoặc phân tích."
     },
     "ai": {
@@ -49,7 +49,7 @@
       "text": "Khi GDPR hoặc GDPR của Vương quốc Anh được áp dụng:",
       "point1": "Việc cung cấp ứng dụng và lời giải thích AI mà bạn yêu cầu là cần thiết để thực hiện dịch vụ.",
       "point2": "Bộ đếm lượt xuất hiện và báo cáo dựa trên lợi ích chính đáng của chúng tôi trong việc sửa và theo dõi thẻ. Dữ liệu được lưu là bộ đếm gắn với thẻ, không phải hồ sơ của bạn.",
-      "point3": "Quảng cáo được cá nhân hóa và việc theo dõi dựa trên sự đồng ý của bạn, thu qua biểu mẫu của Google và trên iOS qua App Tracking Transparency. Bạn có thể rút sự đồng ý đó trong tùy chọn quyền riêng tư của ứng dụng khi chúng được hiển thị.",
+      "point3": "Quảng cáo được cá nhân hóa và việc theo dõi dựa trên sự đồng ý của bạn, thu qua biểu mẫu của Google và trên iOS qua App Tracking Transparency. Tại các tiểu bang Hoa Kỳ áp dụng, cùng các tùy chọn đó cho phép từ chối cá nhân hóa quảng cáo. Bạn có thể đổi các lựa chọn này trong tùy chọn quyền riêng tư của ứng dụng khi chúng được hiển thị.",
       "point4": "Cookie ngôn ngữ dựa trên lợi ích chính đáng của chúng tôi trong việc hiển thị trang bằng ngôn ngữ đã chọn."
     },
     "sharing": {
