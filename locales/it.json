@@ -1,0 +1,391 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Scopri Sukuro",
+    "privacy": "Informativa sulla privacy",
+    "support": "Assistenza"
+  },
+  "landing": {
+    "hero": {
+      "title": "Impara il giapponese con Sukuro",
+      "subtitle": "Padroneggia vocaboli, kanji e grammatica con le nostre flashcard intelligenti e le spiegazioni dell'IA.",
+      "getApp": "Scarica l'app"
+    },
+    "creator": {
+      "title": "Due parole dal creatore",
+      "role": "Creatore di Sukuro",
+      "message": "Il giapponese è una lingua fatta di sfumature, spesso difficile da padroneggiare se non si è cresciuti in Giappone. Tra una grammatica complessa e kanji con più letture, la frustrazione può arrivare in fretta.\n\nSukuro cambia le regole del gioco. Grazie alla sua IA, l'app decifra i termini più legati al contesto e rende il tuo percorso di apprendimento più chiaro e semplice.\n\nSei in treno? In pausa caffè? Trasforma ogni momento libero in un passo avanti con le nostre flashcard intelligenti."
+    }
+  },
+  "about": {
+    "seoDescription": "Scopri come Sukuro ti aiuta a padroneggiare vocaboli, kanji e grammatica giapponesi con flashcard intelligenti e spiegazioni basate sull'IA.",
+    "hero": {
+      "eyebrow": "Scopri Sukuro",
+      "titleBefore": "Il tuo compagno intelligente per",
+      "titleHighlight": "imparare il giapponese",
+      "subtitle": "Sukuro unisce flashcard JLPT, studio strutturato dei kanji, strutture grammaticali e spiegazioni basate sull'IA, tutto in un'unica app mirata."
+    },
+    "pillars": {
+      "vocabulary": {
+        "title": "Vocabolario",
+        "desc": "Flashcard con letture, significati ed esempi"
+      },
+      "kanji": {
+        "title": "Kanji",
+        "desc": "Letture, significati e numero di tratti"
+      },
+      "grammar": {
+        "title": "Grammatica",
+        "desc": "Lezioni basate su strutture, con esempi"
+      }
+    },
+    "vocab": {
+      "eyebrow": "Vocabolario",
+      "title": "Arricchisci il tuo vocabolario",
+      "levelLabel": "Scegli il livello JLPT per gli esempi di vocabolario:",
+      "description": "Impara nuove parole con la lettura in hiragana, il romaji e il significato. Ogni carta include una frase di esempio, così vedi la parola nel suo contesto.",
+      "water": {
+        "meaning": "Acqua",
+        "exampleMeaning": "bere acqua"
+      },
+      "eat": {
+        "meaning": "Mangiare",
+        "exampleMeaning": "fare colazione"
+      },
+      "school": {
+        "meaning": "Scuola",
+        "exampleMeaning": "andare a scuola"
+      },
+      "friend": {
+        "meaning": "Amico",
+        "exampleMeaning": "giocare con un amico"
+      }
+    },
+    "kanji": {
+      "eyebrow": "Kanji",
+      "title": "Padroneggia i caratteri",
+      "levelLabel": "Scegli il livello JLPT per gli esempi di kanji:",
+      "description": "Ogni kanji è presentato con il suo on'yomi (lettura cinese), il kun'yomi (lettura giapponese), il significato principale e il livello JLPT: tutto quello che ti serve a colpo d'occhio.",
+      "onLabel": "On:",
+      "kunLabel": "Kun:",
+      "sun": { "meaning": "Sole · Giorno" },
+      "moon": { "meaning": "Luna · Mese" },
+      "mountain": { "meaning": "Montagna" },
+      "river": { "meaning": "Fiume" },
+      "person": { "meaning": "Persona" }
+    },
+    "grammar": {
+      "eyebrow": "Grammatica",
+      "title": "Impara le strutture della frase",
+      "levelLabel": "Scegli il livello JLPT per gli esempi di grammatica:",
+      "description": "In Sukuro la grammatica si impara attraverso strutture pratiche. Ogni lezione mostra la costruzione, ne spiega l'uso e propone una frase di esempio autentica con la traduzione.",
+      "p1": {
+        "label": "Affermazione di base",
+        "explanation": "Enuncia un fatto o descrive qualcosa. È la struttura di frase più fondamentale del giapponese.",
+        "translation": "Questo è un libro."
+      },
+      "p2": {
+        "label": "Azione in corso",
+        "explanation": "Esprime un'azione in svolgimento o uno stato che continua nel momento in cui si parla.",
+        "translation": "Sto studiando giapponese."
+      },
+      "p3": {
+        "label": "Esprimere i gusti",
+        "explanation": "Si usa per dire che qualcosa o qualcuno ti piace o ti è caro.",
+        "translation": "Mi piace il giapponese."
+      }
+    },
+    "kana": {
+      "eyebrow": "Kana",
+      "title": "Impara hiragana e katakana",
+      "description": "Sukuro ti aiuta anche a costruire solide basi di lettura con entrambi i sillabari giapponesi.",
+      "hiragana": {
+        "title": "Hiragana",
+        "description": "Si usa per le parole di origine giapponese e le terminazioni grammaticali."
+      },
+      "katakana": {
+        "title": "Katakana",
+        "description": "Si usa soprattutto per parole straniere, nomi ed enfasi."
+      }
+    },
+    "jlpt": {
+      "eyebrow": "JLPT",
+      "title": "Scegli il tuo livello JLPT preferito",
+      "description": "Puoi concentrare lo studio sul livello JLPT che corrisponde al tuo obiettivo, da principiante ad avanzato.",
+      "selectLabel": "Seleziona il livello che preferisci:",
+      "favoriteLabel": "Livello selezionato",
+      "levels": {
+        "n5": {
+          "label": "Principiante",
+          "focus": "Le basi del giapponese di tutti i giorni",
+          "description": "Si concentra sul vocabolario di base, sui kanji essenziali e su semplici strutture di frase per la conversazione quotidiana."
+        },
+        "n4": {
+          "label": "Elementare",
+          "focus": "Ampliare la comunicazione pratica",
+          "description": "Introduce più grammatica e vocaboli per capire situazioni comuni e brevi brani."
+        },
+        "n3": {
+          "label": "Intermedio",
+          "focus": "Il ponte verso la scioltezza nella vita reale",
+          "description": "Affronta una grammatica più ricca di sfumature e un vocabolario più ampio, usato nelle conversazioni reali e nei media."
+        },
+        "n2": {
+          "label": "Intermedio superiore",
+          "focus": "Comprensione elevata e precisione",
+          "description": "Punta a una comprensione avanzata di lettura e ascolto per notizie, contesti formali e argomenti complessi."
+        },
+        "n1": {
+          "label": "Avanzato",
+          "focus": "Comprensione quasi da madrelingua",
+          "description": "Mette l'accento sulla grammatica più sottile, sui temi astratti e su una comprensione di alto livello, vicina a quella di un madrelingua."
+        }
+      }
+    },
+    "examples": {
+      "vocab": {
+        "n5": {
+          "w1": { "meaning": "Acqua", "exampleMeaning": "bere acqua" },
+          "w2": { "meaning": "Mangiare", "exampleMeaning": "fare colazione" },
+          "w3": { "meaning": "Scuola", "exampleMeaning": "andare a scuola" },
+          "w4": { "meaning": "Amico", "exampleMeaning": "giocare con un amico" }
+        },
+        "n4": {
+          "w1": { "meaning": "Promessa", "exampleMeaning": "mantenere una promessa" },
+          "w2": { "meaning": "Esperienza", "exampleMeaning": "fare esperienza all'estero" },
+          "w3": { "meaning": "Ripasso", "exampleMeaning": "ripassare ogni giorno" },
+          "w4": { "meaning": "Hobby", "exampleMeaning": "il mio hobby è la fotografia" }
+        },
+        "n3": {
+          "w1": { "meaning": "Ambiente", "exampleMeaning": "riflettere sui problemi ambientali" },
+          "w2": { "meaning": "Conclusione", "exampleMeaning": "esporre prima la conclusione" },
+          "w3": { "meaning": "Realizzazione", "exampleMeaning": "realizzare un sogno" },
+          "w4": { "meaning": "Appropriato", "exampleMeaning": "scegliere un'espressione appropriata" }
+        },
+        "n2": {
+          "w1": { "meaning": "Problema / Compito", "exampleMeaning": "analizzare un problema" },
+          "w2": { "meaning": "Logica", "exampleMeaning": "spiegare in modo logico" },
+          "w3": { "meaning": "Fenomeno", "exampleMeaning": "studiare i fenomeni sociali" },
+          "w4": { "meaning": "Misura politica", "exampleMeaning": "introdurre una nuova misura" }
+        },
+        "n1": {
+          "w1": { "meaning": "Grinta / Spirito", "exampleMeaning": "un discorso pieno di grinta" },
+          "w2": { "meaning": "Conoscenza comune", "exampleMeaning": "far conoscere a fondo le regole a tutti" },
+          "w3": { "meaning": "Valido / Ragionevole", "exampleMeaning": "prendere una decisione ragionevole" },
+          "w4": { "meaning": "Categoria / Ambito", "exampleMeaning": "andare oltre il proprio ambito di competenza" }
+        }
+      },
+      "kanji": {
+        "n5": {
+          "k1": { "meaning": "Sole · Giorno" },
+          "k2": { "meaning": "Luna · Mese" },
+          "k3": { "meaning": "Montagna" },
+          "k4": { "meaning": "Fiume" },
+          "k5": { "meaning": "Persona" }
+        },
+        "n4": {
+          "k1": { "meaning": "Passare · Fare il tragitto" },
+          "k2": { "meaning": "Attività · Studi" },
+          "k3": { "meaning": "Speciale" },
+          "k4": { "meaning": "Spiegare" },
+          "k5": { "meaning": "Continuare" }
+        },
+        "n3": {
+          "k1": { "meaning": "Abituarsi" },
+          "k2": { "meaning": "Condizione" },
+          "k3": { "meaning": "Presentare · Consegnare" },
+          "k4": { "meaning": "Piano · Proposta" },
+          "k5": { "meaning": "Gestire" }
+        },
+        "n2": {
+          "k1": { "meaning": "Teoria · Argomentazione" },
+          "k2": { "meaning": "Responsabilità" },
+          "k3": { "meaning": "Misurare · Supporre" },
+          "k4": { "meaning": "Prova" },
+          "k5": { "meaning": "Guidare" }
+        },
+        "n1": {
+          "k1": { "meaning": "Manifesto, evidente" },
+          "k2": { "meaning": "Considerazione" },
+          "k3": { "meaning": "Seguire" },
+          "k4": { "meaning": "Fine · Dettagliato" },
+          "k5": { "meaning": "Solido · Saldo" }
+        }
+      },
+      "grammar": {
+        "n5": {
+          "g1": {
+            "label": "Affermazione di base",
+            "explanation": "Enuncia un fatto o descrive qualcosa nella forma più semplice.",
+            "translation": "Questo è un libro."
+          },
+          "g2": {
+            "label": "Esprimere i gusti",
+            "explanation": "Si usa per dire che cosa ti piace.",
+            "translation": "Mi piace il giapponese."
+          }
+        },
+        "n4": {
+          "g1": {
+            "label": "Obbligo",
+            "explanation": "Esprime che qualcosa deve essere fatto.",
+            "translation": "Devo esercitarmi con i kanji ogni giorno."
+          },
+          "g2": {
+            "label": "Opinione",
+            "explanation": "Esprime ciò che pensa chi parla.",
+            "translation": "Penso che questa grammatica sia importante."
+          }
+        },
+        "n3": {
+          "g1": {
+            "label": "Scopo / Desiderio",
+            "explanation": "Indica uno scopo o un risultato desiderato.",
+            "translation": "Mi esercito per riuscire a parlare in giapponese."
+          },
+          "g2": {
+            "label": "Regola stabilita",
+            "explanation": "Indica una regola, un programma o un accordo già deciso.",
+            "translation": "A lezione è previsto che si usi solo il giapponese."
+          }
+        },
+        "n2": {
+          "g1": {
+            "label": "Nient'altro che",
+            "explanation": "Sottolinea che qualcosa è semplicemente / soltanto.",
+            "translation": "Questo non è che un esempio."
+          },
+          "g2": {
+            "label": "Di pari passo con",
+            "explanation": "Indica che un cambiamento ne accompagna un altro.",
+            "translation": "Con il migliorare del livello, cresce anche il vocabolario."
+          }
+        },
+        "n1": {
+          "g1": {
+            "label": "Riguardo a / intorno a",
+            "explanation": "Si usa per dibattiti o questioni che ruotano intorno a un tema.",
+            "translation": "Continua il dibattito intorno alla riforma dell'istruzione."
+          },
+          "g2": {
+            "label": "Non poter fare a meno di",
+            "explanation": "Esprime un sentimento o una reazione irresistibile.",
+            "translation": "Sentendo questa storia, non posso fare a meno di stupirmi."
+          }
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "IA",
+      "title": "Basato sull'IA",
+      "description": "Tocca il pulsante IA su qualsiasi flashcard per ottenere una spiegazione chiara e contestualizzata generata da Google Gemini, direttamente nell'app, senza bisogno di cercare altrove.",
+      "wordMeaning": "Vago, ambiguo",
+      "askAi": "Chiedi all'IA",
+      "analyzing": "Analisi in corso...",
+      "resultHeader": "Sukuro IA · Spiegazione",
+      "s1Title": "Significato",
+      "s1Body": "曖昧 (aimai) indica qualcosa di vago, ambiguo o poco chiaro. Può descrivere una risposta, una sensazione, una regola o una situazione non definita con chiarezza. Il kanji 曖 porta con sé la sfumatura di qualcosa di fioco o nascosto, mentre 昧 evoca l'oscurità: insieme dipingono un quadro di vaghezza, intenzionale o accidentale.",
+      "s2Title": "Uso",
+      "s2Body": "曖昧 è un aggettivo in な, quindi si unisce direttamente ai nomi (曖昧な + nome) e diventa un avverbio con に (曖昧に + verbo). Lo incontrerai spesso in espressioni come 曖昧な返事 (una risposta vaga), 曖昧な態度 (un atteggiamento evasivo) o 曖昧に答える (rispondere in modo vago).",
+      "s3Title": "Nota culturale",
+      "s3Body": "Nella comunicazione giapponese si evita spesso un \"no\" diretto per preservare l'armonia sociale (和, wa). 曖昧な言い方, cioè un modo di parlare ambiguo, è quindi molto comune nei contesti di cortesia o professionali. Imparare a cogliere questi segnali sottili e indiretti è fondamentale per capire davvero il giapponese reale.",
+      "ex1Trans": "Ha dato una risposta vaga.",
+      "ex2Trans": "Quella regola è ambigua.",
+      "ex3Trans": "Lei ha fatto un sorriso ambiguo.",
+      "reset": "Riprova",
+      "examplesLabel": "Esempi"
+    },
+    "cta": {
+      "eyebrow": "Inizia",
+      "title": "Pronto per cominciare a studiare?",
+      "description": "Scarica Sukuro gratis su Android o iOS e inizia oggi il tuo viaggio nel giapponese."
+    }
+  },
+  "footer": {
+    "rights": "© 2026 Sukuro. Tutti i diritti riservati.",
+    "links": "Link",
+    "social": "Social"
+  },
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "lastUpdated": "Ultimo aggiornamento: 24 dicembre 2026",
+    "intro": {
+      "title": "1. Introduzione",
+      "text": "La presente informativa descrive come Sukuro (l'app mobile e il sito web www.sukuro.org) gestisce le informazioni. Il titolare del trattamento è Florian Budniewski, sviluppatore indipendente. Sukuro non ti chiede di creare un account. L'app è gratuita e finanziata dalla pubblicità."
+    },
+    "data": {
+      "title": "2. Dati che trattiamo",
+      "text": "Sukuro non ti chiede il nome, l'indirizzo email o le credenziali di un account. Le informazioni coinvolte sono:",
+      "local": "Preferenze e progressi di studio (preferiti, filtri, impostazioni della lingua e di visualizzazione, e le carte che hai segnalato): restano sul tuo dispositivo. Non vengono inviati ai nostri server sotto forma di profilo.",
+      "account": "Account anonimo (dalla versione 1.5.0): la prima volta che usi una funzione IA, l'app crea un account anonimo, cioè un identificativo casuale senza il tuo nome né il tuo indirizzo email. È collegato ai tuoi crediti IA, al numero e alle date delle tue richieste IA e alle pubblicità premiate che guardi per guadagnare crediti. Se l'app aveva già un precedente account anonimo, il suo identificativo viene conservato insieme a quello nuovo. Per limitare gli abusi, memorizziamo anche un'impronta del tuo indirizzo IP (un valore derivato da esso), non l'indirizzo stesso.",
+      "reports": "Contatori dei contenuti: quando viene mostrata una carta, l'app invia il suo identificativo per consentirci di contare le visualizzazioni. Quando segnali una carta, l'app invia il suo identificativo e le categorie di motivo che hai selezionato, per consentirci di incrementare un contatore su quella carta. Queste richieste non includono il tuo nome, un account o un identificativo del dispositivo che noi memorizziamo.",
+      "technical": "Dati tecnici: Google Play o l'App Store possono raccogliere rapporti sugli arresti anomali e statistiche di utilizzo di base secondo le rispettive informative sulla privacy. Sukuro non utilizza un servizio di analisi separato.",
+      "ads": "Pubblicità: Google AdMob può trattare il tuo identificativo pubblicitario (IDFA su iOS, ID pubblicità su Android), informazioni sul dispositivo, l'indirizzo IP (usato per la localizzazione approssimativa e la prevenzione delle frodi) e le interazioni con gli annunci (impressioni e clic). Nello Spazio economico europeo e nel Regno Unito, prima degli annunci viene mostrato un modulo di consenso. Se rifiuti dove il consenso è richiesto, gli annunci non vengono caricati. Su iOS, la richiesta di App Tracking Transparency compare solo se quel consenso permette il tracciamento. Negli Stati USA in cui si applica, il messaggio non viene mostrato all'avvio: le scelte sulla privacy nelle impostazioni dell'app ti consentono di rinunciare agli annunci personalizzati, e gli annunci continuano a essere caricati. Puoi modificare queste scelte in seguito nelle impostazioni dell'app, quando è presente la voce delle opzioni sulla privacy.",
+      "website": "Sito web: www.sukuro.org memorizza un cookie chiamato sukuro_locale per ricordare la tua lingua. Non viene usato per la pubblicità né per l'analisi. Il sito non utilizza strumenti di tracciamento o di analisi."
+    },
+    "ai": {
+      "title": "3. Intelligenza artificiale",
+      "text": "Quando chiedi una spiegazione, Sukuro invia il testo della flashcard in questione (e, per la spiegazione di un quiz, il testo costruito a partire da quella carta) a Google Gemini tramite il nostro server. La richiesta serve a generare la spiegazione mostrata nell'app.",
+      "point1": "Queste richieste non includono il tuo nome né la tua email. Dalla versione 1.5.0, il nostro server usa il tuo account anonimo per contare i tuoi crediti, ma non lo invia a Google. Le richieste contengono i contenuti didattici necessari per rispondere, come la parola, la lettura, la traduzione o l'esempio presenti sulla carta.",
+      "point2": "Google tratta questi contenuti per produrre la risposta. Se Google li utilizzi per migliorare i propri modelli dipende dai termini in vigore dell'API Gemini. Sukuro non conserva le spiegazioni che richiedi. Il testo dei quiz e dei brani di lettura generati dall'IA viene salvato sul nostro server, senza collegamento al tuo account, per consentirci di controllarlo e riutilizzarlo. Sukuro non addestra alcun modello con questi contenuti."
+    },
+    "legal": {
+      "title": "4. Finalità e basi giuridiche",
+      "text": "Nei casi in cui si applica il GDPR o il GDPR del Regno Unito:",
+      "point1": "Fornire l'app, i contenuti IA che richiedi e i tuoi crediti IA è necessario per l'esecuzione del servizio.",
+      "point2": "I contatori delle visualizzazioni e delle segnalazioni si basano sul nostro legittimo interesse a correggere e monitorare le flashcard. Il dato memorizzato è un contatore sulla carta, non un tuo profilo. Anche la limitazione degli abusi delle funzioni IA, compresa quella tramite l'impronta dell'indirizzo IP, si basa sul nostro legittimo interesse.",
+      "point3": "La pubblicità personalizzata e il tracciamento si basano sul tuo consenso, raccolto tramite il modulo di consenso di Google e, su iOS, App Tracking Transparency. Negli Stati USA in cui si applica, le stesse scelte sulla privacy ti consentono di rinunciare alla personalizzazione degli annunci. Puoi modificare queste scelte dalle opzioni sulla privacy dell'app, quando vengono mostrate.",
+      "point4": "Il cookie della lingua si basa sul nostro legittimo interesse a mostrare il sito nella lingua che hai scelto."
+    },
+    "sharing": {
+      "title": "5. Destinatari e trasferimenti",
+      "text": "Non vendiamo dati personali. I servizi che possono ricevere dati sono:",
+      "google": "Google Gemini (Google LLC e le sue affiliate): riceve il testo della carta necessario per generare una spiegazione. Consulta l'informativa sulla privacy di Google.",
+      "admob": "Google AdMob (Google LLC): riceve gli identificativi pubblicitari, i dati sul dispositivo e sull'IP e le interazioni con gli annunci, in base alle tue scelte di consenso. Dalla versione 1.5.0, quando guardi una pubblicità premiata, riceve anche l'identificativo del tuo account anonimo, affinché i crediti vadano all'account giusto. Consulta l'informativa sulla privacy di Google.",
+      "supabase": "Supabase: ospita il database che memorizza le flashcard, i contatori anonimi e gli account anonimi, e inoltra le richieste IA. I log di connessione possono includere per breve tempo un indirizzo IP, come su qualsiasi server. Non usiamo questi log per identificarti.",
+      "note": "Sukuro non utilizza altri SDK di analisi, pubblicità o tracciamento.",
+      "transfers": "Google e Supabase possono trattare dati al di fuori del tuo Paese, anche negli Stati Uniti. Quando il GDPR lo richiede, questi trasferimenti si basano sulle garanzie del fornitore, come le clausole contrattuali tipo della Commissione europea."
+    },
+    "storage": {
+      "title": "6. Conservazione",
+      "text": "I dati di studio restano sul tuo dispositivo finché non cancelli i dati dell'app o disinstalli Sukuro. I contatori restano associati alla carta finché sono utili per il contenuto. Le impronte degli indirizzi IP vengono eliminate dopo circa 2 giorni, e le conferme delle pubblicità premiate dopo circa 30 giorni. Un account anonimo non utilizzato da 90 giorni viene chiuso e archiviato con i suoi crediti; conserviamo questo archivio per 12 mesi per riconoscere l'account e prevenire abusi dei crediti, e puoi chiederci di eliminarlo. I quiz e i brani generati dall'IA vengono conservati finché sono utili per il contenuto. Le scelte relative agli annunci sono conservate dagli strumenti di consenso di Google sul dispositivo finché non le modifichi. Il cookie della lingua dura fino a un anno."
+    },
+    "rights": {
+      "title": "7. I tuoi diritti",
+      "text": "Se ti trovi nello Spazio economico europeo, nel Regno Unito o in un Paese con norme simili, puoi chiedere di accedere ai dati personali che conserviamo su di te, di correggerli o di eliminarli, opporti a determinati trattamenti o limitarli, e revocare il consenso pubblicitario senza pregiudicare i trattamenti già effettuati. La maggior parte dei dati si trova sul tuo dispositivo: disinstallando l'app li elimini. L'account anonimo usato per le funzioni IA è conservato sul nostro server, come descritto sopra. Quando vengono mostrate, le opzioni sulla privacy nell'app ti consentono di modificare il consenso per gli annunci. Puoi anche presentare un reclamo all'autorità per la protezione dei dati del tuo Paese. Per esercitare un diritto, scrivici via email. Poiché non memorizziamo un'identità, potremmo aver bisogno di dettagli sufficienti per individuare i dati."
+    },
+    "children": {
+      "title": "8. Minori",
+      "text": "Sukuro è un'app per imparare il giapponese rivolta a un pubblico generale. Non è destinata ai minori di 16 anni e non raccogliamo consapevolmente i loro dati personali. Se ritieni che un minore ci abbia inviato dati personali, contattaci e li elimineremo se li conserviamo."
+    },
+    "changes": {
+      "title": "9. Modifiche",
+      "text": "Potremmo aggiornare la presente informativa quando cambiano l'app o il sito. La data in cima a questa pagina è la data della versione attuale. La versione datata si applica ai trattamenti che avvengono dopo la sua pubblicazione."
+    },
+    "contact": {
+      "title": "10. Contatti",
+      "text": "Per una domanda sulla presente informativa o una richiesta relativa ai tuoi dati:",
+      "name": "Florian Budniewski",
+      "email": "Email: {email}"
+    }
+  },
+  "support": {
+    "title": "Assistenza",
+    "contact": {
+      "title": "Contattaci",
+      "description": "Ti serve aiuto con Sukuro? Mettiti in contatto con noi.",
+      "text": "Se hai domande, problemi o commenti, non esitare a scriverci via email:"
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "q1": {
+        "q": "I miei progressi di studio vengono conservati se cambio dispositivo?",
+        "a": "Al momento i tuoi progressi sono memorizzati localmente sul tuo dispositivo. Passando a un nuovo dispositivo o reinstallando l'app, i progressi verranno azzerati. La sincronizzazione tra dispositivi potrebbe essere aggiunta in un futuro aggiornamento."
+      },
+      "q2": {
+        "q": "Sukuro raccoglie dati personali?",
+        "a": "Sukuro non richiede la registrazione e non ti chiede il nome né l'indirizzo email. I tuoi dati di studio restano sul tuo dispositivo. Dalla versione 1.5.0, le funzioni IA usano un account anonimo per conservare i tuoi crediti. L'app utilizza Google AdMob per gli annunci (che può raccogliere un identificativo pubblicitario) e Google Gemini per le spiegazioni IA. Per tutti i dettagli, consulta la nostra Informativa sulla privacy."
+      }
+    }
+  }
+}

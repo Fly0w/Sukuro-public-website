@@ -1,0 +1,391 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "privacy": "Kebijakan Privasi",
+    "support": "Bantuan"
+  },
+  "landing": {
+    "hero": {
+      "title": "Belajar bahasa Jepang dengan Sukuro",
+      "subtitle": "Kuasai kosakata, kanji, dan tata bahasa dengan kartu flash pintar dan penjelasan AI kami.",
+      "getApp": "Unduh aplikasinya"
+    },
+    "creator": {
+      "title": "Sepatah kata dari pembuatnya",
+      "role": "Pembuat Sukuro",
+      "message": "Bahasa Jepang adalah bahasa yang penuh nuansa, sering kali sulit dikuasai jika Anda tidak dibesarkan di Jepang. Di tengah tata bahasa yang rumit dan kanji dengan banyak cara baca, rasa frustrasi bisa cepat muncul.\n\nSukuro mengubah keadaan. Berkat AI-nya, aplikasi ini mengurai istilah yang sangat bergantung pada konteks dan membuat jalur belajar Anda lebih jelas dan sederhana.\n\nSedang naik kereta? Rehat kopi? Ubah setiap waktu luang menjadi kemajuan dengan kartu flash pintar kami."
+    }
+  },
+  "about": {
+    "seoDescription": "Temukan bagaimana Sukuro membantu Anda menguasai kosakata, kanji, dan tata bahasa Jepang dengan kartu flash pintar dan penjelasan berbasis AI.",
+    "hero": {
+      "eyebrow": "Tentang Sukuro",
+      "titleBefore": "Teman pintar Anda untuk",
+      "titleHighlight": "belajar bahasa Jepang",
+      "subtitle": "Sukuro memadukan kartu flash JLPT, pembelajaran kanji yang terstruktur, pola tata bahasa, dan penjelasan berbasis AI — semuanya dalam satu aplikasi yang fokus."
+    },
+    "pillars": {
+      "vocabulary": {
+        "title": "Kosakata",
+        "desc": "Kartu flash dengan cara baca, arti, dan contoh"
+      },
+      "kanji": {
+        "title": "Kanji",
+        "desc": "Cara baca, arti, dan jumlah goresan"
+      },
+      "grammar": {
+        "title": "Tata bahasa",
+        "desc": "Pelajaran berbasis pola dengan contoh"
+      }
+    },
+    "vocab": {
+      "eyebrow": "Kosakata",
+      "title": "Perkaya perbendaharaan kata Anda",
+      "levelLabel": "Pilih level JLPT untuk contoh kosakata:",
+      "description": "Pelajari kata baru beserta cara baca hiragana, romaji, dan artinya. Setiap kartu menyertakan contoh kalimat sehingga Anda melihat kata tersebut dalam konteks.",
+      "water": {
+        "meaning": "Air",
+        "exampleMeaning": "minum air"
+      },
+      "eat": {
+        "meaning": "Makan",
+        "exampleMeaning": "makan sarapan"
+      },
+      "school": {
+        "meaning": "Sekolah",
+        "exampleMeaning": "pergi ke sekolah"
+      },
+      "friend": {
+        "meaning": "Teman",
+        "exampleMeaning": "bermain dengan teman"
+      }
+    },
+    "kanji": {
+      "eyebrow": "Kanji",
+      "title": "Kuasai hurufnya",
+      "levelLabel": "Pilih level JLPT untuk contoh kanji:",
+      "description": "Setiap kanji disajikan dengan on'yomi (cara baca Tionghoa), kun'yomi (cara baca Jepang), arti inti, dan level JLPT — semua yang Anda butuhkan dalam sekali lihat.",
+      "onLabel": "On:",
+      "kunLabel": "Kun:",
+      "sun": { "meaning": "Matahari · Hari" },
+      "moon": { "meaning": "Bulan (benda langit) · Bulan (kalender)" },
+      "mountain": { "meaning": "Gunung" },
+      "river": { "meaning": "Sungai" },
+      "person": { "meaning": "Orang" }
+    },
+    "grammar": {
+      "eyebrow": "Tata bahasa",
+      "title": "Pelajari pola kalimat",
+      "levelLabel": "Pilih level JLPT untuk contoh tata bahasa:",
+      "description": "Tata bahasa di Sukuro diajarkan lewat pola yang praktis. Setiap pelajaran menampilkan strukturnya, menjelaskan penggunaannya, dan memberikan contoh kalimat nyata beserta terjemahannya.",
+      "p1": {
+        "label": "Pernyataan dasar",
+        "explanation": "Menyatakan fakta atau menggambarkan sesuatu. Struktur kalimat paling mendasar dalam bahasa Jepang.",
+        "translation": "Ini adalah buku."
+      },
+      "p2": {
+        "label": "Aksi yang sedang berlangsung",
+        "explanation": "Menyatakan tindakan yang sedang berlangsung atau keadaan yang berlanjut pada saat berbicara.",
+        "translation": "Saya sedang belajar bahasa Jepang."
+      },
+      "p3": {
+        "label": "Menyatakan kesukaan",
+        "explanation": "Dipakai untuk menyatakan bahwa Anda menyukai atau menyayangi sesuatu atau seseorang.",
+        "translation": "Saya suka bahasa Jepang."
+      }
+    },
+    "kana": {
+      "eyebrow": "Kana",
+      "title": "Pelajari hiragana dan katakana",
+      "description": "Sukuro juga membantu Anda membangun dasar membaca yang kuat dengan kedua silabari Jepang.",
+      "hiragana": {
+        "title": "Hiragana",
+        "description": "Digunakan untuk kata asli Jepang dan akhiran tata bahasa."
+      },
+      "katakana": {
+        "title": "Katakana",
+        "description": "Digunakan terutama untuk kata asing, nama, dan penekanan."
+      }
+    },
+    "jlpt": {
+      "eyebrow": "JLPT",
+      "title": "Pilih level JLPT favorit Anda",
+      "description": "Anda bisa memfokuskan belajar pada level JLPT yang sesuai dengan tujuan Anda, dari pemula hingga mahir.",
+      "selectLabel": "Pilih level yang Anda inginkan:",
+      "favoriteLabel": "Level terpilih",
+      "levels": {
+        "n5": {
+          "label": "Pemula",
+          "focus": "Dasar bahasa Jepang sehari-hari",
+          "description": "Berfokus pada kosakata dasar, kanji penting, dan pola kalimat sederhana untuk percakapan sehari-hari."
+        },
+        "n4": {
+          "label": "Dasar",
+          "focus": "Memperluas komunikasi praktis",
+          "description": "Memperkenalkan lebih banyak tata bahasa dan kosakata untuk memahami situasi umum dan bacaan pendek."
+        },
+        "n3": {
+          "label": "Menengah",
+          "focus": "Jembatan menuju kefasihan di dunia nyata",
+          "description": "Mencakup tata bahasa yang lebih bernuansa dan kosakata lebih luas yang dipakai dalam percakapan nyata dan media."
+        },
+        "n2": {
+          "label": "Menengah atas",
+          "focus": "Pemahaman tinggi dan ketepatan",
+          "description": "Menargetkan pemahaman membaca dan menyimak tingkat lanjut untuk berita, konteks formal, dan topik yang kompleks."
+        },
+        "n1": {
+          "label": "Mahir",
+          "focus": "Pemahaman mendekati penutur asli",
+          "description": "Menekankan tata bahasa yang halus, topik abstrak, dan pemahaman tingkat tinggi yang mendekati pemakaian penutur asli."
+        }
+      }
+    },
+    "examples": {
+      "vocab": {
+        "n5": {
+          "w1": { "meaning": "Air", "exampleMeaning": "minum air" },
+          "w2": { "meaning": "Makan", "exampleMeaning": "makan sarapan" },
+          "w3": { "meaning": "Sekolah", "exampleMeaning": "pergi ke sekolah" },
+          "w4": { "meaning": "Teman", "exampleMeaning": "bermain dengan teman" }
+        },
+        "n4": {
+          "w1": { "meaning": "Janji", "exampleMeaning": "menepati janji" },
+          "w2": { "meaning": "Pengalaman", "exampleMeaning": "menimba pengalaman di luar negeri" },
+          "w3": { "meaning": "Mengulang pelajaran", "exampleMeaning": "mengulang pelajaran setiap hari" },
+          "w4": { "meaning": "Hobi", "exampleMeaning": "hobi saya fotografi" }
+        },
+        "n3": {
+          "w1": { "meaning": "Lingkungan", "exampleMeaning": "memikirkan masalah lingkungan" },
+          "w2": { "meaning": "Kesimpulan", "exampleMeaning": "menyampaikan kesimpulan lebih dulu" },
+          "w3": { "meaning": "Perwujudan", "exampleMeaning": "mewujudkan impian" },
+          "w4": { "meaning": "Tepat, sesuai", "exampleMeaning": "memilih ungkapan yang tepat" }
+        },
+        "n2": {
+          "w1": { "meaning": "Persoalan / Tugas", "exampleMeaning": "menganalisis persoalan" },
+          "w2": { "meaning": "Logika", "exampleMeaning": "menjelaskan secara logis" },
+          "w3": { "meaning": "Fenomena", "exampleMeaning": "meneliti fenomena sosial" },
+          "w4": { "meaning": "Langkah kebijakan", "exampleMeaning": "menerapkan langkah kebijakan baru" }
+        },
+        "n1": {
+          "w1": { "meaning": "Semangat / Daya juang", "exampleMeaning": "pidato yang penuh semangat" },
+          "w2": { "meaning": "Kesadaran publik", "exampleMeaning": "menyosialisasikan peraturan secara menyeluruh" },
+          "w3": { "meaning": "Layak / Masuk akal", "exampleMeaning": "mengambil keputusan yang masuk akal" },
+          "w4": { "meaning": "Kategori / Cakupan", "exampleMeaning": "melampaui cakupan bidang keahlian" }
+        }
+      },
+      "kanji": {
+        "n5": {
+          "k1": { "meaning": "Matahari · Hari" },
+          "k2": { "meaning": "Bulan (benda langit) · Bulan (kalender)" },
+          "k3": { "meaning": "Gunung" },
+          "k4": { "meaning": "Sungai" },
+          "k5": { "meaning": "Orang" }
+        },
+        "n4": {
+          "k1": { "meaning": "Lewat · Pulang-pergi rutin" },
+          "k2": { "meaning": "Usaha · Studi" },
+          "k3": { "meaning": "Khusus" },
+          "k4": { "meaning": "Menjelaskan" },
+          "k5": { "meaning": "Berlanjut" }
+        },
+        "n3": {
+          "k1": { "meaning": "Membiasakan" },
+          "k2": { "meaning": "Keadaan" },
+          "k3": { "meaning": "Mengajukan · Menyerahkan" },
+          "k4": { "meaning": "Rencana · Usulan" },
+          "k5": { "meaning": "Mengelola" }
+        },
+        "n2": {
+          "k1": { "meaning": "Teori · Argumen" },
+          "k2": { "meaning": "Tanggung jawab" },
+          "k3": { "meaning": "Mengukur · Menduga" },
+          "k4": { "meaning": "Bukti" },
+          "k5": { "meaning": "Membimbing" }
+        },
+        "n1": {
+          "k1": { "meaning": "Menampakkan" },
+          "k2": { "meaning": "Pertimbangan" },
+          "k3": { "meaning": "Mengikuti" },
+          "k4": { "meaning": "Halus · Rinci" },
+          "k5": { "meaning": "Kokoh · Teguh" }
+        }
+      },
+      "grammar": {
+        "n5": {
+          "g1": {
+            "label": "Pernyataan dasar",
+            "explanation": "Menyatakan fakta atau menggambarkan sesuatu dalam bentuk paling sederhana.",
+            "translation": "Ini adalah buku."
+          },
+          "g2": {
+            "label": "Menyatakan kesukaan",
+            "explanation": "Dipakai untuk menyatakan hal yang Anda sukai.",
+            "translation": "Saya suka bahasa Jepang."
+          }
+        },
+        "n4": {
+          "g1": {
+            "label": "Keharusan",
+            "explanation": "Menyatakan bahwa sesuatu harus dilakukan.",
+            "translation": "Saya harus berlatih kanji setiap hari."
+          },
+          "g2": {
+            "label": "Pendapat",
+            "explanation": "Menyatakan apa yang dipikirkan pembicara.",
+            "translation": "Saya rasa tata bahasa ini penting."
+          }
+        },
+        "n3": {
+          "g1": {
+            "label": "Tujuan / Harapan",
+            "explanation": "Menunjukkan tujuan atau hasil yang diinginkan.",
+            "translation": "Saya berlatih agar bisa berbicara dalam bahasa Jepang."
+          },
+          "g2": {
+            "label": "Aturan yang berlaku",
+            "explanation": "Menunjukkan aturan, jadwal, atau kesepakatan yang sudah ditetapkan.",
+            "translation": "Di kelas, kami diharuskan hanya menggunakan bahasa Jepang."
+          }
+        },
+        "n2": {
+          "g1": {
+            "label": "Tidak lebih dari",
+            "explanation": "Menekankan bahwa sesuatu hanyalah / sekadar itu.",
+            "translation": "Ini tidak lebih dari sebuah contoh."
+          },
+          "g2": {
+            "label": "Seiring dengan",
+            "explanation": "Menunjukkan bahwa suatu perubahan diikuti perubahan lain.",
+            "translation": "Seiring meningkatnya level Anda, kosakata Anda juga bertambah."
+          }
+        },
+        "n1": {
+          "g1": {
+            "label": "Seputar / mengenai",
+            "explanation": "Dipakai untuk perdebatan atau persoalan seputar suatu topik.",
+            "translation": "Perdebatan seputar reformasi pendidikan terus berlanjut."
+          },
+          "g2": {
+            "label": "Tidak bisa menahan diri untuk",
+            "explanation": "Menyatakan perasaan atau reaksi yang tidak bisa ditahan.",
+            "translation": "Mendengar cerita ini, saya tidak bisa menahan rasa terkejut."
+          }
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "AI",
+      "title": "Didukung oleh AI",
+      "description": "Ketuk tombol AI pada kartu flash mana pun untuk mendapatkan penjelasan yang jelas dan sesuai konteks yang dibuat oleh Google Gemini — langsung di dalam aplikasi, tanpa perlu mencari lagi.",
+      "wordMeaning": "Samar, ambigu",
+      "askAi": "Tanya AI",
+      "analyzing": "Menganalisis...",
+      "resultHeader": "Sukuro AI · Penjelasan",
+      "s1Title": "Arti",
+      "s1Body": "曖昧 (aimai) merujuk pada sesuatu yang samar, ambigu, atau kurang jelas. Kata ini bisa menggambarkan jawaban, perasaan, aturan, atau situasi yang tidak dirumuskan dengan jelas. Kanji 曖 membawa nuansa sesuatu yang redup atau tersembunyi, sedangkan 昧 memberi kesan gelap dan kabur — bersama-sama keduanya melukiskan ketidakjelasan yang disengaja ataupun tidak.",
+      "s2Title": "Penggunaan",
+      "s2Body": "曖昧 adalah kata sifat-な, sehingga bisa langsung digabung dengan kata benda (曖昧な + kata benda) dan menjadi kata keterangan dengan に (曖昧に + kata kerja). Anda akan sering menemukannya dalam ungkapan seperti 曖昧な返事 (jawaban yang samar), 曖昧な態度 (sikap yang tidak tegas), atau 曖昧に答える (menjawab secara samar).",
+      "s3Title": "Catatan budaya",
+      "s3Body": "Dalam komunikasi Jepang, kata \"tidak\" yang terus terang sering dihindari demi menjaga keharmonisan sosial (和, wa). Karena itu, 曖昧な言い方 — cara bicara yang ambigu — sangat lazim dalam situasi sopan atau profesional. Belajar membaca isyarat halus dan tidak langsung ini adalah kunci untuk benar-benar memahami bahasa Jepang yang sesungguhnya.",
+      "ex1Trans": "Dia memberikan jawaban yang samar.",
+      "ex2Trans": "Peraturan itu ambigu.",
+      "ex3Trans": "Dia tersenyum secara ambigu.",
+      "reset": "Coba lagi",
+      "examplesLabel": "Contoh"
+    },
+    "cta": {
+      "eyebrow": "Mulai sekarang",
+      "title": "Siap mulai belajar?",
+      "description": "Unduh Sukuro gratis di Android atau iOS dan mulai perjalanan bahasa Jepang Anda hari ini."
+    }
+  },
+  "footer": {
+    "rights": "© 2026 Sukuro. Hak cipta dilindungi.",
+    "links": "Tautan",
+    "social": "Media sosial"
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "lastUpdated": "Terakhir diperbarui: 24 Desember 2026",
+    "intro": {
+      "title": "1. Pendahuluan",
+      "text": "Kebijakan ini menjelaskan bagaimana Sukuro — aplikasi seluler dan situs web www.sukuro.org — menangani informasi. Pengendali datanya adalah Florian Budniewski, seorang pengembang independen. Sukuro tidak meminta Anda membuat akun. Aplikasi ini gratis dan didanai oleh iklan."
+    },
+    "data": {
+      "title": "2. Data yang kami proses",
+      "text": "Sukuro tidak meminta nama, alamat email, atau kredensial akun Anda. Informasi yang terlibat adalah:",
+      "local": "Preferensi dan kemajuan belajar (favorit, filter, pengaturan bahasa dan tampilan, serta kartu mana yang telah Anda laporkan): disimpan di perangkat Anda. Data ini tidak dikirim ke server kami sebagai profil.",
+      "account": "Akun anonim (mulai versi 1.5.0): saat pertama kali Anda menggunakan fitur AI, aplikasi membuat akun anonim, yaitu pengenal acak tanpa nama atau alamat email Anda. Akun ini ditautkan dengan kredit AI Anda, jumlah dan tanggal permintaan AI Anda, serta iklan berhadiah yang Anda tonton untuk mendapatkan kredit. Jika aplikasi sudah memiliki akun anonim sebelumnya, pengenal akun tersebut disimpan bersama yang baru. Untuk membatasi penyalahgunaan, kami juga menyimpan sidik digital dari alamat IP Anda, bukan alamat IP itu sendiri.",
+      "reports": "Penghitung konten: saat sebuah kartu ditampilkan, aplikasi mengirim pengenal kartu tersebut agar kami dapat menghitung jumlah tampilannya. Saat Anda melaporkan sebuah kartu, aplikasi mengirim pengenalnya dan kategori alasan yang Anda pilih, agar kami dapat menambah penghitung pada kartu itu. Permintaan ini tidak menyertakan nama Anda, akun, atau pengenal perangkat yang kami simpan.",
+      "technical": "Data teknis: Google Play atau App Store dapat mengumpulkan laporan kerusakan dan statistik penggunaan dasar berdasarkan kebijakan privasi mereka sendiri. Sukuro tidak menggunakan layanan analitik terpisah.",
+      "ads": "Iklan: Google AdMob dapat memproses pengenal iklan Anda (IDFA di iOS, ID iklan di Android), informasi perangkat, alamat IP (digunakan untuk perkiraan lokasi kasar dan pencegahan penipuan), serta interaksi iklan (tayangan dan klik). Di Wilayah Ekonomi Eropa dan Britania Raya, formulir persetujuan ditampilkan sebelum iklan. Jika Anda menolak di tempat yang mewajibkan persetujuan, iklan tidak dimuat. Di iOS, permintaan App Tracking Transparency hanya muncul jika persetujuan tersebut mengizinkan pelacakan. Di negara bagian AS yang memberlakukan aturan ini, pesan tersebut tidak ditampilkan saat aplikasi dibuka: Pilihan privasi di pengaturan aplikasi memungkinkan Anda menolak iklan yang dipersonalisasi, dan iklan tetap dimuat. Anda dapat mengubah pilihan ini nanti di pengaturan aplikasi, saat entri opsi privasi ditampilkan.",
+      "website": "Situs web: www.sukuro.org menyimpan cookie bernama sukuro_locale untuk mengingat bahasa Anda. Cookie ini tidak digunakan untuk iklan atau analitik. Situs ini tidak menggunakan alat pelacakan atau analitik."
+    },
+    "ai": {
+      "title": "3. Kecerdasan buatan",
+      "text": "Saat Anda meminta penjelasan, Sukuro mengirim teks kartu flash terkait — dan, untuk penjelasan kuis, teks yang disusun dari kartu tersebut — ke Google Gemini melalui server kami. Permintaan itu digunakan untuk membuat penjelasan yang ditampilkan di aplikasi.",
+      "point1": "Permintaan ini tidak menyertakan nama atau email Anda. Mulai versi 1.5.0, server kami menggunakan akun anonim Anda untuk menghitung kredit Anda, tetapi tidak mengirimkannya ke Google. Permintaan tersebut berisi konten pembelajaran yang diperlukan untuk menjawab, seperti kata, cara baca, terjemahan, atau contoh pada kartu.",
+      "point2": "Google memproses konten ini untuk menghasilkan jawaban. Apakah Google menggunakannya untuk menyempurnakan modelnya bergantung pada ketentuan Gemini API yang berlaku saat ini. Sukuro tidak menyimpan penjelasan yang Anda minta. Teks kuis dan bacaan yang dibuat oleh AI disimpan di server kami, tanpa tautan ke akun Anda, agar kami dapat memeriksanya dan menggunakannya kembali. Sukuro tidak melatih model dengan konten ini."
+    },
+    "legal": {
+      "title": "4. Tujuan dan dasar hukum",
+      "text": "Jika GDPR atau UK GDPR berlaku:",
+      "point1": "Penyediaan aplikasi, konten AI yang Anda minta, dan kredit AI Anda diperlukan untuk menjalankan layanan.",
+      "point2": "Penghitung tampilan dan laporan didasarkan pada kepentingan sah kami untuk mengoreksi dan memantau kartu flash. Data yang disimpan adalah penghitung pada kartu, bukan profil tentang Anda. Pembatasan penyalahgunaan fitur AI, termasuk dengan sidik digital alamat IP, juga didasarkan pada kepentingan sah kami.",
+      "point3": "Iklan yang dipersonalisasi dan pelacakan bergantung pada persetujuan Anda, yang dikumpulkan melalui formulir persetujuan Google dan, di iOS, App Tracking Transparency. Di negara bagian AS yang memberlakukan aturan ini, pilihan privasi yang sama memungkinkan Anda menolak personalisasi iklan. Anda dapat mengubah pilihan ini dari opsi privasi aplikasi saat opsi tersebut ditampilkan.",
+      "point4": "Cookie bahasa didasarkan pada kepentingan sah kami untuk menampilkan situs dalam bahasa yang Anda pilih."
+    },
+    "sharing": {
+      "title": "5. Penerima dan transfer data",
+      "text": "Kami tidak menjual data pribadi. Layanan yang dapat menerima data adalah:",
+      "google": "Google Gemini (Google LLC dan afiliasinya): menerima teks kartu yang diperlukan untuk membuat penjelasan. Lihat kebijakan privasi Google.",
+      "admob": "Google AdMob (Google LLC): menerima pengenal iklan, data perangkat dan IP, serta interaksi iklan, sesuai dengan pilihan persetujuan Anda. Mulai versi 1.5.0, saat Anda menonton iklan berhadiah, AdMob juga menerima pengenal akun anonim Anda, agar kredit masuk ke akun yang benar. Lihat kebijakan privasi Google.",
+      "supabase": "Supabase: menghosting basis data yang menyimpan kartu flash, penghitung anonim, dan akun anonim, serta meneruskan permintaan AI. Log koneksi dapat memuat alamat IP untuk waktu singkat, seperti pada server mana pun. Kami tidak menggunakan log tersebut untuk mengidentifikasi Anda.",
+      "note": "Sukuro tidak menggunakan SDK analitik, iklan, atau pelacakan lain.",
+      "transfers": "Google dan Supabase dapat memproses data di luar negara Anda, termasuk di Amerika Serikat. Jika GDPR mewajibkannya, transfer tersebut bergantung pada perlindungan yang disediakan penyedia, seperti klausul kontrak standar Komisi Eropa."
+    },
+    "storage": {
+      "title": "6. Masa penyimpanan",
+      "text": "Data pembelajaran tetap ada di perangkat Anda sampai Anda menghapus data aplikasi atau mencopot Sukuro. Penghitung tetap melekat pada kartu selama masih berguna untuk konten tersebut. Sidik digital alamat IP dihapus setelah sekitar 2 hari, dan konfirmasi iklan berhadiah setelah sekitar 30 hari. Akun anonim yang tidak digunakan selama 90 hari ditutup dan diarsipkan beserta kreditnya; kami menyimpan arsip ini selama 12 bulan untuk mengenali akun tersebut dan mencegah penyalahgunaan kredit, dan Anda dapat meminta kami menghapusnya. Kuis dan bacaan yang dibuat oleh AI disimpan selama masih berguna untuk konten. Pilihan iklan disimpan oleh alat persetujuan Google di perangkat sampai Anda mengubahnya. Cookie bahasa bertahan hingga satu tahun."
+    },
+    "rights": {
+      "title": "7. Hak Anda",
+      "text": "Jika Anda berada di Wilayah Ekonomi Eropa, Britania Raya, atau negara dengan aturan serupa, Anda dapat meminta untuk mengakses, memperbaiki, atau menghapus data pribadi tentang Anda yang kami simpan, mengajukan keberatan atas atau membatasi pemrosesan tertentu, serta menarik persetujuan iklan tanpa memengaruhi pemrosesan yang sudah dilakukan. Sebagian besar data ada di perangkat Anda: mencopot aplikasi akan menghapusnya. Akun anonim yang digunakan untuk fitur AI disimpan di server kami, seperti dijelaskan di atas. Saat ditampilkan, opsi privasi di dalam aplikasi memungkinkan Anda mengubah persetujuan iklan. Anda juga dapat mengajukan pengaduan kepada otoritas perlindungan data di negara Anda. Untuk menggunakan hak Anda, kirimkan email kepada kami. Karena kami tidak menyimpan identitas, kami mungkin memerlukan rincian yang cukup untuk menemukan data tersebut."
+    },
+    "children": {
+      "title": "8. Anak-anak",
+      "text": "Sukuro adalah aplikasi belajar bahasa Jepang untuk khalayak umum. Aplikasi ini tidak ditujukan bagi anak-anak di bawah 16 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi dari mereka. Jika Anda yakin seorang anak telah mengirimkan data pribadi kepada kami, hubungi kami dan kami akan menghapusnya jika kami menyimpannya."
+    },
+    "changes": {
+      "title": "9. Perubahan",
+      "text": "Kami dapat memperbarui kebijakan ini saat aplikasi atau situs berubah. Tanggal di bagian atas halaman ini adalah tanggal versi yang berlaku saat ini. Versi bertanggal tersebut berlaku untuk pemrosesan yang dilakukan setelah versi itu diterbitkan."
+    },
+    "contact": {
+      "title": "10. Kontak",
+      "text": "Untuk pertanyaan tentang kebijakan ini, atau permintaan mengenai data Anda:",
+      "name": "Florian Budniewski",
+      "email": "Email: {email}"
+    }
+  },
+  "support": {
+    "title": "Bantuan",
+    "contact": {
+      "title": "Hubungi Kami",
+      "description": "Butuh bantuan terkait Sukuro? Hubungi kami.",
+      "text": "Jika Anda memiliki pertanyaan, kendala, atau masukan, jangan ragu menghubungi kami melalui email:"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "q1": {
+        "q": "Apakah kemajuan belajar saya tersimpan jika saya ganti perangkat?",
+        "a": "Saat ini kemajuan Anda disimpan secara lokal di perangkat Anda. Beralih ke perangkat baru atau memasang ulang aplikasi akan mengatur ulang kemajuan Anda. Sinkronisasi antarperangkat mungkin ditambahkan pada pembaruan mendatang."
+      },
+      "q2": {
+        "q": "Apakah Sukuro mengumpulkan data pribadi?",
+        "a": "Sukuro tidak mewajibkan pendaftaran dan tidak meminta nama atau alamat email Anda. Data pembelajaran Anda tetap ada di perangkat Anda. Mulai versi 1.5.0, fitur AI menggunakan akun anonim untuk menyimpan kredit Anda. Aplikasi ini menggunakan Google AdMob untuk iklan (yang dapat mengumpulkan pengenal iklan) dan Google Gemini untuk penjelasan AI. Untuk rincian lengkap, lihat Kebijakan Privasi kami."
+      }
+    }
+  }
+}

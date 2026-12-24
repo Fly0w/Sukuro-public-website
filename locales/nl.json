@@ -1,0 +1,391 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Over Sukuro",
+    "privacy": "Privacybeleid",
+    "support": "Support"
+  },
+  "landing": {
+    "hero": {
+      "title": "Leer Japans met Sukuro",
+      "subtitle": "Krijg woordenschat, kanji en grammatica onder de knie met onze slimme flashcards en AI-uitleg.",
+      "getApp": "Download de app"
+    },
+    "creator": {
+      "title": "Een woord van de maker",
+      "role": "Maker van Sukuro",
+      "message": "Japans is een taal vol nuances, die vaak moeilijk onder de knie te krijgen is als je niet in Japan bent opgegroeid. Tussen de ingewikkelde grammatica en de kanji met meerdere lezingen kan de frustratie snel toeslaan.\n\nSukuro verandert dat. Dankzij AI ontcijfert de app sterk contextgebonden termen en maakt hij je leerpad helderder en eenvoudiger.\n\nZit je in de trein? Even koffiepauze? Maak met onze slimme flashcards van elk vrij moment een stap vooruit."
+    }
+  },
+  "about": {
+    "seoDescription": "Ontdek hoe Sukuro je helpt Japanse woordenschat, kanji en grammatica onder de knie te krijgen met slimme flashcards en uitleg van AI.",
+    "hero": {
+      "eyebrow": "Over Sukuro",
+      "titleBefore": "Jouw slimme hulp bij het",
+      "titleHighlight": "Japans leren",
+      "subtitle": "Sukuro combineert JLPT-flashcards, gestructureerde kanjistudie, grammaticapatronen en uitleg van AI, allemaal in één gerichte app."
+    },
+    "pillars": {
+      "vocabulary": {
+        "title": "Woordenschat",
+        "desc": "Flashcards met lezingen, betekenissen en voorbeelden"
+      },
+      "kanji": {
+        "title": "Kanji",
+        "desc": "Lezingen, betekenissen en aantal strepen"
+      },
+      "grammar": {
+        "title": "Grammatica",
+        "desc": "Lessen op basis van zinspatronen, met voorbeelden"
+      }
+    },
+    "vocab": {
+      "eyebrow": "Woordenschat",
+      "title": "Bouw je woordenschat op",
+      "levelLabel": "Kies het JLPT-niveau voor de woordvoorbeelden:",
+      "description": "Leer nieuwe woorden met hun lezing in hiragana, romaji en betekenis. Op elke kaart staat een voorbeeldzin, zodat je het woord in context ziet.",
+      "water": {
+        "meaning": "Water",
+        "exampleMeaning": "water drinken"
+      },
+      "eat": {
+        "meaning": "Eten",
+        "exampleMeaning": "ontbijten"
+      },
+      "school": {
+        "meaning": "School",
+        "exampleMeaning": "naar school gaan"
+      },
+      "friend": {
+        "meaning": "Vriend",
+        "exampleMeaning": "met een vriend spelen"
+      }
+    },
+    "kanji": {
+      "eyebrow": "Kanji",
+      "title": "Beheers de tekens",
+      "levelLabel": "Kies het JLPT-niveau voor de kanjivoorbeelden:",
+      "description": "Bij elke kanji zie je de on'yomi (Chinese lezing), de kun'yomi (Japanse lezing), de kernbetekenis en het JLPT-niveau: alles wat je nodig hebt in één oogopslag.",
+      "onLabel": "On:",
+      "kunLabel": "Kun:",
+      "sun": { "meaning": "Zon · Dag" },
+      "moon": { "meaning": "Maan · Maand" },
+      "mountain": { "meaning": "Berg" },
+      "river": { "meaning": "Rivier" },
+      "person": { "meaning": "Persoon" }
+    },
+    "grammar": {
+      "eyebrow": "Grammatica",
+      "title": "Leer zinspatronen",
+      "levelLabel": "Kies het JLPT-niveau voor de grammaticavoorbeelden:",
+      "description": "In Sukuro leer je grammatica aan de hand van praktische patronen. Elke les toont de opbouw, legt het gebruik uit en geeft een echte voorbeeldzin met vertaling.",
+      "p1": {
+        "label": "Eenvoudige bewering",
+        "explanation": "Stelt een feit vast of beschrijft iets. De meest fundamentele zinsbouw in het Japans.",
+        "translation": "Dit is een boek."
+      },
+      "p2": {
+        "label": "Handeling die bezig is",
+        "explanation": "Drukt een handeling uit die bezig is, of een toestand die voortduurt op het moment van spreken.",
+        "translation": "Ik ben Japans aan het studeren."
+      },
+      "p3": {
+        "label": "Zeggen wat je leuk vindt",
+        "explanation": "Wordt gebruikt om te zeggen dat je iets of iemand leuk vindt of graag mag.",
+        "translation": "Ik hou van Japans."
+      }
+    },
+    "kana": {
+      "eyebrow": "Kana",
+      "title": "Leer hiragana en katakana",
+      "description": "Sukuro helpt je ook een stevige leesbasis op te bouwen met beide Japanse lettergreepschriften.",
+      "hiragana": {
+        "title": "Hiragana",
+        "description": "Gebruikt voor oorspronkelijk Japanse woorden en grammaticale uitgangen."
+      },
+      "katakana": {
+        "title": "Katakana",
+        "description": "Vooral gebruikt voor buitenlandse woorden, namen en nadruk."
+      }
+    },
+    "jlpt": {
+      "eyebrow": "JLPT",
+      "title": "Kies je favoriete JLPT-niveau",
+      "description": "Je kunt je richten op het JLPT-niveau dat bij je doel past, van beginner tot gevorderd.",
+      "selectLabel": "Kies het niveau van je voorkeur:",
+      "favoriteLabel": "Gekozen niveau",
+      "levels": {
+        "n5": {
+          "label": "Beginner",
+          "focus": "De basis van alledaags Japans",
+          "description": "Richt zich op basiswoordenschat, essentiële kanji en eenvoudige zinspatronen voor dagelijkse gesprekken."
+        },
+        "n4": {
+          "label": "Elementair",
+          "focus": "Praktische communicatie uitbreiden",
+          "description": "Voegt meer grammatica en woordenschat toe om veelvoorkomende situaties en korte teksten te begrijpen."
+        },
+        "n3": {
+          "label": "Halfgevorderd",
+          "focus": "De brug naar vlot Japans in de praktijk",
+          "description": "Behandelt genuanceerdere grammatica en een bredere woordenschat uit echte gesprekken en media."
+        },
+        "n2": {
+          "label": "Hoger halfgevorderd",
+          "focus": "Sterk begrip en precisie",
+          "description": "Gericht op gevorderd lees- en luisterbegrip voor nieuws, formele situaties en complexe onderwerpen."
+        },
+        "n1": {
+          "label": "Gevorderd",
+          "focus": "Begrip op bijna moedertaalniveau",
+          "description": "Legt de nadruk op subtiele grammatica, abstracte onderwerpen en begrip op hoog niveau, dicht bij dat van moedertaalsprekers."
+        }
+      }
+    },
+    "examples": {
+      "vocab": {
+        "n5": {
+          "w1": { "meaning": "Water", "exampleMeaning": "water drinken" },
+          "w2": { "meaning": "Eten", "exampleMeaning": "ontbijten" },
+          "w3": { "meaning": "School", "exampleMeaning": "naar school gaan" },
+          "w4": { "meaning": "Vriend", "exampleMeaning": "met een vriend spelen" }
+        },
+        "n4": {
+          "w1": { "meaning": "Belofte", "exampleMeaning": "een belofte nakomen" },
+          "w2": { "meaning": "Ervaring", "exampleMeaning": "ervaring opdoen in het buitenland" },
+          "w3": { "meaning": "Herhaling", "exampleMeaning": "elke dag herhalen" },
+          "w4": { "meaning": "Hobby", "exampleMeaning": "mijn hobby is fotografie" }
+        },
+        "n3": {
+          "w1": { "meaning": "Milieu", "exampleMeaning": "nadenken over milieuproblemen" },
+          "w2": { "meaning": "Conclusie", "exampleMeaning": "eerst de conclusie geven" },
+          "w3": { "meaning": "Verwezenlijking", "exampleMeaning": "een droom verwezenlijken" },
+          "w4": { "meaning": "Passend", "exampleMeaning": "een passende uitdrukking kiezen" }
+        },
+        "n2": {
+          "w1": { "meaning": "Vraagstuk / Taak", "exampleMeaning": "een vraagstuk analyseren" },
+          "w2": { "meaning": "Logica", "exampleMeaning": "logisch uitleggen" },
+          "w3": { "meaning": "Verschijnsel", "exampleMeaning": "maatschappelijke verschijnselen onderzoeken" },
+          "w4": { "meaning": "Beleidsmaatregel", "exampleMeaning": "een nieuwe beleidsmaatregel invoeren" }
+        },
+        "n1": {
+          "w1": { "meaning": "Geestkracht / Gedrevenheid", "exampleMeaning": "een toespraak vol gedrevenheid" },
+          "w2": { "meaning": "Algemene bekendheid", "exampleMeaning": "regels grondig bekendmaken" },
+          "w3": { "meaning": "Gegrond / Redelijk", "exampleMeaning": "een weloverwogen oordeel vellen" },
+          "w4": { "meaning": "Categorie / Bereik", "exampleMeaning": "buiten je vakgebied gaan" }
+        }
+      },
+      "kanji": {
+        "n5": {
+          "k1": { "meaning": "Zon · Dag" },
+          "k2": { "meaning": "Maan · Maand" },
+          "k3": { "meaning": "Berg" },
+          "k4": { "meaning": "Rivier" },
+          "k5": { "meaning": "Persoon" }
+        },
+        "n4": {
+          "k1": { "meaning": "Passeren · Pendelen" },
+          "k2": { "meaning": "Bedrijf · Studie" },
+          "k3": { "meaning": "Speciaal" },
+          "k4": { "meaning": "Uitleggen" },
+          "k5": { "meaning": "Voortzetten" }
+        },
+        "n3": {
+          "k1": { "meaning": "Wennen" },
+          "k2": { "meaning": "Toestand" },
+          "k3": { "meaning": "Voorleggen · Indienen" },
+          "k4": { "meaning": "Plan · Voorstel" },
+          "k5": { "meaning": "Exploiteren" }
+        },
+        "n2": {
+          "k1": { "meaning": "Theorie · Betoog" },
+          "k2": { "meaning": "Verantwoordelijkheid" },
+          "k3": { "meaning": "Meten · Gissen" },
+          "k4": { "meaning": "Bewijs" },
+          "k5": { "meaning": "Leiden" }
+        },
+        "n1": {
+          "k1": { "meaning": "Zichtbaar maken" },
+          "k2": { "meaning": "Overweging" },
+          "k3": { "meaning": "Volgen" },
+          "k4": { "meaning": "Fijn · Gedetailleerd" },
+          "k5": { "meaning": "Stevig · Vast" }
+        }
+      },
+      "grammar": {
+        "n5": {
+          "g1": {
+            "label": "Eenvoudige bewering",
+            "explanation": "Stelt een feit vast of beschrijft iets in de eenvoudigste vorm.",
+            "translation": "Dit is een boek."
+          },
+          "g2": {
+            "label": "Zeggen wat je leuk vindt",
+            "explanation": "Wordt gebruikt om te zeggen wat je leuk vindt.",
+            "translation": "Ik hou van Japans."
+          }
+        },
+        "n4": {
+          "g1": {
+            "label": "Verplichting",
+            "explanation": "Drukt uit dat iets moet gebeuren.",
+            "translation": "Ik moet elke dag kanji oefenen."
+          },
+          "g2": {
+            "label": "Mening",
+            "explanation": "Drukt uit wat de spreker denkt.",
+            "translation": "Ik denk dat deze grammatica belangrijk is."
+          }
+        },
+        "n3": {
+          "g1": {
+            "label": "Doel / Wens",
+            "explanation": "Geeft een doel of een gewenst resultaat aan.",
+            "translation": "Ik oefen om Japans te kunnen spreken."
+          },
+          "g2": {
+            "label": "Vaste regel",
+            "explanation": "Geeft een regel, planning of afspraak aan die al vastligt.",
+            "translation": "In de les is het de regel dat we alleen Japans gebruiken."
+          }
+        },
+        "n2": {
+          "g1": {
+            "label": "Niet meer dan",
+            "explanation": "Benadrukt dat iets slechts / alleen maar dat is.",
+            "translation": "Dit is niet meer dan één voorbeeld."
+          },
+          "g2": {
+            "label": "Samen met",
+            "explanation": "Geeft aan dat de ene verandering met een andere gepaard gaat.",
+            "translation": "Naarmate je niveau stijgt, groeit ook je woordenschat."
+          }
+        },
+        "n1": {
+          "g1": {
+            "label": "Over / rond",
+            "explanation": "Wordt gebruikt voor debatten of kwesties rond een onderwerp.",
+            "translation": "Het debat over de onderwijshervorming gaat door."
+          },
+          "g2": {
+            "label": "Niet anders kunnen dan",
+            "explanation": "Drukt een onweerstaanbaar gevoel of een onweerstaanbare reactie uit.",
+            "translation": "Als ik dit verhaal hoor, kan ik niet anders dan verbaasd zijn."
+          }
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "AI",
+      "title": "Mogelijk gemaakt door AI",
+      "description": "Tik op de AI-knop op een flashcard en je krijgt direct in de app een heldere uitleg die rekening houdt met de context, gegenereerd door Google Gemini. Zelf verder zoeken hoeft niet.",
+      "wordMeaning": "Vaag, dubbelzinnig",
+      "askAi": "Vraag het AI",
+      "analyzing": "Analyseren...",
+      "resultHeader": "Sukuro AI · Uitleg",
+      "s1Title": "Betekenis",
+      "s1Body": "曖昧 (aimai) verwijst naar iets dat vaag of dubbelzinnig is, of dat helderheid mist. Het kan slaan op een antwoord, een gevoel, een regel of een situatie die niet duidelijk omschreven is. De kanji 曖 heeft de bijbetekenis van iets schemerigs of verborgens, terwijl 昧 aan duisternis doet denken. Samen schetsen ze een beeld van opzettelijke of onbedoelde vaagheid.",
+      "s2Title": "Gebruik",
+      "s2Body": "曖昧 is een な-adjectief: het wordt dus direct met zelfstandige naamwoorden verbonden (曖昧な + zelfstandig naamwoord) en wordt met に een bijwoord (曖昧に + werkwoord). Je komt het vaak tegen in uitdrukkingen als 曖昧な返事 (een vaag antwoord), 曖昧な態度 (een vrijblijvende houding) of 曖昧に答える (vaag antwoorden).",
+      "s3Title": "Culturele noot",
+      "s3Body": "In de Japanse communicatie wordt een rechtstreeks ‘nee’ vaak vermeden om de sociale harmonie (和, wa) te bewaren. 曖昧な言い方, een dubbelzinnige manier van spreken, is daarom heel gewoon in beleefde of zakelijke situaties. Deze subtiele, indirecte signalen leren lezen is de sleutel om echt Japans goed te begrijpen.",
+      "ex1Trans": "Hij gaf een vaag antwoord.",
+      "ex2Trans": "Die regel is dubbelzinnig.",
+      "ex3Trans": "Ze glimlachte dubbelzinnig.",
+      "reset": "Opnieuw proberen",
+      "examplesLabel": "Voorbeelden"
+    },
+    "cta": {
+      "eyebrow": "Aan de slag",
+      "title": "Klaar om te beginnen met leren?",
+      "description": "Download Sukuro gratis op Android of iOS en begin vandaag aan je Japanse avontuur."
+    }
+  },
+  "footer": {
+    "rights": "© 2026 Sukuro. Alle rechten voorbehouden.",
+    "links": "Links",
+    "social": "Social media"
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "lastUpdated": "Laatst bijgewerkt: 24 december 2026",
+    "intro": {
+      "title": "1. Inleiding",
+      "text": "Dit beleid beschrijft hoe Sukuro (de mobiele app en de website www.sukuro.org) met informatie omgaat. De verwerkingsverantwoordelijke is Florian Budniewski, een zelfstandige ontwikkelaar. Sukuro vraagt je niet om een account aan te maken. De app is gratis en wordt gefinancierd met advertenties."
+    },
+    "data": {
+      "title": "2. Gegevens die we verwerken",
+      "text": "Sukuro vraagt niet om je naam, e-mailadres of inloggegevens. Het gaat om de volgende informatie:",
+      "local": "Leervoorkeuren en voortgang (favorieten, filters, taal- en weergave-instellingen en welke kaarten je hebt gemeld): deze worden op je apparaat bewaard. Ze worden niet als profiel naar onze servers gestuurd.",
+      "account": "Anoniem account (vanaf versie 1.5.0): de eerste keer dat je een AI-functie gebruikt, maakt de app een anoniem account aan. Dat is een willekeurige identificatiecode zonder je naam of e-mailadres. Daaraan zijn je AI-credits gekoppeld, het aantal en de datums van je AI-verzoeken, en de beloningsadvertenties die je bekijkt om credits te verdienen. Had de app al een eerder anoniem account, dan wordt de identificatiecode daarvan bij het nieuwe account bewaard. Om misbruik te beperken slaan we ook een digitale vingerafdruk van je IP-adres op, niet het adres zelf.",
+      "reports": "Tellers voor de inhoud: wanneer een kaart wordt getoond, stuurt de app de identificatiecode van die kaart, zodat we kunnen tellen hoe vaak ze verschijnt. Wanneer je een kaart meldt, stuurt de app de identificatiecode ervan en de redencategorieën die je hebt gekozen, zodat we een teller op die kaart kunnen verhogen. Deze verzoeken bevatten niet je naam, geen account en geen apparaat-ID die wij opslaan.",
+      "technical": "Technische gegevens: Google Play of de App Store kan crashrapporten en basisstatistieken over het gebruik verzamelen volgens hun eigen privacybeleid. Sukuro gebruikt geen aparte analysedienst.",
+      "ads": "Advertenties: Google AdMob kan je advertentie-ID verwerken (IDFA op iOS, reclame-ID op Android), apparaatgegevens, je IP-adres (gebruikt voor een globale locatiebepaling en fraudepreventie) en interacties met advertenties (vertoningen en klikken). In de Europese Economische Ruimte en het Verenigd Koninkrijk wordt vóór de advertenties een toestemmingsformulier getoond. Weiger je waar toestemming vereist is, dan worden er geen advertenties geladen. Op iOS verschijnt de melding van App Tracking Transparency alleen als die toestemming tracking toestaat. In de Amerikaanse staten waar dit van toepassing is, wordt het bericht niet bij het starten getoond: via de privacyvoorkeuren in de app-instellingen kun je gepersonaliseerde advertenties weigeren, en advertenties blijven laden. Je kunt deze keuzes later wijzigen in de app-instellingen, wanneer het onderdeel met de privacyopties wordt getoond.",
+      "website": "Website: www.sukuro.org bewaart een cookie met de naam sukuro_locale om je taal te onthouden. Deze wordt niet gebruikt voor advertenties of analyse. De site gebruikt geen tracking- of analysetool."
+    },
+    "ai": {
+      "title": "3. Kunstmatige intelligentie",
+      "text": "Wanneer je om uitleg vraagt, stuurt Sukuro de tekst van de betreffende flashcard (en bij uitleg bij een quiz de tekst die op basis van die kaart is opgebouwd) via onze server naar Google Gemini. Het verzoek wordt gebruikt om de uitleg te genereren die in de app wordt getoond.",
+      "point1": "Deze verzoeken bevatten niet je naam of e-mailadres. Vanaf versie 1.5.0 gebruikt onze server je anonieme account om je credits te tellen, maar stuurt die het niet naar Google. De verzoeken bevatten de leerinhoud die nodig is om te antwoorden, zoals het woord, de lezing, de vertaling of het voorbeeld op de kaart.",
+      "point2": "Google verwerkt deze inhoud om het antwoord te maken. Of Google die gebruikt om zijn modellen te verbeteren, hangt af van de geldende voorwaarden van de Gemini API. Sukuro bewaart de uitleg die je opvraagt niet. De tekst van door de AI gegenereerde quizzen en leesteksten wordt op onze server opgeslagen, zonder koppeling met je account, zodat we die kunnen controleren en hergebruiken. Sukuro traint geen model met deze inhoud."
+    },
+    "legal": {
+      "title": "4. Doeleinden en rechtsgronden",
+      "text": "Waar de AVG (GDPR) of de UK GDPR van toepassing is:",
+      "point1": "Het aanbieden van de app, de AI-inhoud die je opvraagt en je AI-credits is noodzakelijk om de dienst te leveren.",
+      "point2": "De tellers voor vertoningen en meldingen zijn gebaseerd op ons gerechtvaardigd belang om flashcards te verbeteren en te controleren. Wat wordt opgeslagen is een teller op de kaart, geen profiel van jou. Het beperken van misbruik van de AI-functies, ook met de vingerafdruk van het IP-adres, is eveneens gebaseerd op ons gerechtvaardigd belang.",
+      "point3": "Gepersonaliseerde advertenties en tracking berusten op je toestemming, die wordt verzameld via het toestemmingsformulier van Google en, op iOS, via App Tracking Transparency. In de Amerikaanse staten waar dit van toepassing is, kun je met dezelfde privacyvoorkeuren de personalisatie van advertenties weigeren. Je kunt deze keuzes wijzigen via de privacyopties van de app, wanneer die worden getoond.",
+      "point4": "De taalcookie is gebaseerd op ons gerechtvaardigd belang om de site te tonen in de taal die je hebt gekozen."
+    },
+    "sharing": {
+      "title": "5. Ontvangers en doorgiften",
+      "text": "Wij verkopen geen persoonsgegevens. De diensten die gegevens kunnen ontvangen zijn:",
+      "google": "Google Gemini (Google LLC en gelieerde ondernemingen): ontvangt de kaarttekst die nodig is om uitleg te genereren. Zie het privacybeleid van Google.",
+      "admob": "Google AdMob (Google LLC): ontvangt advertentie-ID's, apparaat- en IP-gegevens en interacties met advertenties, volgens je toestemmingskeuzes. Vanaf versie 1.5.0 ontvangt het, wanneer je een beloningsadvertentie bekijkt, ook de identificatiecode van je anonieme account, zodat de credits op het juiste account terechtkomen. Zie het privacybeleid van Google.",
+      "supabase": "Supabase: host de database waarin de flashcards, de anonieme tellers en de anonieme accounts zijn opgeslagen, en geeft AI-verzoeken door. Verbindingslogboeken kunnen kortstondig een IP-adres bevatten, zoals bij elke server. We gebruiken die logboeken niet om je te identificeren.",
+      "note": "Sukuro gebruikt geen andere SDK voor analyse, advertenties of tracking.",
+      "transfers": "Google en Supabase kunnen gegevens buiten je land verwerken, onder meer in de Verenigde Staten. Waar de AVG dat vereist, berusten die doorgiften op de waarborgen van de aanbieder, zoals de modelcontractbepalingen van de Europese Commissie."
+    },
+    "storage": {
+      "title": "6. Bewaartermijnen",
+      "text": "Leergegevens blijven op je apparaat staan totdat je de app-gegevens wist of Sukuro verwijdert. Tellers blijven aan de kaart gekoppeld zolang ze nuttig zijn voor de inhoud. Vingerafdrukken van IP-adressen worden na ongeveer 2 dagen verwijderd, en bevestigingen van beloningsadvertenties na ongeveer 30 dagen. Een anoniem account dat 90 dagen niet is gebruikt, wordt gesloten en met zijn credits gearchiveerd; we bewaren dit archief 12 maanden om het account te herkennen en misbruik van credits te voorkomen, en je kunt ons vragen het te verwijderen. Door de AI gegenereerde quizzen en leesteksten worden bewaard zolang ze nuttig zijn voor de inhoud. Advertentiekeuzes worden door de toestemmingstools van Google op het apparaat bewaard totdat je ze wijzigt. De taalcookie blijft maximaal een jaar geldig."
+    },
+    "rights": {
+      "title": "7. Je rechten",
+      "text": "Als je in de Europese Economische Ruimte, het Verenigd Koninkrijk of een land met vergelijkbare regels bent, kun je vragen om inzage in, correctie of verwijdering van persoonsgegevens die we over je hebben, bezwaar maken tegen bepaalde verwerkingen of die laten beperken, en je toestemming voor advertenties intrekken zonder dat dit gevolgen heeft voor de verwerking die al heeft plaatsgevonden. De meeste gegevens staan op je apparaat: als je de app verwijdert, worden ze gewist. Het anonieme account voor de AI-functies wordt op onze server bewaard, zoals hierboven beschreven. Wanneer de privacyopties in de app worden getoond, kun je daarmee je advertentietoestemming wijzigen. Je kunt ook een klacht indienen bij de gegevensbeschermingsautoriteit van je land. Stuur ons een e-mail om een recht uit te oefenen. Omdat we geen identiteit opslaan, hebben we mogelijk voldoende details nodig om de gegevens te vinden."
+    },
+    "children": {
+      "title": "8. Kinderen",
+      "text": "Sukuro is een app voor een algemeen publiek om Japans te leren. Hij is niet gericht op kinderen jonger dan 16 jaar, en we verzamelen niet bewust persoonsgegevens van hen. Als je denkt dat een kind ons persoonsgegevens heeft gestuurd, neem dan contact met ons op en we verwijderen ze als we ze hebben."
+    },
+    "changes": {
+      "title": "9. Wijzigingen",
+      "text": "We kunnen dit beleid bijwerken wanneer de app of de site verandert. De datum bovenaan deze pagina is de datum van de huidige versie. De gedateerde versie geldt voor verwerkingen die plaatsvinden nadat ze is gepubliceerd."
+    },
+    "contact": {
+      "title": "10. Contact",
+      "text": "Voor een vraag over dit beleid of een verzoek over je gegevens:",
+      "name": "Florian Budniewski",
+      "email": "E-mail: {email}"
+    }
+  },
+  "support": {
+    "title": "Support",
+    "contact": {
+      "title": "Neem contact op",
+      "description": "Hulp nodig met Sukuro? Neem contact met ons op.",
+      "text": "Heb je vragen, problemen of feedback? Aarzel niet om ons een e-mail te sturen:"
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "q1": {
+        "q": "Blijft mijn leervoortgang bewaard als ik van apparaat wissel?",
+        "a": "Je voortgang wordt momenteel lokaal op je apparaat opgeslagen. Als je naar een nieuw apparaat overstapt of de app opnieuw installeert, wordt je voortgang gewist. Synchronisatie tussen apparaten wordt mogelijk in een toekomstige update toegevoegd."
+      },
+      "q2": {
+        "q": "Verzamelt Sukuro persoonsgegevens?",
+        "a": "Sukuro vereist geen registratie en vraagt niet om je naam of e-mailadres. Je leergegevens blijven op je apparaat. Vanaf versie 1.5.0 gebruiken de AI-functies een anoniem account om je credits te bewaren. De app gebruikt Google AdMob (dat een advertentie-ID kan verzamelen) voor advertenties en Google Gemini voor uitleg van AI. Lees ons privacybeleid voor alle details."
+      }
+    }
+  }
+}

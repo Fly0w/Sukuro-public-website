@@ -2,7 +2,7 @@
 const { t } = useI18n()
 const route = useRoute()
 
-const SITE_URL = 'https://sukuro-app.com'
+const SITE_URL = 'https://www.sukuro.org'
 
 // useLocaleHead génère automatiquement hreflang + og:locale pour toutes les langues
 const i18nHead = useLocaleHead({ addSeoAttributes: true })

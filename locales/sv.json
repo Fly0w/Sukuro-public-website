@@ -1,0 +1,391 @@
+{
+  "nav": {
+    "home": "Hem",
+    "about": "Om",
+    "privacy": "Integritetspolicy",
+    "support": "Support"
+  },
+  "landing": {
+    "hero": {
+      "title": "Lär dig japanska med Sukuro",
+      "subtitle": "Bemästra ordförråd, kanji och grammatik med våra smarta flashcards och AI-förklaringar.",
+      "getApp": "Hämta appen"
+    },
+    "creator": {
+      "title": "Några ord från skaparen",
+      "role": "Skaparen av Sukuro",
+      "message": "Japanska är ett språk fullt av nyanser, ofta svårt att bemästra om man inte har vuxit upp i Japan. Med invecklad grammatik och kanji som kan läsas på flera sätt kommer frustrationen lätt smygande.\n\nSukuro ändrar förutsättningarna. Tack vare sin AI tolkar appen uttryck som är starkt beroende av sammanhanget och gör din väg genom språket tydligare och enklare.\n\nSitter du på tåget? Tar du en fikapaus? Gör varje ledig stund till framsteg med våra smarta flashcards."
+    }
+  },
+  "about": {
+    "seoDescription": "Upptäck hur Sukuro hjälper dig att bemästra japanskt ordförråd, kanji och grammatik med smarta flashcards och AI-drivna förklaringar.",
+    "hero": {
+      "eyebrow": "Om Sukuro",
+      "titleBefore": "Din smarta följeslagare för att",
+      "titleHighlight": "lära dig japanska",
+      "subtitle": "Sukuro kombinerar JLPT-flashcards, strukturerade kanjistudier, grammatiska mönster och AI-drivna förklaringar — allt i en och samma fokuserade app."
+    },
+    "pillars": {
+      "vocabulary": {
+        "title": "Ordförråd",
+        "desc": "Flashcards med läsningar, betydelser och exempel"
+      },
+      "kanji": {
+        "title": "Kanji",
+        "desc": "Läsningar, betydelser och antal streck"
+      },
+      "grammar": {
+        "title": "Grammatik",
+        "desc": "Mönsterbaserade lektioner med exempel"
+      }
+    },
+    "vocab": {
+      "eyebrow": "Ordförråd",
+      "title": "Bygg upp ditt ordförråd",
+      "levelLabel": "Välj JLPT-nivå för ordförrådsexemplen:",
+      "description": "Lär dig nya ord med läsning på hiragana, romaji och betydelse. Varje kort har en exempelmening så att du ser ordet i sitt sammanhang.",
+      "water": {
+        "meaning": "Vatten",
+        "exampleMeaning": "att dricka vatten"
+      },
+      "eat": {
+        "meaning": "Att äta",
+        "exampleMeaning": "att äta frukost"
+      },
+      "school": {
+        "meaning": "Skola",
+        "exampleMeaning": "att gå till skolan"
+      },
+      "friend": {
+        "meaning": "Vän",
+        "exampleMeaning": "att leka med en vän"
+      }
+    },
+    "kanji": {
+      "eyebrow": "Kanji",
+      "title": "Bemästra skrivtecknen",
+      "levelLabel": "Välj JLPT-nivå för kanjiexemplen:",
+      "description": "Varje kanji visas med sin on'yomi (kinesisk läsning), kun'yomi (japansk läsning), grundbetydelse och JLPT-nivå — allt du behöver i en enda överblick.",
+      "onLabel": "On:",
+      "kunLabel": "Kun:",
+      "sun": { "meaning": "Sol · Dag" },
+      "moon": { "meaning": "Måne · Månad" },
+      "mountain": { "meaning": "Berg" },
+      "river": { "meaning": "Flod" },
+      "person": { "meaning": "Person" }
+    },
+    "grammar": {
+      "eyebrow": "Grammatik",
+      "title": "Lär dig meningsmönster",
+      "levelLabel": "Välj JLPT-nivå för grammatikexemplen:",
+      "description": "I Sukuro lärs grammatiken ut genom praktiska mönster. Varje lektion visar uppbyggnaden, förklarar användningen och ger en riktig exempelmening med översättning.",
+      "p1": {
+        "label": "Grundläggande påstående",
+        "explanation": "Konstaterar ett faktum eller beskriver något. Den mest grundläggande meningsbyggnaden på japanska.",
+        "translation": "Det här är en bok."
+      },
+      "p2": {
+        "label": "Pågående handling",
+        "explanation": "Uttrycker en pågående handling eller ett tillstånd som fortfarande råder i det ögonblick man talar.",
+        "translation": "Jag håller på att studera japanska."
+      },
+      "p3": {
+        "label": "Uttrycka vad man gillar",
+        "explanation": "Används för att uttrycka att man gillar eller tycker om något eller någon.",
+        "translation": "Jag gillar japanska."
+      }
+    },
+    "kana": {
+      "eyebrow": "Kana",
+      "title": "Lär dig hiragana och katakana",
+      "description": "Sukuro hjälper dig också att bygga en stabil läsgrund med båda de japanska stavelseskrifterna.",
+      "hiragana": {
+        "title": "Hiragana",
+        "description": "Används för inhemska japanska ord och grammatiska ändelser."
+      },
+      "katakana": {
+        "title": "Katakana",
+        "description": "Används främst för utländska ord, namn och betoning."
+      }
+    },
+    "jlpt": {
+      "eyebrow": "JLPT",
+      "title": "Välj din favoritnivå i JLPT",
+      "description": "Du kan inrikta dina studier på den JLPT-nivå som passar ditt mål, från nybörjare till avancerad.",
+      "selectLabel": "Välj önskad nivå:",
+      "favoriteLabel": "Vald nivå",
+      "levels": {
+        "n5": {
+          "label": "Nybörjare",
+          "focus": "Grunden i vardagsjapanska",
+          "description": "Fokuserar på grundläggande ordförråd, viktiga kanji och enkla meningsmönster för vardagliga samtal."
+        },
+        "n4": {
+          "label": "Grundnivå",
+          "focus": "Utveckla din praktiska kommunikation",
+          "description": "Introducerar mer grammatik och ordförråd så att du kan förstå vanliga situationer och korta textstycken."
+        },
+        "n3": {
+          "label": "Mellannivå",
+          "focus": "Bron till flyt i verkliga livet",
+          "description": "Tar upp mer nyanserad grammatik och ett bredare ordförråd som används i verkliga samtal och medier."
+        },
+        "n2": {
+          "label": "Övre mellannivå",
+          "focus": "Hög förståelse och precision",
+          "description": "Inriktar sig på avancerad läs- och hörförståelse för nyheter, formella sammanhang och komplexa ämnen."
+        },
+        "n1": {
+          "label": "Avancerad",
+          "focus": "Förståelse nära modersmålsnivå",
+          "description": "Lägger tonvikten på subtil grammatik, abstrakta ämnen och förståelse på hög nivå, nära hur modersmålstalare använder språket."
+        }
+      }
+    },
+    "examples": {
+      "vocab": {
+        "n5": {
+          "w1": { "meaning": "Vatten", "exampleMeaning": "att dricka vatten" },
+          "w2": { "meaning": "Att äta", "exampleMeaning": "att äta frukost" },
+          "w3": { "meaning": "Skola", "exampleMeaning": "att gå till skolan" },
+          "w4": { "meaning": "Vän", "exampleMeaning": "att leka med en vän" }
+        },
+        "n4": {
+          "w1": { "meaning": "Löfte", "exampleMeaning": "att hålla ett löfte" },
+          "w2": { "meaning": "Erfarenhet", "exampleMeaning": "att skaffa sig erfarenhet utomlands" },
+          "w3": { "meaning": "Repetition", "exampleMeaning": "att repetera varje dag" },
+          "w4": { "meaning": "Hobby", "exampleMeaning": "min hobby är fotografering" }
+        },
+        "n3": {
+          "w1": { "meaning": "Miljö", "exampleMeaning": "att fundera över miljöproblem" },
+          "w2": { "meaning": "Slutsats", "exampleMeaning": "att säga slutsatsen först" },
+          "w3": { "meaning": "Förverkligande", "exampleMeaning": "att förverkliga en dröm" },
+          "w4": { "meaning": "Lämplig", "exampleMeaning": "att välja ett lämpligt uttryck" }
+        },
+        "n2": {
+          "w1": { "meaning": "Utmaning / Uppgift", "exampleMeaning": "att analysera en utmaning" },
+          "w2": { "meaning": "Logik", "exampleMeaning": "att förklara logiskt" },
+          "w3": { "meaning": "Fenomen", "exampleMeaning": "att forska om samhällsfenomen" },
+          "w4": { "meaning": "Politisk åtgärd", "exampleMeaning": "att införa en ny åtgärd" }
+        },
+        "n1": {
+          "w1": { "meaning": "Kampanda / Glöd", "exampleMeaning": "ett tal fyllt av kampanda" },
+          "w2": { "meaning": "Allmän kännedom", "exampleMeaning": "att se till att reglerna blir ordentligt kända för alla" },
+          "w3": { "meaning": "Giltig / Rimlig", "exampleMeaning": "att göra en sund bedömning" },
+          "w4": { "meaning": "Kategori / Område", "exampleMeaning": "att gå utanför sitt expertområde" }
+        }
+      },
+      "kanji": {
+        "n5": {
+          "k1": { "meaning": "Sol · Dag" },
+          "k2": { "meaning": "Måne · Månad" },
+          "k3": { "meaning": "Berg" },
+          "k4": { "meaning": "Flod" },
+          "k5": { "meaning": "Person" }
+        },
+        "n4": {
+          "k1": { "meaning": "Passera · Pendla" },
+          "k2": { "meaning": "Yrke · Studier" },
+          "k3": { "meaning": "Speciell" },
+          "k4": { "meaning": "Förklara" },
+          "k5": { "meaning": "Fortsätta" }
+        },
+        "n3": {
+          "k1": { "meaning": "Vänja sig" },
+          "k2": { "meaning": "Tillstånd" },
+          "k3": { "meaning": "Lägga fram · Lämna in" },
+          "k4": { "meaning": "Plan · Förslag" },
+          "k5": { "meaning": "Driva" }
+        },
+        "n2": {
+          "k1": { "meaning": "Teori · Argument" },
+          "k2": { "meaning": "Ansvar" },
+          "k3": { "meaning": "Mäta · Gissa" },
+          "k4": { "meaning": "Bevis" },
+          "k5": { "meaning": "Vägleda" }
+        },
+        "n1": {
+          "k1": { "meaning": "Manifestera" },
+          "k2": { "meaning": "Omtanke" },
+          "k3": { "meaning": "Följa" },
+          "k4": { "meaning": "Fin · Detaljerad" },
+          "k5": { "meaning": "Solid · Fast" }
+        }
+      },
+      "grammar": {
+        "n5": {
+          "g1": {
+            "label": "Grundläggande påstående",
+            "explanation": "Konstaterar ett faktum eller beskriver något på enklaste sätt.",
+            "translation": "Det här är en bok."
+          },
+          "g2": {
+            "label": "Uttrycka vad man gillar",
+            "explanation": "Används för att uttrycka vad man gillar.",
+            "translation": "Jag gillar japanska."
+          }
+        },
+        "n4": {
+          "g1": {
+            "label": "Skyldighet",
+            "explanation": "Uttrycker att något måste göras.",
+            "translation": "Jag måste öva på kanji varje dag."
+          },
+          "g2": {
+            "label": "Åsikt",
+            "explanation": "Uttrycker vad talaren tycker.",
+            "translation": "Jag tycker att den här grammatiken är viktig."
+          }
+        },
+        "n3": {
+          "g1": {
+            "label": "Syfte / Önskan",
+            "explanation": "Anger ett syfte eller ett önskat resultat.",
+            "translation": "Jag övar för att kunna prata japanska."
+          },
+          "g2": {
+            "label": "Fastställd regel",
+            "explanation": "Visar en regel, ett schema eller en överenskommelse som redan är bestämd.",
+            "translation": "På lektionerna ska man bara använda japanska."
+          }
+        },
+        "n2": {
+          "g1": {
+            "label": "Inte mer än",
+            "explanation": "Betonar att något bara / endast är något visst.",
+            "translation": "Det här är inget mer än ett exempel."
+          },
+          "g2": {
+            "label": "I takt med",
+            "explanation": "Anger att en förändring följer med en annan.",
+            "translation": "I takt med att nivån höjs växer även ordförrådet."
+          }
+        },
+        "n1": {
+          "g1": {
+            "label": "Angående / kring",
+            "explanation": "Används om debatter eller tvistefrågor som rör ett ämne.",
+            "translation": "Debatten om utbildningsreformen fortsätter."
+          },
+          "g2": {
+            "label": "Kan inte låta bli",
+            "explanation": "Uttrycker en oemotståndlig känsla eller reaktion.",
+            "translation": "Jag kan inte låta bli att bli förvånad när jag hör den här historien."
+          }
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "AI",
+      "title": "Drivs av AI",
+      "description": "Tryck på AI-knappen på vilket flashcard som helst för att få en tydlig förklaring som tar hänsyn till sammanhanget, genererad av Google Gemini — direkt i appen, utan att behöva söka någon annanstans.",
+      "wordMeaning": "Vag, tvetydig",
+      "askAi": "Fråga AI",
+      "analyzing": "Analyserar...",
+      "resultHeader": "Sukuro AI · Förklaring",
+      "s1Title": "Betydelse",
+      "s1Body": "曖昧 (aimai) syftar på något som är vagt, tvetydigt eller otydligt. Det kan beskriva ett svar, en känsla, en regel eller en situation som inte är klart definierad. Kanjitecknet 曖 bär på en nyans av något dunkelt eller dolt, medan 昧 för tankarna till mörker — tillsammans målar de upp en bild av avsiktlig eller oavsiktlig vaghet.",
+      "s2Title": "Användning",
+      "s2Body": "曖昧 är ett な-adjektiv, så det kan kombineras direkt med substantiv (曖昧な + substantiv) och blir ett adverb med に (曖昧に + verb). Du kommer ofta att stöta på det i uttryck som 曖昧な返事 (ett vagt svar), 曖昧な態度 (en oförbindlig attityd) eller 曖昧に答える (att svara vagt).",
+      "s3Title": "Kulturell kommentar",
+      "s3Body": "I japansk kommunikation undviker man ofta ett rakt ”nej” för att bevara den sociala harmonin (和, wa). 曖昧な言い方 — ett tvetydigt sätt att uttrycka sig — är därför mycket vanligt i artiga eller yrkesmässiga sammanhang. Att lära sig läsa av dessa subtila, indirekta signaler är nyckeln till att verkligen förstå äkta japanska.",
+      "ex1Trans": "Han gav ett vagt svar.",
+      "ex2Trans": "Den regeln är tvetydig.",
+      "ex3Trans": "Hon log tvetydigt.",
+      "reset": "Försök igen",
+      "examplesLabel": "Exempel"
+    },
+    "cta": {
+      "eyebrow": "Kom igång",
+      "title": "Redo att börja lära dig?",
+      "description": "Ladda ner Sukuro gratis för Android eller iOS och börja din resa in i japanskan redan i dag."
+    }
+  },
+  "footer": {
+    "rights": "© 2026 Sukuro. Alla rättigheter förbehållna.",
+    "links": "Länkar",
+    "social": "Sociala medier"
+  },
+  "privacy": {
+    "title": "Integritetspolicy",
+    "lastUpdated": "Senast uppdaterad: 24 december 2026",
+    "intro": {
+      "title": "1. Inledning",
+      "text": "Denna policy beskriver hur Sukuro — mobilappen och webbplatsen www.sukuro.org — hanterar information. Personuppgiftsansvarig är Florian Budniewski, en oberoende utvecklare. Sukuro ber dig inte att skapa ett konto. Appen är gratis och finansieras med reklam."
+    },
+    "data": {
+      "title": "2. Uppgifter som vi behandlar",
+      "text": "Sukuro ber inte om ditt namn, din e-postadress eller dina inloggningsuppgifter. Den information det rör sig om är:",
+      "local": "Inlärningsinställningar och framsteg (favoriter, filter, språk- och visningsinställningar samt vilka kort du har rapporterat): sparas på din enhet. De skickas inte till våra servrar som en profil.",
+      "account": "Anonymt konto (från version 1.5.0): Första gången du använder en AI-funktion skapar appen ett anonymt konto, som är en slumpmässig identifierare utan ditt namn eller din e-postadress. Den är kopplad till dina AI-krediter, antalet och datumen för dina AI-förfrågningar samt de belöningsannonser du tittar på för att tjäna krediter. Om appen redan hade ett tidigare anonymt konto sparas dess identifierare tillsammans med det nya. För att begränsa missbruk lagrar vi även ett fingeravtryck av din IP-adress, inte själva adressen.",
+      "reports": "Innehållsräknare: När ett kort visas skickar appen kortets identifierare så att vi kan räkna visningar. När du rapporterar ett kort skickar appen kortets identifierare och de orsakskategorier du har valt, så att vi kan öka en räknare på det kortet. Dessa förfrågningar innehåller inte ditt namn, något konto eller någon enhetsidentifierare som vi lagrar.",
+      "technical": "Tekniska uppgifter: Google Play eller App Store kan samla in kraschrapporter och grundläggande användningsstatistik enligt sina egna integritetspolicyer. Sukuro använder ingen separat analystjänst.",
+      "ads": "Reklam: Google AdMob kan behandla din annonsidentifierare (IDFA på iOS, annons-ID på Android), enhetsinformation, IP-adress (används för ungefärlig plats och för att förebygga bedrägeri) och annonsinteraktioner (visningar och klick). Inom Europeiska ekonomiska samarbetsområdet och i Storbritannien visas ett samtyckesformulär före annonser. Om du nekar där samtycke krävs läses inga annonser in. På iOS visas frågan från App Tracking Transparency endast om det samtycket tillåter spårning. I berörda delstater i USA visas inte meddelandet vid start: Integritetsval i appens inställningar låter dig välja bort personanpassade annonser, och annonser fortsätter att läsas in. Du kan ändra dessa val senare i appens inställningar, när menyvalet för integritetsval visas.",
+      "website": "Webbplats: www.sukuro.org lagrar en cookie med namnet sukuro_locale för att komma ihåg ditt språk. Den används inte för reklam eller analys. Webbplatsen använder inget spårnings- eller analysverktyg."
+    },
+    "ai": {
+      "title": "3. Artificiell intelligens",
+      "text": "När du ber om en förklaring skickar Sukuro texten från det aktuella flashcardet — och, för en förklaring till ett quiz, den text som byggts utifrån det kortet — till Google Gemini via vår server. Förfrågan används för att generera den förklaring som visas i appen.",
+      "point1": "Dessa förfrågningar innehåller inte ditt namn eller din e-postadress. Från version 1.5.0 använder vår server ditt anonyma konto för att räkna dina krediter, men skickar det inte till Google. Förfrågningarna innehåller det studieinnehåll som behövs för att kunna svara, till exempel ordet, läsningen, översättningen eller exemplet på kortet.",
+      "point2": "Google behandlar detta innehåll för att ta fram svaret. Om Google använder det för att förbättra sina modeller beror på de gällande villkoren för Gemini API. Sukuro sparar inte de förklaringar du begär. Texten i quiz och lästexter som genererats av AI sparas på vår server, utan koppling till ditt konto, så att vi kan kontrollera och återanvända den. Sukuro tränar ingen modell på detta innehåll."
+    },
+    "legal": {
+      "title": "4. Ändamål och rättsliga grunder",
+      "text": "Där GDPR eller brittiska GDPR är tillämplig:",
+      "point1": "Att tillhandahålla appen, det AI-innehåll du begär och dina AI-krediter är nödvändigt för att utföra tjänsten.",
+      "point2": "Räknarna för visningar och rapporter grundar sig på vårt berättigade intresse av att rätta och övervaka flashcards. Den lagrade uppgiften är en räknare på kortet, inte en profil av dig. Att begränsa missbruk av AI-funktionerna, bland annat med hjälp av fingeravtrycket av IP-adressen, grundar sig också på vårt berättigade intresse.",
+      "point3": "Personanpassad reklam och spårning bygger på ditt samtycke, som inhämtas via Googles samtyckesformulär och, på iOS, App Tracking Transparency. I berörda delstater i USA låter samma integritetsval dig välja bort annonsanpassning. Du kan ändra dessa val via appens integritetsval när de visas.",
+      "point4": "Språkcookien grundar sig på vårt berättigade intresse av att visa webbplatsen på det språk du har valt."
+    },
+    "sharing": {
+      "title": "5. Mottagare och överföringar",
+      "text": "Vi säljer inte personuppgifter. De tjänster som kan ta emot uppgifter är:",
+      "google": "Google Gemini (Google LLC och dess närstående bolag): tar emot den korttext som behövs för att generera en förklaring. Se Googles integritetspolicy.",
+      "admob": "Google AdMob (Google LLC): tar emot annonsidentifierare, enhets- och IP-uppgifter samt annonsinteraktioner, i enlighet med dina samtyckesval. Från version 1.5.0 tar tjänsten även emot identifieraren för ditt anonyma konto när du tittar på en belöningsannons, så att krediterna hamnar på rätt konto. Se Googles integritetspolicy.",
+      "supabase": "Supabase: driftar databasen som lagrar flashcards, de anonyma räknarna och de anonyma kontona, och vidarebefordrar AI-förfrågningar. Anslutningsloggar kan kortvarigt innehålla en IP-adress, som på alla servrar. Vi använder inte dessa loggar för att identifiera dig.",
+      "note": "Sukuro använder inga andra SDK:er för analys, reklam eller spårning.",
+      "transfers": "Google och Supabase kan behandla uppgifter utanför ditt land, bland annat i USA. Där GDPR kräver det bygger dessa överföringar på leverantörens skyddsåtgärder, till exempel Europeiska kommissionens standardavtalsklausuler."
+    },
+    "storage": {
+      "title": "6. Lagringstid",
+      "text": "Inlärningsuppgifterna finns kvar på din enhet tills du rensar appens data eller avinstallerar Sukuro. Räknarna förblir knutna till kortet så länge de är till nytta för innehållet. Fingeravtryck av IP-adresser raderas efter ungefär 2 dagar och bekräftelser av belöningsannonser efter ungefär 30 dagar. Ett anonymt konto som inte har använts på 90 dagar stängs och arkiveras tillsammans med sina krediter; vi behåller arkivet i 12 månader för att känna igen kontot och förhindra missbruk av krediter, och du kan be oss att radera det. Quiz och lästexter som genererats av AI sparas så länge de är till nytta för innehållet. Annonsval sparas av Googles samtyckesverktyg på enheten tills du ändrar dem. Språkcookien gäller i upp till ett år."
+    },
+    "rights": {
+      "title": "7. Dina rättigheter",
+      "text": "Om du befinner dig inom Europeiska ekonomiska samarbetsområdet, i Storbritannien eller i ett land med liknande regler kan du begära att få tillgång till personuppgifter som vi har om dig eller att få dem rättade eller raderade, invända mot eller begränsa viss behandling samt återkalla ditt samtycke till reklam utan att det påverkar behandling som redan har utförts. De flesta uppgifterna finns på din enhet: om du avinstallerar appen raderas de. Det anonyma konto som används för AI-funktionerna sparas på vår server, enligt beskrivningen ovan. När integritetsvalen visas i appen kan du ändra ditt annonssamtycke där. Du kan också lämna in klagomål till dataskyddsmyndigheten i ditt land. Mejla oss för att utöva en rättighet. Eftersom vi inte lagrar någon identitet kan vi behöva tillräckligt med information för att hitta uppgifterna."
+    },
+    "children": {
+      "title": "8. Barn",
+      "text": "Sukuro är en app för att lära sig japanska som riktar sig till en bred publik. Den riktar sig inte till barn under 16 år, och vi samlar inte medvetet in personuppgifter från dem. Om du tror att ett barn har skickat personuppgifter till oss, kontakta oss så raderar vi dem om vi har dem."
+    },
+    "changes": {
+      "title": "9. Ändringar",
+      "text": "Vi kan komma att uppdatera denna policy när appen eller webbplatsen ändras. Datumet högst upp på den här sidan är datumet för den aktuella versionen. Den daterade versionen gäller för behandling som sker efter att den har publicerats."
+    },
+    "contact": {
+      "title": "10. Kontakt",
+      "text": "Om du har en fråga om denna policy eller en begäran som gäller dina uppgifter:",
+      "name": "Florian Budniewski",
+      "email": "E-post: {email}"
+    }
+  },
+  "support": {
+    "title": "Support",
+    "contact": {
+      "title": "Kontakta oss",
+      "description": "Behöver du hjälp med Sukuro? Hör av dig till oss.",
+      "text": "Om du har frågor, problem eller synpunkter är du varmt välkommen att kontakta oss via e-post:"
+    },
+    "faq": {
+      "title": "Vanliga frågor",
+      "q1": {
+        "q": "Sparas mina framsteg om jag byter enhet?",
+        "a": "Dina framsteg sparas för närvarande lokalt på din enhet. Om du byter till en ny enhet eller installerar om appen återställs dina framsteg. Synkronisering mellan enheter kan komma i en framtida uppdatering."
+      },
+      "q2": {
+        "q": "Samlar Sukuro in några personuppgifter?",
+        "a": "Sukuro kräver ingen registrering och ber inte om ditt namn eller din e-postadress. Dina inlärningsuppgifter finns kvar på din enhet. Från version 1.5.0 använder AI-funktionerna ett anonymt konto för att hålla reda på dina krediter. Appen använder Google AdMob för annonser (som kan samla in en annonsidentifierare) och Google Gemini för AI-förklaringar. Alla detaljer finns i vår integritetspolicy."
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Home (i18n strategy: no_prefix) -->
   <url>
-    <loc>https://sukuro-app.com/</loc>
+    <loc>https://www.sukuro.org/</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -10,7 +10,7 @@
 
   <!-- Privacy Policy -->
   <url>
-    <loc>https://sukuro-app.com/privacy-policy</loc>
+    <loc>https://www.sukuro.org/privacy-policy</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -18,7 +18,7 @@
 
   <!-- Support -->
   <url>
-    <loc>https://sukuro-app.com/support</loc>
+    <loc>https://www.sukuro.org/support</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

@@ -1,0 +1,391 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkında",
+    "privacy": "Gizlilik Politikası",
+    "support": "Destek"
+  },
+  "landing": {
+    "hero": {
+      "title": "Sukuro ile Japonca öğrenin",
+      "subtitle": "Akıllı kartlarımız ve yapay zeka açıklamalarımızla kelime, kanji ve dil bilgisinde ustalaşın.",
+      "getApp": "Uygulamayı edinin"
+    },
+    "creator": {
+      "title": "Geliştiriciden bir not",
+      "role": "Sukuro'nun yaratıcısı",
+      "message": "Japonca ince anlam farklarıyla dolu bir dildir; Japonya'da büyümediyseniz ona hâkim olmak çoğu zaman zordur. Karmaşık dil bilgisi ve birden fazla okunuşu olan kanjiler arasında insan kolayca yılabilir.\n\nSukuro işleri değiştiriyor. Uygulama, yapay zekası sayesinde anlamı büyük ölçüde bağlama bağlı ifadeleri çözer ve öğrenme yolunuzu daha anlaşılır ve sade hale getirir.\n\nTren yolculuğunda mısınız? Kahve molasında mı? Akıllı kartlarımızla her boş anınızı ilerlemeye dönüştürün."
+    }
+  },
+  "about": {
+    "seoDescription": "Sukuro'nun akıllı kartlar ve yapay zeka destekli açıklamalarla Japonca kelime, kanji ve dil bilgisinde ustalaşmanıza nasıl yardımcı olduğunu keşfedin.",
+    "hero": {
+      "eyebrow": "Sukuro hakkında",
+      "titleBefore": "Akıllı yol arkadaşınızla",
+      "titleHighlight": "Japonca öğrenin",
+      "subtitle": "Sukuro; JLPT kartlarını, düzenli kanji çalışmasını, dil bilgisi kalıplarını ve yapay zeka destekli açıklamaları tek bir odaklı uygulamada bir araya getirir."
+    },
+    "pillars": {
+      "vocabulary": {
+        "title": "Kelime",
+        "desc": "Okunuşları, anlamları ve örnekleriyle kartlar"
+      },
+      "kanji": {
+        "title": "Kanji",
+        "desc": "Okunuşlar, anlamlar ve vuruş sayısı"
+      },
+      "grammar": {
+        "title": "Dil bilgisi",
+        "desc": "Örneklerle kalıp temelli dersler"
+      }
+    },
+    "vocab": {
+      "eyebrow": "Kelime",
+      "title": "Kelime dağarcığınızı oluşturun",
+      "levelLabel": "Kelime örnekleri için JLPT seviyesi seçin:",
+      "description": "Yeni kelimeleri hiragana okunuşu, romaji ve anlamıyla öğrenin. Her kartta, kelimeyi bağlam içinde görmeniz için bir örnek cümle bulunur.",
+      "water": {
+        "meaning": "Su",
+        "exampleMeaning": "su içmek"
+      },
+      "eat": {
+        "meaning": "Yemek yemek",
+        "exampleMeaning": "kahvaltı yapmak"
+      },
+      "school": {
+        "meaning": "Okul",
+        "exampleMeaning": "okula gitmek"
+      },
+      "friend": {
+        "meaning": "Arkadaş",
+        "exampleMeaning": "arkadaşla oynamak"
+      }
+    },
+    "kanji": {
+      "eyebrow": "Kanji",
+      "title": "Karakterlerde ustalaşın",
+      "levelLabel": "Kanji örnekleri için JLPT seviyesi seçin:",
+      "description": "Her kanji; on'yomi (Çince okunuş), kun'yomi (Japonca okunuş), temel anlam ve JLPT seviyesiyle sunulur — ihtiyacınız olan her şey tek bakışta.",
+      "onLabel": "On:",
+      "kunLabel": "Kun:",
+      "sun": { "meaning": "Güneş · Gün" },
+      "moon": { "meaning": "Ay (gökyüzü) · Ay (takvim)" },
+      "mountain": { "meaning": "Dağ" },
+      "river": { "meaning": "Nehir" },
+      "person": { "meaning": "İnsan" }
+    },
+    "grammar": {
+      "eyebrow": "Dil bilgisi",
+      "title": "Cümle kalıplarını öğrenin",
+      "levelLabel": "Dil bilgisi örnekleri için JLPT seviyesi seçin:",
+      "description": "Sukuro'da dil bilgisi pratik kalıplarla öğretilir. Her ders yapıyı gösterir, kullanımı açıklar ve çevirisiyle birlikte gerçek bir örnek cümle verir.",
+      "p1": {
+        "label": "Temel bildirme",
+        "explanation": "Bir gerçeği belirtir veya bir şeyi tanımlar. Japoncadaki en temel cümle yapısıdır.",
+        "translation": "Bu bir kitaptır."
+      },
+      "p2": {
+        "label": "Süren eylem",
+        "explanation": "Konuşma anında devam eden bir eylemi veya süren bir durumu ifade eder.",
+        "translation": "Japonca çalışıyorum."
+      },
+      "p3": {
+        "label": "Beğeni belirtme",
+        "explanation": "Bir şeyi veya birini sevdiğinizi ya da beğendiğinizi ifade etmek için kullanılır.",
+        "translation": "Japoncayı seviyorum."
+      }
+    },
+    "kana": {
+      "eyebrow": "Kana",
+      "title": "Hiragana ve katakana öğrenin",
+      "description": "Sukuro, Japoncanın her iki hece alfabesiyle sağlam bir okuma temeli oluşturmanıza da yardımcı olur.",
+      "hiragana": {
+        "title": "Hiragana",
+        "description": "Öz Japonca kelimeler ve dil bilgisi ekleri için kullanılır."
+      },
+      "katakana": {
+        "title": "Katakana",
+        "description": "Çoğunlukla yabancı kelimeler, adlar ve vurgu için kullanılır."
+      }
+    },
+    "jlpt": {
+      "eyebrow": "JLPT",
+      "title": "Favori JLPT seviyenizi seçin",
+      "description": "Başlangıçtan ileri düzeye, hedefinize uyan JLPT seviyesine odaklanarak çalışabilirsiniz.",
+      "selectLabel": "Tercih ettiğiniz seviyeyi seçin:",
+      "favoriteLabel": "Seçilen seviye",
+      "levels": {
+        "n5": {
+          "label": "Başlangıç",
+          "focus": "Günlük Japoncanın temeli",
+          "description": "Temel kelimelere, gerekli kanjilere ve günlük konuşma için basit cümle kalıplarına odaklanır."
+        },
+        "n4": {
+          "label": "Temel",
+          "focus": "Pratik iletişimi geliştirme",
+          "description": "Sık karşılaşılan durumları ve kısa metinleri anlamanız için daha fazla dil bilgisi ve kelime sunar."
+        },
+        "n3": {
+          "label": "Orta",
+          "focus": "Gerçek hayatta akıcılığa köprü",
+          "description": "Gerçek konuşmalarda ve medyada kullanılan daha ince dil bilgisi yapılarını ve daha geniş bir kelime dağarcığını kapsar."
+        },
+        "n2": {
+          "label": "Orta üstü",
+          "focus": "Yüksek kavrama ve kesinlik",
+          "description": "Haberler, resmî bağlamlar ve karmaşık konular için ileri düzey okuma ve dinleme becerisini hedefler."
+        },
+        "n1": {
+          "label": "İleri",
+          "focus": "Ana dili konuşurlarına yakın kavrayış",
+          "description": "İnce dil bilgisi yapılarına, soyut konulara ve ana dili konuşanların kullanımına yakın üst düzey kavrayışa ağırlık verir."
+        }
+      }
+    },
+    "examples": {
+      "vocab": {
+        "n5": {
+          "w1": { "meaning": "Su", "exampleMeaning": "su içmek" },
+          "w2": { "meaning": "Yemek yemek", "exampleMeaning": "kahvaltı yapmak" },
+          "w3": { "meaning": "Okul", "exampleMeaning": "okula gitmek" },
+          "w4": { "meaning": "Arkadaş", "exampleMeaning": "arkadaşla oynamak" }
+        },
+        "n4": {
+          "w1": { "meaning": "Söz", "exampleMeaning": "sözünü tutmak" },
+          "w2": { "meaning": "Deneyim", "exampleMeaning": "yurt dışında deneyim kazanmak" },
+          "w3": { "meaning": "Tekrar", "exampleMeaning": "her gün tekrar yapmak" },
+          "w4": { "meaning": "Hobi", "exampleMeaning": "hobim fotoğrafçılık" }
+        },
+        "n3": {
+          "w1": { "meaning": "Çevre", "exampleMeaning": "çevre sorunlarını düşünmek" },
+          "w2": { "meaning": "Sonuç", "exampleMeaning": "önce sonucu söylemek" },
+          "w3": { "meaning": "Gerçekleştirme", "exampleMeaning": "bir hayali gerçekleştirmek" },
+          "w4": { "meaning": "Uygun", "exampleMeaning": "uygun bir ifade seçmek" }
+        },
+        "n2": {
+          "w1": { "meaning": "Sorun / Görev", "exampleMeaning": "bir sorunu analiz etmek" },
+          "w2": { "meaning": "Mantık", "exampleMeaning": "mantıklı bir şekilde açıklamak" },
+          "w3": { "meaning": "Olgu", "exampleMeaning": "toplumsal olguları araştırmak" },
+          "w4": { "meaning": "Politika önlemi", "exampleMeaning": "yeni bir önlem uygulamaya koymak" }
+        },
+        "n1": {
+          "w1": { "meaning": "Azim / Coşku", "exampleMeaning": "azim dolu bir konuşma" },
+          "w2": { "meaning": "Herkese duyurma", "exampleMeaning": "kuralları herkese eksiksiz biçimde duyurmak" },
+          "w3": { "meaning": "Makul / Yerinde", "exampleMeaning": "yerinde bir karar vermek" },
+          "w4": { "meaning": "Kategori / Kapsam", "exampleMeaning": "uzmanlık alanının dışına çıkmak" }
+        }
+      },
+      "kanji": {
+        "n5": {
+          "k1": { "meaning": "Güneş · Gün" },
+          "k2": { "meaning": "Ay (gökyüzü) · Ay (takvim)" },
+          "k3": { "meaning": "Dağ" },
+          "k4": { "meaning": "Nehir" },
+          "k5": { "meaning": "İnsan" }
+        },
+        "n4": {
+          "k1": { "meaning": "Geçmek · Gidip gelmek" },
+          "k2": { "meaning": "İş · Öğrenim" },
+          "k3": { "meaning": "Özel" },
+          "k4": { "meaning": "Açıklamak" },
+          "k5": { "meaning": "Devam etmek" }
+        },
+        "n3": {
+          "k1": { "meaning": "Alışmak" },
+          "k2": { "meaning": "Durum" },
+          "k3": { "meaning": "Sunmak · Teslim etmek" },
+          "k4": { "meaning": "Plan · Öneri" },
+          "k5": { "meaning": "İşletmek" }
+        },
+        "n2": {
+          "k1": { "meaning": "Kuram · Sav" },
+          "k2": { "meaning": "Sorumluluk" },
+          "k3": { "meaning": "Ölçmek · Tahmin etmek" },
+          "k4": { "meaning": "Kanıt" },
+          "k5": { "meaning": "Yol göstermek" }
+        },
+        "n1": {
+          "k1": { "meaning": "Açığa çıkmak" },
+          "k2": { "meaning": "Düşünüp tartma" },
+          "k3": { "meaning": "Uymak" },
+          "k4": { "meaning": "İnce · Ayrıntılı" },
+          "k5": { "meaning": "Sağlam · Sıkı" }
+        }
+      },
+      "grammar": {
+        "n5": {
+          "g1": {
+            "label": "Temel bildirme",
+            "explanation": "Bir gerçeği en sade biçimde belirtir veya bir şeyi tanımlar.",
+            "translation": "Bu bir kitaptır."
+          },
+          "g2": {
+            "label": "Beğeni belirtme",
+            "explanation": "Neyi sevdiğinizi ifade etmek için kullanılır.",
+            "translation": "Japoncayı seviyorum."
+          }
+        },
+        "n4": {
+          "g1": {
+            "label": "Zorunluluk",
+            "explanation": "Bir şeyin yapılması gerektiğini ifade eder.",
+            "translation": "Her gün kanji alıştırması yapmalıyım."
+          },
+          "g2": {
+            "label": "Görüş",
+            "explanation": "Konuşanın ne düşündüğünü ifade eder.",
+            "translation": "Bence bu dil bilgisi konusu önemli."
+          }
+        },
+        "n3": {
+          "g1": {
+            "label": "Amaç / Dilek",
+            "explanation": "Bir amacı veya istenen bir sonucu belirtir.",
+            "translation": "Japonca konuşabilmek için alıştırma yapıyorum."
+          },
+          "g2": {
+            "label": "Yerleşik kural",
+            "explanation": "Önceden kararlaştırılmış bir kuralı, programı veya düzenlemeyi gösterir.",
+            "translation": "Derste yalnızca Japonca kullanmamız kuraldır."
+          }
+        },
+        "n2": {
+          "g1": {
+            "label": "…den ibaret",
+            "explanation": "Bir şeyin yalnızca / sadece o kadar olduğunu vurgular.",
+            "translation": "Bu, örneklerden yalnızca biridir."
+          },
+          "g2": {
+            "label": "…ile birlikte",
+            "explanation": "Bir değişimin başka bir değişime eşlik ettiğini belirtir.",
+            "translation": "Seviyeniz yükseldikçe kelime dağarcığınız da genişler."
+          }
+        },
+        "n1": {
+          "g1": {
+            "label": "…üzerine / …etrafında",
+            "explanation": "Bir konu etrafındaki tartışmalar veya meseleler için kullanılır.",
+            "translation": "Eğitim reformu üzerine tartışmalar sürüyor."
+          },
+          "g2": {
+            "label": "…maktan kendini alamamak",
+            "explanation": "Karşı konulamayan bir duyguyu veya tepkiyi ifade eder.",
+            "translation": "Bu hikâyeyi duyunca şaşırmaktan kendimi alamıyorum."
+          }
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "AI",
+      "title": "Yapay zeka destekli",
+      "description": "Herhangi bir karttaki AI düğmesine dokunun; Google Gemini tarafından üretilen, bağlama duyarlı ve anlaşılır bir açıklama doğrudan uygulamanın içinde karşınıza çıksın. Ayrıca arama yapmanız gerekmez.",
+      "wordMeaning": "Belirsiz, muğlak",
+      "askAi": "AI'ya sor",
+      "analyzing": "Analiz ediliyor...",
+      "resultHeader": "Sukuro AI · Açıklama",
+      "s1Title": "Anlam",
+      "s1Body": "曖昧 (aimai), belirsiz, muğlak veya açıklıktan yoksun bir şeyi anlatır. Net biçimde tanımlanmamış bir cevabı, duyguyu, kuralı veya durumu niteleyebilir. 曖 kanjisi loş ya da gizli bir şey çağrışımı taşırken 昧 karanlığı ve bulanıklığı akla getirir — ikisi birlikte, kasıtlı veya kendiliğinden oluşan bir belirsizlik tablosu çizer.",
+      "s2Title": "Kullanım",
+      "s2Body": "曖昧 bir な sıfatıdır; bu nedenle adlarla doğrudan birleşir (曖昧な + ad) ve に ile zarfa dönüşür (曖昧に + fiil). Bu sözcükle sık sık 曖昧な返事 (belirsiz bir cevap), 曖昧な態度 (net olmayan bir tavır) veya 曖昧に答える (üstü kapalı cevap vermek) gibi ifadelerde karşılaşırsınız.",
+      "s3Title": "Kültür notu",
+      "s3Body": "Japon iletişiminde toplumsal uyumu (和, wa) korumak için doğrudan “hayır” demekten çoğu zaman kaçınılır. Bu yüzden 曖昧な言い方 — muğlak bir konuşma biçimi — nezaket gerektiren veya profesyonel ortamlarda çok yaygındır. Bu ince, dolaylı işaretleri okumayı öğrenmek, gerçek Japoncayı tam olarak anlamanın anahtarıdır.",
+      "ex1Trans": "Belirsiz bir cevap verdi.",
+      "ex2Trans": "O kural muğlak.",
+      "ex3Trans": "Belli belirsiz gülümsedi.",
+      "reset": "Tekrar dene",
+      "examplesLabel": "Örnekler"
+    },
+    "cta": {
+      "eyebrow": "Başlayın",
+      "title": "Öğrenmeye hazır mısınız?",
+      "description": "Sukuro'yu Android veya iOS için ücretsiz indirin ve Japonca yolculuğunuza bugün başlayın."
+    }
+  },
+  "footer": {
+    "rights": "© 2026 Sukuro. Tüm hakları saklıdır.",
+    "links": "Bağlantılar",
+    "social": "Sosyal medya"
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "lastUpdated": "Son güncelleme: 24 Aralık 2026",
+    "intro": {
+      "title": "1. Giriş",
+      "text": "Bu politika, Sukuro'nun — mobil uygulama ve www.sukuro.org web sitesinin — bilgileri nasıl işlediğini açıklar. Veri sorumlusu, bağımsız bir geliştirici olan Florian Budniewski'dir. Sukuro sizden hesap oluşturmanızı istemez. Uygulama ücretsizdir ve gelirini reklamlardan sağlar."
+    },
+    "data": {
+      "title": "2. İşlediğimiz veriler",
+      "text": "Sukuro adınızı, e-posta adresinizi veya hesap giriş bilgilerinizi istemez. Söz konusu bilgiler şunlardır:",
+      "local": "Öğrenme tercihleri ve ilerleme (favoriler, filtreler, dil ve görüntüleme ayarları ve hangi kartları bildirdiğiniz): cihazınızda tutulur. Sunucularımıza bir profil olarak gönderilmez.",
+      "account": "Anonim hesap (1.5.0 sürümünden itibaren): bir yapay zeka özelliğini ilk kez kullandığınızda uygulama anonim bir hesap oluşturur; bu, adınızı veya e-posta adresinizi içermeyen rastgele bir tanımlayıcıdır. Bu hesap; AI kredilerinizle, yapay zeka isteklerinizin sayısı ve tarihleriyle ve kredi kazanmak için izlediğiniz ödüllü reklamlarla ilişkilendirilir. Uygulamada daha önceden bir anonim hesap bulunuyorsa, onun tanımlayıcısı yenisiyle birlikte saklanır. Kötüye kullanımı sınırlamak için ayrıca IP adresinizin kendisini değil, ondan türetilen bir parmak izini saklarız.",
+      "reports": "İçerik sayaçları: bir kart gösterildiğinde, gösterim sayısını tutabilmemiz için uygulama kartın tanımlayıcısını gönderir. Bir kartı bildirdiğinizde, o karttaki bir sayacı artırabilmemiz için uygulama kartın tanımlayıcısını ve seçtiğiniz neden kategorilerini gönderir. Bu istekler adınızı, bir hesabı veya bizim sakladığımız bir cihaz tanımlayıcısını içermez.",
+      "technical": "Teknik veriler: Google Play veya App Store, kendi gizlilik politikaları uyarınca çökme raporları ve temel kullanım istatistikleri toplayabilir. Sukuro ayrı bir analiz hizmeti kullanmaz.",
+      "ads": "Reklamcılık: Google AdMob reklam tanımlayıcınızı (iOS'ta IDFA, Android'de reklam kimliği), cihaz bilgilerini, IP adresini (yaklaşık konum belirleme ve dolandırıcılığı önleme amacıyla kullanılır) ve reklam etkileşimlerini (gösterimler ve tıklamalar) işleyebilir. Avrupa Ekonomik Alanı'nda ve Birleşik Krallık'ta reklamlardan önce bir onay formu gösterilir. Onayın gerekli olduğu yerlerde reddederseniz reklamlar yüklenmez. iOS'ta App Tracking Transparency istemi yalnızca bu onay izlemeye izin veriyorsa görünür. İlgili ABD eyaletlerinde mesaj açılışta gösterilmez: uygulama ayarlarındaki “Gizlilik tercihleri” kişiselleştirilmiş reklamları devre dışı bırakmanızı sağlar ve reklamlar yüklenmeye devam eder. Bu tercihleri daha sonra, gizlilik seçenekleri girişi gösterildiğinde uygulama ayarlarından değiştirebilirsiniz.",
+      "website": "Web sitesi: www.sukuro.org, dilinizi hatırlamak için sukuro_locale adlı bir çerez saklar. Bu çerez reklam veya analiz amacıyla kullanılmaz. Site bir izleme veya analiz aracı kullanmaz."
+    },
+    "ai": {
+      "title": "3. Yapay zeka",
+      "text": "Bir açıklama istediğinizde Sukuro, ilgili kartın metnini — sınav açıklaması için de o karttan oluşturulan metni — sunucumuz üzerinden Google Gemini'ye gönderir. İstek, uygulamada gösterilen açıklamayı üretmek için kullanılır.",
+      "point1": "Bu istekler adınızı veya e-postanızı içermez. 1.5.0 sürümünden itibaren sunucumuz kredilerinizi saymak için anonim hesabınızı kullanır, ancak onu Google'a göndermez. İstekler, yanıt vermek için gereken öğrenme içeriğini, örneğin karttaki kelimeyi, okunuşu, çeviriyi veya örneği içerir.",
+      "point2": "Google yanıtı üretmek için bu içeriği işler. Google'ın bunu modellerini geliştirmek için kullanıp kullanmadığı, güncel Gemini API koşullarına bağlıdır. Sukuro istediğiniz açıklamaları saklamaz. Yapay zekanın ürettiği sınavların ve okuma parçalarının metni, kontrol edip yeniden kullanabilmemiz için, hesabınızla bağlantı kurulmadan sunucumuza kaydedilir. Sukuro bu içerikle herhangi bir model eğitmez."
+    },
+    "legal": {
+      "title": "4. Amaçlar ve hukuki dayanaklar",
+      "text": "GDPR veya UK GDPR'ın uygulandığı durumlarda:",
+      "point1": "Uygulamanın, istediğiniz yapay zeka içeriğinin ve AI kredilerinizin sağlanması, hizmetin yerine getirilmesi için gereklidir.",
+      "point2": "Gösterim ve kart bildirimi sayaçları, kartları düzeltme ve takip etme konusundaki meşru menfaatimize dayanır. Saklanan veri, sizin bir profiliniz değil, kart üzerindeki bir sayaçtır. IP adresi parmak izinin kullanılması dahil, yapay zeka özelliklerinin kötüye kullanımının sınırlandırılması da meşru menfaatimize dayanır.",
+      "point3": "Kişiselleştirilmiş reklamcılık ve izleme, Google'ın onay formu ve iOS'ta App Tracking Transparency aracılığıyla alınan onayınıza dayanır. İlgili ABD eyaletlerinde aynı gizlilik tercihleri, reklam kişiselleştirmesini devre dışı bırakmanızı sağlar. Bu tercihleri, gösterildiklerinde uygulamanın gizlilik seçeneklerinden değiştirebilirsiniz.",
+      "point4": "Dil çerezi, siteyi seçtiğiniz dilde gösterme konusundaki meşru menfaatimize dayanır."
+    },
+    "sharing": {
+      "title": "5. Alıcılar ve aktarımlar",
+      "text": "Kişisel verileri satmayız. Veri alabilecek hizmetler şunlardır:",
+      "google": "Google Gemini (Google LLC ve bağlı kuruluşları): açıklama üretmek için gereken kart metnini alır. Google'ın gizlilik politikasına bakın.",
+      "admob": "Google AdMob (Google LLC): onay tercihlerinize göre reklam tanımlayıcılarını, cihaz ve IP verilerini ve reklam etkileşimlerini alır. 1.5.0 sürümünden itibaren, ödüllü bir reklam izlediğinizde, kredilerin doğru hesaba geçmesi için anonim hesabınızın tanımlayıcısını da alır. Google'ın gizlilik politikasına bakın.",
+      "supabase": "Supabase: kartları, anonim sayaçları ve anonim hesapları saklayan veritabanını barındırır ve yapay zeka isteklerini iletir. Bağlantı günlükleri, her sunucuda olduğu gibi, kısa süreliğine bir IP adresi içerebilir. Bu günlükleri kimliğinizi belirlemek için kullanmayız.",
+      "note": "Sukuro başka herhangi bir analiz, reklam veya izleme SDK'sı kullanmaz.",
+      "transfers": "Google ve Supabase, verileri Amerika Birleşik Devletleri dahil, ülkeniz dışında işleyebilir. GDPR'ın gerektirdiği durumlarda bu aktarımlar, Avrupa Komisyonu'nun standart sözleşme maddeleri gibi sağlayıcının güvencelerine dayanır."
+    },
+    "storage": {
+      "title": "6. Saklama süresi",
+      "text": "Öğrenme verileri, uygulama verilerini temizleyene veya Sukuro'yu kaldırana kadar cihazınızda kalır. Sayaçlar, içerik için yararlı oldukları sürece karta bağlı kalır. IP adresi parmak izleri yaklaşık 2 gün sonra, ödüllü reklam onayları ise yaklaşık 30 gün sonra silinir. 90 gün boyunca kullanılmamış bir anonim hesap kapatılır ve kredileriyle birlikte arşivlenir; bu arşivi, hesabı tanımak ve kredilerin kötüye kullanımını önlemek için 12 ay saklarız ve arşivin silinmesini bizden isteyebilirsiniz. Yapay zekanın ürettiği sınavlar ve okuma parçaları, içerik için yararlı oldukları sürece saklanır. Reklam tercihleri, siz değiştirene kadar Google'ın onay araçları tarafından cihazda saklanır. Dil çerezi en fazla bir yıl geçerlidir."
+    },
+    "rights": {
+      "title": "7. Haklarınız",
+      "text": "Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta veya benzer kurallara sahip bir ülkede bulunuyorsanız, hakkınızda tuttuğumuz kişisel verilere erişmeyi, bunların düzeltilmesini veya silinmesini isteyebilir, belirli işlemlere itiraz edebilir veya bunların kısıtlanmasını isteyebilir ve reklam onayınızı, hâlihazırda gerçekleştirilmiş işlemeyi etkilemeden geri çekebilirsiniz. Verilerin çoğu cihazınızdadır: uygulamayı kaldırmak bunları siler. Yapay zeka özellikleri için kullanılan anonim hesap, yukarıda açıklandığı gibi sunucumuzda tutulur. Uygulama içi gizlilik seçenekleri, gösterildiklerinde reklam onayını değiştirmenizi sağlar. Ayrıca ülkenizin veri koruma kurumuna şikâyette bulunabilirsiniz. Bir hakkınızı kullanmak için bize e-posta gönderin. Kimlik bilgisi saklamadığımız için verileri bulabilmemiz adına yeterli ayrıntıya ihtiyaç duyabiliriz."
+    },
+    "children": {
+      "title": "8. Çocuklar",
+      "text": "Sukuro, Japonca öğrenmeye yönelik, genel kitleye hitap eden bir uygulamadır. 16 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri gönderdiğini düşünüyorsanız bizimle iletişime geçin; bu veriler bizde bulunuyorsa sileriz."
+    },
+    "changes": {
+      "title": "9. Değişiklikler",
+      "text": "Uygulama veya site değiştiğinde bu politikayı güncelleyebiliriz. Bu sayfanın üst kısmındaki tarih, geçerli sürümün tarihidir. Tarihli sürüm, yayımlanmasından sonra gerçekleşen işlemeler için geçerlidir."
+    },
+    "contact": {
+      "title": "10. İletişim",
+      "text": "Bu politikayla ilgili bir soru veya verilerinizle ilgili bir talep için:",
+      "name": "Florian Budniewski",
+      "email": "E-posta: {email}"
+    }
+  },
+  "support": {
+    "title": "Destek",
+    "contact": {
+      "title": "Bize Ulaşın",
+      "description": "Sukuro ile ilgili yardıma mı ihtiyacınız var? Bizimle iletişime geçin.",
+      "text": "Sorularınız, yaşadığınız sorunlar veya geri bildirimleriniz varsa bize e-postayla ulaşmaktan çekinmeyin:"
+    },
+    "faq": {
+      "title": "Sıkça Sorulan Sorular",
+      "q1": {
+        "q": "Cihaz değiştirirsem öğrenme ilerlemem korunur mu?",
+        "a": "İlerlemeniz şu anda cihazınızda yerel olarak saklanır. Yeni bir cihaza geçmek veya uygulamayı yeniden yüklemek ilerlemenizi sıfırlar. Cihazlar arası eşitleme ileride bir güncellemeyle eklenebilir."
+      },
+      "q2": {
+        "q": "Sukuro kişisel veri topluyor mu?",
+        "a": "Sukuro kayıt olmanızı gerektirmez ve adınızı veya e-posta adresinizi istemez. Öğrenme verileriniz cihazınızda kalır. 1.5.0 sürümünden itibaren yapay zeka özellikleri, kredilerinizi saklamak için anonim bir hesap kullanır. Uygulama reklamlar için Google AdMob'u (reklam tanımlayıcısı toplayabilir) ve yapay zeka açıklamaları için Google Gemini'yi kullanır. Tüm ayrıntılar için Gizlilik Politikamıza bakın."
+      }
+    }
+  }
+}

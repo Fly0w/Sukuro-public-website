@@ -24,31 +24,32 @@
   },
   "privacy": {
     "title": "Chính sách bảo mật",
-    "lastUpdated": "Cập nhật lần cuối: ngày 19 tháng 11 năm 2026",
+    "lastUpdated": "Cập nhật lần cuối: ngày 24 tháng 12 năm 2026",
     "intro": {
       "title": "1. Giới thiệu",
-      "text": "Chính sách này mô tả cách Sukuro — ứng dụng di động và trang web sukuro-app.com — xử lý thông tin. Bên kiểm soát là Florian Budniewski, nhà phát triển độc lập. Sukuro không yêu cầu tạo tài khoản. Ứng dụng miễn phí và được duy trì bằng quảng cáo."
+      "text": "Chính sách này mô tả cách Sukuro — ứng dụng di động và trang web www.sukuro.org — xử lý thông tin. Bên kiểm soát là Florian Budniewski, nhà phát triển độc lập. Sukuro không yêu cầu tạo tài khoản. Ứng dụng miễn phí và được duy trì bằng quảng cáo."
     },
     "data": {
       "title": "2. Dữ liệu chúng tôi xử lý",
       "text": "Sukuro không hỏi tên, địa chỉ email hay thông tin đăng nhập tài khoản. Thông tin liên quan là:",
-      "local": "Tùy chọn và tiến trình học (mục yêu thích, bộ lọc, tín dụng AI, ngôn ngữ, cách hiển thị và các thẻ bạn đã báo cáo): nằm trên thiết bị của bạn. Chúng không được gửi tới máy chủ của chúng tôi như một hồ sơ.",
+      "local": "Tùy chọn và tiến trình học (mục yêu thích, bộ lọc, ngôn ngữ, cách hiển thị và các thẻ bạn đã báo cáo): nằm trên thiết bị của bạn. Chúng không được gửi tới máy chủ của chúng tôi như một hồ sơ.",
+      "account": "Tài khoản ẩn danh (từ phiên bản 1.5.0): lần đầu bạn dùng một tính năng AI, ứng dụng tạo một tài khoản ẩn danh, tức là một mã định danh ngẫu nhiên không có tên hay địa chỉ email của bạn. Tài khoản này gắn với tín dụng AI, số lần và ngày bạn gửi yêu cầu AI, cùng các quảng cáo có thưởng bạn xem để nhận tín dụng. Nếu trước đó ứng dụng đã có một tài khoản ẩn danh, mã định danh cũ được giữ cùng tài khoản mới. Để hạn chế lạm dụng, chúng tôi cũng lưu dấu vân tay (giá trị đối chiếu) của địa chỉ IP, không lưu chính địa chỉ đó.",
       "reports": "Bộ đếm nội dung: khi một thẻ được hiển thị, ứng dụng gửi mã định danh của thẻ để đếm số lần xuất hiện. Khi bạn báo cáo một thẻ, ứng dụng gửi mã định danh và các nhóm lý do đã chọn, để tăng bộ đếm trên thẻ đó. Các yêu cầu này không gồm tên, tài khoản, hay mã định danh thiết bị mà chúng tôi lưu.",
       "technical": "Dữ liệu kỹ thuật: Google Play hoặc App Store có thể thu thập báo cáo sự cố và thống kê sử dụng cơ bản theo chính sách của họ. Sukuro không dùng dịch vụ phân tích riêng.",
       "ads": "Quảng cáo: Google AdMob có thể xử lý mã định danh quảng cáo (IDFA trên iOS, ID quảng cáo trên Android), thông tin thiết bị, địa chỉ IP (vị trí gần đúng và chống gian lận) cùng tương tác với quảng cáo (lượt hiển thị, lượt nhấp). Tại Khu vực Kinh tế Châu Âu và Vương quốc Anh, một biểu mẫu đồng ý hiện ra trước quảng cáo. Nếu bạn từ chối khi cần có sự đồng ý, quảng cáo không được tải. Trên iOS, hộp thoại App Tracking Transparency chỉ hiện nếu sự đồng ý đó cho phép theo dõi. Tại các tiểu bang Hoa Kỳ áp dụng, thông báo không hiện lúc mở ứng dụng: mục Tùy chọn quyền riêng tư trong phần cài đặt cho phép từ chối quảng cáo được cá nhân hóa, và quảng cáo vẫn được tải. Bạn có thể đổi các lựa chọn này sau trong phần cài đặt ứng dụng, khi mục tùy chọn quyền riêng tư được hiển thị.",
-      "website": "Trang web: sukuro-app.com lưu một cookie tên sukuro_locale để nhớ ngôn ngữ. Cookie này không dùng cho quảng cáo hay phân tích. Trang không dùng công cụ theo dõi hoặc phân tích."
+      "website": "Trang web: www.sukuro.org lưu một cookie tên sukuro_locale để nhớ ngôn ngữ. Cookie này không dùng cho quảng cáo hay phân tích. Trang không dùng công cụ theo dõi hoặc phân tích."
     },
     "ai": {
       "title": "3. Trí tuệ nhân tạo",
       "text": "Khi bạn xin một lời giải thích, Sukuro gửi văn bản của thẻ liên quan — và với giải thích bài kiểm tra, văn bản được dựng từ thẻ đó — tới Google Gemini qua máy chủ của chúng tôi. Yêu cầu dùng để tạo lời giải thích hiện trong ứng dụng.",
-      "point1": "Các yêu cầu này không gồm tên, email hay tài khoản. Chúng chứa nội dung học cần để trả lời, như từ, cách đọc, bản dịch hoặc ví dụ trên thẻ.",
-      "point2": "Google xử lý nội dung này để tạo câu trả lời. Việc Google có dùng nó để cải thiện mô hình hay không phụ thuộc vào điều khoản Gemini API đang có hiệu lực. Sukuro không lưu lịch sử câu hỏi của bạn và không huấn luyện mô hình bằng nội dung này."
+      "point1": "Các yêu cầu này không gồm tên hay email của bạn. Từ phiên bản 1.5.0, máy chủ của chúng tôi dùng tài khoản ẩn danh để tính tín dụng, nhưng không gửi tài khoản này cho Google. Các yêu cầu chứa nội dung học cần để trả lời, như từ, cách đọc, bản dịch hoặc ví dụ trên thẻ.",
+      "point2": "Google xử lý nội dung này để tạo câu trả lời. Việc Google có dùng nó để cải thiện mô hình hay không phụ thuộc vào điều khoản Gemini API đang có hiệu lực. Sukuro không lưu các lời giải thích bạn yêu cầu. Văn bản của bài kiểm tra và bài đọc do AI tạo được lưu trên máy chủ của chúng tôi, không gắn với tài khoản của bạn, để chúng tôi kiểm tra và dùng lại. Sukuro không huấn luyện mô hình bằng nội dung này."
     },
     "legal": {
       "title": "4. Mục đích và cơ sở pháp lý",
       "text": "Khi GDPR hoặc GDPR của Vương quốc Anh được áp dụng:",
-      "point1": "Việc cung cấp ứng dụng và lời giải thích AI mà bạn yêu cầu là cần thiết để thực hiện dịch vụ.",
-      "point2": "Bộ đếm lượt xuất hiện và báo cáo dựa trên lợi ích chính đáng của chúng tôi trong việc sửa và theo dõi thẻ. Dữ liệu được lưu là bộ đếm gắn với thẻ, không phải hồ sơ của bạn.",
+      "point1": "Việc cung cấp ứng dụng, nội dung AI mà bạn yêu cầu và tín dụng AI của bạn là cần thiết để thực hiện dịch vụ.",
+      "point2": "Bộ đếm lượt xuất hiện và báo cáo dựa trên lợi ích chính đáng của chúng tôi trong việc sửa và theo dõi thẻ. Dữ liệu được lưu là bộ đếm gắn với thẻ, không phải hồ sơ của bạn. Việc hạn chế lạm dụng các tính năng AI, kể cả bằng dấu vân tay của địa chỉ IP, cũng dựa trên lợi ích chính đáng của chúng tôi.",
       "point3": "Quảng cáo được cá nhân hóa và việc theo dõi dựa trên sự đồng ý của bạn, thu qua biểu mẫu của Google và trên iOS qua App Tracking Transparency. Tại các tiểu bang Hoa Kỳ áp dụng, cùng các tùy chọn đó cho phép từ chối cá nhân hóa quảng cáo. Bạn có thể đổi các lựa chọn này trong tùy chọn quyền riêng tư của ứng dụng khi chúng được hiển thị.",
       "point4": "Cookie ngôn ngữ dựa trên lợi ích chính đáng của chúng tôi trong việc hiển thị trang bằng ngôn ngữ đã chọn."
     },
@@ -56,18 +57,18 @@
       "title": "5. Bên nhận và việc chuyển dữ liệu",
       "text": "Chúng tôi không bán dữ liệu cá nhân. Các dịch vụ có thể nhận dữ liệu là:",
       "google": "Google Gemini (Google LLC và các công ty liên kết): nhận văn bản thẻ cần để tạo lời giải thích. Xem chính sách quyền riêng tư của Google.",
-      "admob": "Google AdMob (Google LLC): nhận mã định danh quảng cáo, dữ liệu thiết bị và IP, cùng tương tác quảng cáo, theo lựa chọn đồng ý của bạn. Xem chính sách quyền riêng tư của Google.",
-      "supabase": "Supabase: lưu trữ cơ sở dữ liệu chứa thẻ và các bộ đếm ẩn danh, đồng thời chuyển tiếp yêu cầu AI. Nhật ký kết nối có thể chứa địa chỉ IP trong thời gian ngắn, như mọi máy chủ. Chúng tôi không dùng các nhật ký đó để nhận dạng bạn.",
+      "admob": "Google AdMob (Google LLC): nhận mã định danh quảng cáo, dữ liệu thiết bị và IP, cùng tương tác quảng cáo, theo lựa chọn đồng ý của bạn. Từ phiên bản 1.5.0, khi bạn xem quảng cáo có thưởng, dịch vụ này cũng nhận mã định danh của tài khoản ẩn danh để tín dụng được cộng vào đúng tài khoản. Xem chính sách quyền riêng tư của Google.",
+      "supabase": "Supabase: lưu trữ cơ sở dữ liệu chứa thẻ, các bộ đếm ẩn danh và các tài khoản ẩn danh, đồng thời chuyển tiếp yêu cầu AI. Nhật ký kết nối có thể chứa địa chỉ IP trong thời gian ngắn, như mọi máy chủ. Chúng tôi không dùng các nhật ký đó để nhận dạng bạn.",
       "note": "Sukuro không dùng SDK phân tích, quảng cáo hoặc theo dõi nào khác.",
       "transfers": "Google và Supabase có thể xử lý dữ liệu bên ngoài quốc gia của bạn, kể cả tại Hoa Kỳ. Khi GDPR yêu cầu, các lần chuyển này dựa trên biện pháp bảo vệ của nhà cung cấp, đặc biệt là các điều khoản hợp đồng tiêu chuẩn của Ủy ban Châu Âu."
     },
     "storage": {
       "title": "6. Thời gian lưu",
-      "text": "Dữ liệu học ở trên thiết bị cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ Sukuro. Bộ đếm gắn với thẻ chừng nào còn hữu ích cho nội dung. Sukuro không lưu lịch sử câu hỏi đã gửi cho AI. Lựa chọn quảng cáo được công cụ đồng ý của Google giữ trên thiết bị cho đến khi bạn đổi chúng. Cookie ngôn ngữ tồn tại tối đa một năm."
+      "text": "Dữ liệu học ở trên thiết bị cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ Sukuro. Bộ đếm gắn với thẻ chừng nào còn hữu ích cho nội dung. Dấu vân tay của địa chỉ IP được xóa sau khoảng 2 ngày, và xác nhận quảng cáo có thưởng sau khoảng 30 ngày. Tài khoản ẩn danh không được dùng trong 90 ngày sẽ bị đóng và lưu trữ cùng số tín dụng; chúng tôi giữ bản lưu trữ này trong 12 tháng để nhận ra tài khoản và ngăn lạm dụng tín dụng, và bạn có thể yêu cầu chúng tôi xóa. Bài kiểm tra và bài đọc do AI tạo được giữ chừng nào còn hữu ích cho nội dung. Lựa chọn quảng cáo được công cụ đồng ý của Google giữ trên thiết bị cho đến khi bạn đổi chúng. Cookie ngôn ngữ tồn tại tối đa một năm."
     },
     "rights": {
       "title": "7. Quyền của bạn",
-      "text": "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh, hoặc một quốc gia có quy định tương tự, bạn có thể yêu cầu truy cập, sửa hoặc xóa dữ liệu cá nhân mà chúng tôi giữ về bạn, phản đối hoặc hạn chế một số hoạt động xử lý, và rút sự đồng ý quảng cáo mà không ảnh hưởng đến việc xử lý đã thực hiện. Sukuro không có tài khoản, nên phần lớn dữ liệu nằm trên thiết bị: gỡ ứng dụng sẽ xóa dữ liệu đó, và tùy chọn quyền riêng tư trong ứng dụng cho phép đổi sự đồng ý quảng cáo khi chúng được hiển thị. Bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu của quốc gia mình. Để thực hiện một quyền, hãy gửi email cho chúng tôi. Vì chúng tôi không lưu danh tính, có thể cần đủ chi tiết để tìm dữ liệu."
+      "text": "Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh, hoặc một quốc gia có quy định tương tự, bạn có thể yêu cầu truy cập, sửa hoặc xóa dữ liệu cá nhân mà chúng tôi giữ về bạn, phản đối hoặc hạn chế một số hoạt động xử lý, và rút sự đồng ý quảng cáo mà không ảnh hưởng đến việc xử lý đã thực hiện. Phần lớn dữ liệu nằm trên thiết bị: gỡ ứng dụng sẽ xóa dữ liệu đó. Tài khoản ẩn danh dùng cho các tính năng AI được lưu trên máy chủ của chúng tôi, như đã nêu ở trên. Tùy chọn quyền riêng tư trong ứng dụng cho phép đổi sự đồng ý quảng cáo khi chúng được hiển thị. Bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu của quốc gia mình. Để thực hiện một quyền, hãy gửi email cho chúng tôi. Vì chúng tôi không lưu danh tính, có thể cần đủ chi tiết để tìm dữ liệu."
     },
     "children": {
       "title": "8. Trẻ em",
@@ -99,7 +100,7 @@
       },
       "q2": {
         "q": "Sukuro có thu thập dữ liệu cá nhân không?",
-        "a": "Sukuro không yêu cầu tài khoản và không thu thập thông tin cá nhân. Dữ liệu học tập của bạn lưu trên thiết bị. Ứng dụng sử dụng Google AdMob cho quảng cáo (có thể thu thập mã định danh quảng cáo) và Google Gemini cho giải thích AI. Xem Chính sách bảo mật của chúng tôi để biết đầy đủ."
+        "a": "Sukuro không yêu cầu đăng ký và không hỏi tên hay địa chỉ email của bạn. Dữ liệu học tập của bạn lưu trên thiết bị. Từ phiên bản 1.5.0, các tính năng AI dùng một tài khoản ẩn danh để lưu tín dụng của bạn. Ứng dụng sử dụng Google AdMob cho quảng cáo (có thể thu thập mã định danh quảng cáo) và Google Gemini cho giải thích AI. Xem Chính sách bảo mật của chúng tôi để biết đầy đủ."
       }
     }
   },
@@ -109,16 +110,16 @@
       "eyebrow": "Về Sukuro",
       "titleBefore": "Người đồng hành thông minh để",
       "titleHighlight": "học tiếng Nhật",
-      "subtitle": "Sukuro kết hợp thẻ ghi nhớ lặp lại ngắt quãng, học kanji có hệ thống, mẫu ngữ pháp và giải thích AI — tất cả trong một ứng dụng tập trung."
+      "subtitle": "Sukuro kết hợp thẻ ghi nhớ JLPT, học kanji có hệ thống, mẫu ngữ pháp và giải thích AI — tất cả trong một ứng dụng tập trung."
     },
     "pillars": {
       "vocabulary": {
         "title": "Từ vựng",
-        "desc": "Thẻ ghi nhớ thông minh với lặp lại ngắt quãng"
+        "desc": "Thẻ ghi nhớ có cách đọc, nghĩa và ví dụ"
       },
       "kanji": {
         "title": "Kanji",
-        "desc": "Âm đọc, nghĩa và thứ tự nét"
+        "desc": "Âm đọc, nghĩa và số nét"
       },
       "grammar": {
         "title": "Ngữ pháp",

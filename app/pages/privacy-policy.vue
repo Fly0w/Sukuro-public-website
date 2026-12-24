@@ -37,6 +37,7 @@ useSeoMeta({
         </p>
         <ul class="list-disc list-outside ml-5 space-y-2 marker:text-primary/50">
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.local') }}</li>
+          <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.account') }}</li>
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.reports') }}</li>
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.technical') }}</li>
           <li class="text-[15px] text-muted-foreground leading-relaxed">{{ t('privacy.data.ads') }}</li>

@@ -8,31 +8,31 @@
   "landing": {
     "hero": {
       "title": "Apprenez le japonais avec Sukuro",
-      "subtitle": "Maîtrisez le vocabulaire, les kanjis et la grammaire avec nos flashcards intelligentes et explications IA.",
+      "subtitle": "Maîtrisez le vocabulaire, les kanjis et la grammaire avec nos flashcards intelligentes et explications AI.",
       "getApp": "Obtenir l'application"
     },
     "creator": {
       "title": "Un mot du créateur",
       "role": "Créateur de Sukuro",
-      "message": "Le japonais est une langue de nuances, souvent difficile à maîtriser sans être né sur l’archipel. Entre la grammaire complexe et les kanjis aux multiples lectures, la frustration est vite arrivée.\n\nSukuro change la donne. Grâce à son IA, l'application décrypte pour vous les termes les plus contextuels et simplifie votre apprentissage.\n\nUn trajet en train ? Une pause café ? Transformez chaque temps mort en progrès avec nos flashcards intelligentes."
+      "message": "Le japonais est une langue de nuances, souvent difficile à maîtriser sans être né sur l’archipel. Entre la grammaire complexe et les kanjis aux multiples lectures, la frustration est vite arrivée.\n\nSukuro change la donne. Grâce à son AI, l'application décrypte pour vous les termes les plus contextuels et simplifie votre apprentissage.\n\nUn trajet en train ? Une pause café ? Transformez chaque temps mort en progrès avec nos flashcards intelligentes."
     }
   },
   "about": {
-    "seoDescription": "Découvrez comment Sukuro vous aide à maîtriser le vocabulaire, les kanji et la grammaire japonais grâce aux flashcards intelligentes et aux explications par IA.",
+    "seoDescription": "Découvrez comment Sukuro vous aide à maîtriser le vocabulaire, les kanji et la grammaire japonais grâce aux flashcards intelligentes et aux explications par AI.",
     "hero": {
       "eyebrow": "À propos de Sukuro",
       "titleBefore": "Votre compagnon pour",
       "titleHighlight": "apprendre le japonais",
-      "subtitle": "Sukuro combine les flashcards à répétition espacée, l’étude structurée des kanji, des modèles de grammaire et des explications par IA — le tout dans une seule appli ciblée."
+      "subtitle": "Sukuro combine des flashcards JLPT, l’étude structurée des kanji, des modèles de grammaire et des explications par AI — le tout dans une seule appli ciblée."
     },
     "pillars": {
       "vocabulary": {
         "title": "Vocabulaire",
-        "desc": "Flashcards intelligentes avec répétition espacée"
+        "desc": "Flashcards avec lecture, sens et exemples"
       },
       "kanji": {
         "title": "Kanji",
-        "desc": "Lectures, sens et ordre des traits"
+        "desc": "Lectures, sens et nombre de traits"
       },
       "grammar": {
         "title": "Grammaire",
@@ -396,13 +396,13 @@
       }
     },
     "ai": {
-      "eyebrow": "IA",
-      "title": "Propulsé par l'IA",
-      "description": "Appuyez sur le bouton IA de n'importe quelle fiche pour obtenir une explication claire et contextualisée générée par Google Gemini — directement dans l'application, sans chercher ailleurs.",
+      "eyebrow": "AI",
+      "title": "Propulsé par l'AI",
+      "description": "Appuyez sur le bouton AI de n'importe quelle fiche pour obtenir une explication claire et contextualisée générée par Google Gemini — directement dans l'application, sans chercher ailleurs.",
       "wordMeaning": "Vague, ambigu",
-      "askAi": "Demander à l'IA",
+      "askAi": "Demander à l'AI",
       "analyzing": "Analyse en cours...",
-      "resultHeader": "Sukuro IA · Explication",
+      "resultHeader": "Sukuro AI · Explication",
       "s1Title": "Signification",
       "s1Body": "曖昧 (aimai) désigne quelque chose de vague, d'ambigu ou de peu clair. Ce terme peut s'appliquer à une réponse, un sentiment, une règle ou une situation manquant de précision. Le kanji 曖 évoque quelque chose de sombre ou de dissimulé, tandis que 昧 désigne également l'obscurité — ensemble, ils décrivent ce qui est intentionnellement ou involontairement flou.",
       "s2Title": "Utilisation",
@@ -428,31 +428,32 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "lastUpdated": "Dernière mise à jour : 19 novembre 2026",
+    "lastUpdated": "Dernière mise à jour : 24 décembre 2026",
     "intro": {
       "title": "1. Introduction",
-      "text": "Cette politique décrit comment Sukuro — l'application mobile et le site sukuro-app.com — traite des informations. Le responsable du traitement est Florian Budniewski, développeur indépendant. Sukuro ne demande pas de créer un compte. L'application est gratuite et financée par la publicité."
+      "text": "Cette politique décrit comment Sukuro — l'application mobile et le site www.sukuro.org — traite des informations. Le responsable du traitement est Florian Budniewski, développeur indépendant. Sukuro ne demande pas de créer un compte. L'application est gratuite et financée par la publicité."
     },
     "data": {
       "title": "2. Données traitées",
       "text": "Sukuro ne demande ni votre nom, ni votre adresse e-mail, ni d'identifiants de compte. Les informations concernées sont :",
-      "local": "Préférences et progression (favoris, filtres, crédits IA, langue, affichage, et les cartes que vous avez signalées) : elles restent sur votre appareil. Elles ne sont pas envoyées à nos serveurs sous forme de profil.",
+      "local": "Préférences et progression (favoris, filtres, langue, affichage, et les cartes que vous avez signalées) : elles restent sur votre appareil. Elles ne sont pas envoyées à nos serveurs sous forme de profil.",
+      "account": "Compte anonyme (à partir de la version 1.5.0) : la première fois que vous utilisez une fonction d'AI, l'application crée un compte anonyme, c'est-à-dire un identifiant aléatoire, sans votre nom ni votre adresse e-mail. Il est lié à vos crédits AI, au nombre et aux dates de vos demandes à l'AI, et aux publicités récompensées que vous regardez pour gagner des crédits. Si l'application avait déjà eu un compte anonyme, l'identifiant de celui-ci est conservé avec le nouveau. Pour limiter les abus, nous enregistrons aussi une empreinte de votre adresse IP, et non l'adresse elle-même.",
       "reports": "Compteurs de contenu : lorsqu'une carte s'affiche, l'application envoie son identifiant pour compter les apparitions. Lorsque vous signalez une carte, l'application envoie son identifiant et les catégories de motif choisies, afin d'augmenter un compteur sur cette carte. Ces envois ne contiennent pas votre nom, un compte, ni un identifiant d'appareil que nous conservons.",
       "technical": "Données techniques : Google Play ou l'App Store peuvent collecter des rapports de plantage et des statistiques d'usage élémentaires, selon leurs propres politiques. Sukuro n'utilise pas d'outil d'analyse distinct.",
       "ads": "Publicité : Google AdMob peut traiter votre identifiant publicitaire (IDFA sur iOS, identifiant publicitaire sur Android), des informations sur l'appareil, l'adresse IP (localisation approximative et prévention de la fraude) et les interactions avec les annonces (affichages, clics). Dans l'Espace économique européen et au Royaume-Uni, un formulaire de consentement s'affiche avant les publicités. Si vous refusez alors que le consentement est requis, les annonces ne sont pas chargées. Sur iOS, l'invite App Tracking Transparency n'apparaît que si ce consentement autorise le suivi. Dans les États américains concernés, le message ne s'affiche pas au lancement : l'entrée Choix de confidentialité, dans les réglages, permet de refuser la personnalisation des annonces, qui continuent de se charger. Vous pouvez modifier ces choix plus tard dans les réglages de l'application, lorsque l'entrée des options de confidentialité est proposée.",
-      "website": "Site web : sukuro-app.com enregistre un cookie nommé sukuro_locale pour mémoriser la langue. Il ne sert ni à la publicité ni à la mesure d'audience. Le site n'utilise pas d'outil de suivi ou d'analyse."
+      "website": "Site web : www.sukuro.org enregistre un cookie nommé sukuro_locale pour mémoriser la langue. Il ne sert ni à la publicité ni à la mesure d'audience. Le site n'utilise pas d'outil de suivi ou d'analyse."
     },
     "ai": {
       "title": "3. Intelligence artificielle",
       "text": "Lorsque vous demandez une explication, Sukuro envoie le texte de la carte concernée — et, pour une explication de quiz, le texte construit à partir de cette carte — à Google Gemini, via notre serveur. L'envoi sert à produire l'explication affichée dans l'application.",
-      "point1": "Ces requêtes ne contiennent pas votre nom, votre e-mail ni un compte. Elles contiennent le contenu pédagogique nécessaire, comme le mot, la lecture, la traduction ou l'exemple de la carte.",
-      "point2": "Google traite ce contenu pour produire la réponse. L'usage éventuel de ces textes pour améliorer les modèles de Google dépend des conditions en vigueur de l'API Gemini. Sukuro ne conserve pas d'historique de vos questions et n'entraîne pas de modèle avec ces contenus."
+      "point1": "Ces requêtes ne contiennent ni votre nom ni votre e-mail. À partir de la version 1.5.0, notre serveur utilise votre compte anonyme pour compter vos crédits, mais ne le transmet pas à Google. Les requêtes contiennent le contenu pédagogique nécessaire, comme le mot, la lecture, la traduction ou l'exemple de la carte.",
+      "point2": "Google traite ce contenu pour produire la réponse. L'usage éventuel de ces textes pour améliorer les modèles de Google dépend des conditions en vigueur de l'API Gemini. Sukuro ne conserve pas les explications que vous demandez. Le texte des quiz et des lectures générés par l'AI est enregistré sur notre serveur, sans lien avec votre compte, afin de pouvoir le vérifier et le réutiliser. Sukuro n'entraîne pas de modèle avec ces contenus."
     },
     "legal": {
       "title": "4. Finalités et bases légales",
       "text": "Lorsque le RGPD ou le RGPD du Royaume-Uni s'applique :",
-      "point1": "Fournir l'application et l'explication par IA que vous demandez est nécessaire à l'exécution du service.",
-      "point2": "Les compteurs d'apparitions et de signalements reposent sur notre intérêt légitime à corriger et à suivre les cartes. La donnée stockée est un compteur attaché à la carte, pas un profil vous concernant.",
+      "point1": "Fournir l'application, les contenus d'AI que vous demandez et vos crédits AI est nécessaire à l'exécution du service.",
+      "point2": "Les compteurs d'apparitions et de signalements reposent sur notre intérêt légitime à corriger et à suivre les cartes. La donnée stockée est un compteur attaché à la carte, pas un profil vous concernant. Limiter les abus des fonctions d'AI, y compris avec l'empreinte de l'adresse IP, repose aussi sur notre intérêt légitime.",
       "point3": "La publicité personnalisée et le suivi reposent sur votre consentement, recueilli par le formulaire de Google et, sur iOS, par App Tracking Transparency. Dans les États américains concernés, ces mêmes choix permettent de refuser la personnalisation publicitaire. Vous pouvez modifier ces choix depuis les options de confidentialité de l'application, lorsqu'elles sont proposées.",
       "point4": "Le cookie de langue repose sur notre intérêt légitime à afficher le site dans la langue choisie."
     },
@@ -460,18 +461,18 @@
       "title": "5. Destinataires et transferts",
       "text": "Nous ne vendons pas de données personnelles. Les services qui peuvent recevoir des données sont :",
       "google": "Google Gemini (Google LLC et ses affiliés) : reçoit le texte de la carte nécessaire à l'explication. Voir la politique de confidentialité de Google.",
-      "admob": "Google AdMob (Google LLC) : reçoit les identifiants publicitaires, les données d'appareil et d'adresse IP, et les interactions avec les annonces, selon vos choix de consentement. Voir la politique de confidentialité de Google.",
-      "supabase": "Supabase : héberge la base qui contient les cartes et les compteurs anonymes, et relaie les requêtes d'IA. Les journaux de connexion peuvent contenir brièvement une adresse IP, comme pour tout serveur. Nous n'utilisons pas ces journaux pour vous identifier.",
+      "admob": "Google AdMob (Google LLC) : reçoit les identifiants publicitaires, les données d'appareil et d'adresse IP, et les interactions avec les annonces, selon vos choix de consentement. À partir de la version 1.5.0, lorsque vous regardez une publicité récompensée, il reçoit aussi l'identifiant de votre compte anonyme, pour que les crédits aillent au bon compte. Voir la politique de confidentialité de Google.",
+      "supabase": "Supabase : héberge la base qui contient les cartes, les compteurs anonymes et les comptes anonymes, et relaie les requêtes d'AI. Les journaux de connexion peuvent contenir brièvement une adresse IP, comme pour tout serveur. Nous n'utilisons pas ces journaux pour vous identifier.",
       "note": "Sukuro n'utilise aucun autre SDK d'analyse, de publicité ou de suivi.",
       "transfers": "Google et Supabase peuvent traiter des données en dehors de votre pays, y compris aux États-Unis. Lorsque le RGPD l'exige, ces transferts s'appuient sur les garanties du prestataire, notamment les clauses contractuelles types de la Commission européenne."
     },
     "storage": {
       "title": "6. Conservation",
-      "text": "Les données d'apprentissage restent sur l'appareil jusqu'à ce que vous effaciez les données de l'application ou que vous la désinstalliez. Les compteurs restent attachés à la carte tant qu'ils sont utiles pour le contenu. Sukuro ne conserve pas l'historique des questions envoyées à l'IA. Les choix publicitaires sont conservés sur l'appareil par les outils de consentement de Google, jusqu'à ce que vous les modifiiez. Le cookie de langue dure au plus un an."
+      "text": "Les données d'apprentissage restent sur l'appareil jusqu'à ce que vous effaciez les données de l'application ou que vous la désinstalliez. Les compteurs restent attachés à la carte tant qu'ils sont utiles pour le contenu. Les empreintes d'adresse IP sont supprimées après environ 2 jours, et les confirmations de publicités récompensées après environ 30 jours. Un compte anonyme inutilisé pendant 90 jours est fermé et archivé avec ses crédits ; nous gardons cette archive pendant 12 mois pour reconnaître le compte et éviter les abus de crédits, et vous pouvez nous demander de la supprimer. Les quiz et les lectures générés par l'AI sont conservés tant qu'ils sont utiles pour le contenu. Les choix publicitaires sont conservés sur l'appareil par les outils de consentement de Google, jusqu'à ce que vous les modifiiez. Le cookie de langue dure au plus un an."
     },
     "rights": {
       "title": "7. Vos droits",
-      "text": "Si vous êtes dans l'Espace économique européen, au Royaume-Uni, ou dans un pays qui prévoit des droits comparables, vous pouvez demander l'accès, la rectification ou l'effacement des données personnelles que nous détenons, vous opposer à certains traitements ou en demander la limitation, et retirer votre consentement publicitaire sans remettre en cause les traitements déjà effectués. Sukuro ne tient pas de compte : la plupart des données sont sur votre appareil. Désinstaller l'application les efface, et les options de confidentialité de l'application permettent de modifier le consentement publicitaire lorsqu'elles sont proposées. Vous pouvez aussi introduire une réclamation auprès de l'autorité de protection des données de votre pays. Pour exercer un droit, écrivez-nous. Comme nous ne stockons pas d'identité, nous pourrons avoir besoin de précisions pour retrouver une donnée."
+      "text": "Si vous êtes dans l'Espace économique européen, au Royaume-Uni, ou dans un pays qui prévoit des droits comparables, vous pouvez demander l'accès, la rectification ou l'effacement des données personnelles que nous détenons, vous opposer à certains traitements ou en demander la limitation, et retirer votre consentement publicitaire sans remettre en cause les traitements déjà effectués. La plupart des données sont sur votre appareil : désinstaller l'application les efface. Le compte anonyme utilisé pour les fonctions d'AI est conservé sur notre serveur, comme indiqué plus haut. Les options de confidentialité de l'application permettent de modifier le consentement publicitaire lorsqu'elles sont proposées. Vous pouvez aussi introduire une réclamation auprès de l'autorité de protection des données de votre pays. Pour exercer un droit, écrivez-nous. Comme nous ne stockons pas d'identité, nous pourrons avoir besoin de précisions pour retrouver une donnée."
     },
     "children": {
       "title": "8. Enfants",
@@ -503,7 +504,7 @@
       },
       "q2": {
         "q": "Sukuro collecte-t-il des données personnelles ?",
-        "a": "Sukuro ne demande pas de compte et ne collecte aucune donnée personnelle. Votre progression d'apprentissage reste sur votre appareil. L'application utilise Google AdMob pour les publicités (qui peut collecter un identifiant publicitaire) et Google Gemini pour les explications par IA. Pour plus de détails, consultez notre politique de confidentialité."
+        "a": "Sukuro ne demande pas d'inscription, ni votre nom ou votre adresse e-mail. Votre progression d'apprentissage reste sur votre appareil. À partir de la version 1.5.0, les fonctions d'AI utilisent un compte anonyme pour conserver vos crédits. L'application utilise Google AdMob pour les publicités (qui peut collecter un identifiant publicitaire) et Google Gemini pour les explications par AI. Pour plus de détails, consultez notre politique de confidentialité."
       }
     }
   }

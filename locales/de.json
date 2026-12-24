@@ -23,16 +23,16 @@
       "eyebrow": "Über Sukuro",
       "titleBefore": "Ihr smarter Begleiter für",
       "titleHighlight": "Japanisch lernen",
-      "subtitle": "Sukuro kombiniert Lernkarten mit räumlichen Wiederholungen, strukturiertes Kanji-Lernen, Grammatikmuster und KI-gestützte Erklärungen – alles in einer fokussierten App."
+      "subtitle": "Sukuro kombiniert JLPT-Lernkarten, strukturiertes Kanji-Lernen, Grammatikmuster und KI-gestützte Erklärungen – alles in einer fokussierten App."
     },
     "pillars": {
       "vocabulary": {
         "title": "Vokabular",
-        "desc": "Intelligente Lernkarten mit räumlicher Wiederholung"
+        "desc": "Lernkarten mit Lesung, Bedeutung und Beispielen"
       },
       "kanji": {
         "title": "Kanji",
-        "desc": "Lesarten, Bedeutungen und Strichreihenfolge"
+        "desc": "Lesarten, Bedeutungen und Strichzahl"
       },
       "grammar": {
         "title": "Grammatik",
@@ -428,31 +428,32 @@
   },
   "privacy": {
     "title": "Datenschutzrichtlinie",
-    "lastUpdated": "Letzte Aktualisierung: 19. November 2026",
+    "lastUpdated": "Letzte Aktualisierung: 24. Dezember 2026",
     "intro": {
       "title": "1. Einführung",
-      "text": "Diese Richtlinie beschreibt, wie Sukuro — die mobile App und die Website sukuro-app.com — Informationen verarbeitet. Verantwortlicher ist Florian Budniewski, unabhängiger Entwickler. Sukuro verlangt kein Konto. Die App ist kostenlos und wird durch Werbung finanziert."
+      "text": "Diese Richtlinie beschreibt, wie Sukuro — die mobile App und die Website www.sukuro.org — Informationen verarbeitet. Verantwortlicher ist Florian Budniewski, unabhängiger Entwickler. Sukuro verlangt kein Konto. Die App ist kostenlos und wird durch Werbung finanziert."
     },
     "data": {
       "title": "2. Verarbeitete Daten",
       "text": "Sukuro fragt weder Ihren Namen noch Ihre E-Mail-Adresse oder Kontodaten ab. Betroffen sind diese Informationen:",
-      "local": "Lerneinstellungen und Fortschritt (Favoriten, Filter, KI-Guthaben, Sprache, Darstellung und gemeldete Karten): bleiben auf Ihrem Gerät. Sie werden nicht als Profil an unsere Server gesendet.",
+      "local": "Lerneinstellungen und Fortschritt (Favoriten, Filter, Sprache, Darstellung und gemeldete Karten): bleiben auf Ihrem Gerät. Sie werden nicht als Profil an unsere Server gesendet.",
+      "account": "Anonymes Konto (ab Version 1.5.0): Wenn Sie zum ersten Mal eine KI-Funktion nutzen, erstellt die App ein anonymes Konto, also eine zufällige Kennung ohne Ihren Namen oder Ihre E-Mail-Adresse. Damit verknüpft sind Ihr KI-Guthaben, Anzahl und Zeitpunkte Ihrer KI-Anfragen sowie die Werbevideos, die Sie für Guthaben ansehen. Hatte die App bereits ein früheres anonymes Konto, wird dessen Kennung beim neuen gespeichert. Um Missbrauch zu begrenzen, speichern wir außerdem einen Fingerabdruck Ihrer IP-Adresse, nicht die Adresse selbst.",
       "reports": "Inhaltszähler: Wird eine Karte angezeigt, sendet die App ihre Kennung, um Aufrufe zu zählen. Wenn Sie eine Karte melden, sendet die App ihre Kennung und die gewählten Begründungstypen, um einen Zähler auf dieser Karte zu erhöhen. Diese Anfragen enthalten weder Ihren Namen noch ein Konto oder eine Gerätekennung, die wir speichern.",
       "technical": "Technische Daten: Google Play oder der App Store können Absturzberichte und einfache Nutzungsstatistiken nach ihren eigenen Richtlinien erfassen. Sukuro nutzt keinen eigenen Analysedienst.",
       "ads": "Werbung: Google AdMob kann Ihre Werbekennung (IDFA unter iOS, Werbe-ID unter Android), Geräteinformationen, die IP-Adresse (ungefährer Standort und Betrugsprävention) sowie Anzeigeninteraktionen (Einblendungen, Klicks) verarbeiten. Im Europäischen Wirtschaftsraum und im Vereinigten Königreich wird vor der Werbung ein Einwilligungsformular angezeigt. Lehnen Sie ab, wo eine Einwilligung erforderlich ist, werden keine Anzeigen geladen. Unter iOS erscheint die Abfrage zu App Tracking Transparency nur, wenn diese Einwilligung Tracking erlaubt. In den betroffenen US-Bundesstaaten wird die Meldung nicht beim Start angezeigt: Über Datenschutzoptionen in den Einstellungen können Sie personalisierte Werbung ablehnen, und die Anzeigen werden weiter geladen. Sie können diese Wahl später in den App-Einstellungen ändern, wenn der Eintrag für Datenschutzoptionen angezeigt wird.",
-      "website": "Website: sukuro-app.com speichert ein Cookie namens sukuro_locale, um die Sprache zu merken. Es dient weder der Werbung noch der Reichweitenmessung. Die Website nutzt kein Tracking- oder Analysewerkzeug."
+      "website": "Website: www.sukuro.org speichert ein Cookie namens sukuro_locale, um die Sprache zu merken. Es dient weder der Werbung noch der Reichweitenmessung. Die Website nutzt kein Tracking- oder Analysewerkzeug."
     },
     "ai": {
       "title": "3. Künstliche Intelligenz",
       "text": "Wenn Sie eine Erklärung anfordern, sendet Sukuro den Text der betreffenden Karte — und bei einer Quiz-Erklärung den aus dieser Karte erstellten Text — über unseren Server an Google Gemini. Die Anfrage dient dazu, die in der App gezeigte Erklärung zu erzeugen.",
-      "point1": "Diese Anfragen enthalten weder Ihren Namen noch Ihre E-Mail-Adresse oder ein Konto. Sie enthalten den nötigen Lerninhalt, etwa Wort, Lesung, Übersetzung oder Beispiel der Karte.",
-      "point2": "Google verarbeitet diesen Inhalt, um die Antwort zu erzeugen. Ob Google ihn zur Verbesserung seiner Modelle nutzt, richtet sich nach den jeweils geltenden Bedingungen der Gemini-API. Sukuro speichert keinen Verlauf Ihrer Fragen und trainiert damit kein Modell."
+      "point1": "Diese Anfragen enthalten weder Ihren Namen noch Ihre E-Mail-Adresse. Ab Version 1.5.0 verwendet unser Server Ihr anonymes Konto, um Ihr Guthaben zu zählen, gibt es aber nicht an Google weiter. Die Anfragen enthalten den nötigen Lerninhalt, etwa Wort, Lesung, Übersetzung oder Beispiel der Karte.",
+      "point2": "Google verarbeitet diesen Inhalt, um die Antwort zu erzeugen. Ob Google ihn zur Verbesserung seiner Modelle nutzt, richtet sich nach den jeweils geltenden Bedingungen der Gemini-API. Sukuro speichert die von Ihnen angeforderten Erklärungen nicht. Der Text der von der KI erstellten Quizze und Lesetexte wird ohne Verbindung zu Ihrem Konto auf unserem Server gespeichert, damit wir ihn prüfen und wiederverwenden können. Sukuro trainiert mit diesen Inhalten kein Modell."
     },
     "legal": {
       "title": "4. Zwecke und Rechtsgrundlagen",
       "text": "Soweit die DSGVO oder die britische DSGVO gilt:",
-      "point1": "Die Bereitstellung der App und der von Ihnen angeforderten KI-Erklärung ist zur Erfüllung des Dienstes erforderlich.",
-      "point2": "Aufruf- und Meldezähler beruhen auf unserem berechtigten Interesse, Karten zu korrigieren und zu beobachten. Gespeichert wird ein Zähler an der Karte, kein Profil von Ihnen.",
+      "point1": "Die Bereitstellung der App, der von Ihnen angeforderten KI-Inhalte und Ihres KI-Guthabens ist zur Erfüllung des Dienstes erforderlich.",
+      "point2": "Aufruf- und Meldezähler beruhen auf unserem berechtigten Interesse, Karten zu korrigieren und zu beobachten. Gespeichert wird ein Zähler an der Karte, kein Profil von Ihnen. Auch die Begrenzung von Missbrauch der KI-Funktionen, einschließlich des Fingerabdrucks der IP-Adresse, beruht auf unserem berechtigten Interesse.",
       "point3": "Personalisierte Werbung und Tracking beruhen auf Ihrer Einwilligung, eingeholt über das Formular von Google und unter iOS über App Tracking Transparency. In den betroffenen US-Bundesstaaten ermöglichen dieselben Datenschutzoptionen, personalisierte Werbung abzulehnen. Sie können diese Wahl in den Datenschutzoptionen der App ändern, wenn sie angezeigt werden.",
       "point4": "Das Sprach-Cookie beruht auf unserem berechtigten Interesse, die Website in der gewählten Sprache anzuzeigen."
     },
@@ -460,18 +461,18 @@
       "title": "5. Empfänger und Übermittlungen",
       "text": "Wir verkaufen keine personenbezogenen Daten. Dienste, die Daten erhalten können:",
       "google": "Google Gemini (Google LLC und verbundene Unternehmen): erhält den Kartentext, der für die Erklärung nötig ist. Siehe die Datenschutzerklärung von Google.",
-      "admob": "Google AdMob (Google LLC): erhält Werbekennungen, Geräte- und IP-Daten sowie Anzeigeninteraktionen, entsprechend Ihren Einwilligungsentscheidungen. Siehe die Datenschutzerklärung von Google.",
-      "supabase": "Supabase: betreibt die Datenbank mit den Karten und den anonymen Zählern und leitet KI-Anfragen weiter. Verbindungsprotokolle können kurz eine IP-Adresse enthalten, wie bei jedem Server. Wir nutzen diese Protokolle nicht, um Sie zu identifizieren.",
+      "admob": "Google AdMob (Google LLC): erhält Werbekennungen, Geräte- und IP-Daten sowie Anzeigeninteraktionen, entsprechend Ihren Einwilligungsentscheidungen. Ab Version 1.5.0 erhält es beim Ansehen eines Werbevideos mit Belohnung auch die Kennung Ihres anonymen Kontos, damit das Guthaben dem richtigen Konto gutgeschrieben wird. Siehe die Datenschutzerklärung von Google.",
+      "supabase": "Supabase: betreibt die Datenbank mit den Karten, den anonymen Zählern und den anonymen Konten und leitet KI-Anfragen weiter. Verbindungsprotokolle können kurz eine IP-Adresse enthalten, wie bei jedem Server. Wir nutzen diese Protokolle nicht, um Sie zu identifizieren.",
       "note": "Sukuro verwendet kein weiteres Analyse-, Werbe- oder Tracking-SDK.",
       "transfers": "Google und Supabase können Daten außerhalb Ihres Landes verarbeiten, auch in den Vereinigten Staaten. Soweit die DSGVO es verlangt, stützen sich diese Übermittlungen auf die Garantien des Anbieters, insbesondere die Standardvertragsklauseln der Europäischen Kommission."
     },
     "storage": {
       "title": "6. Speicherdauer",
-      "text": "Lerndaten bleiben auf dem Gerät, bis Sie die App-Daten löschen oder Sukuro deinstallieren. Zähler bleiben an der Karte, solange sie für den Inhalt nützlich sind. Sukuro speichert keinen Verlauf der an die KI gesendeten Fragen. Werbeentscheidungen bleiben auf dem Gerät in den Einwilligungswerkzeugen von Google, bis Sie sie ändern. Das Sprach-Cookie gilt höchstens ein Jahr."
+      "text": "Lerndaten bleiben auf dem Gerät, bis Sie die App-Daten löschen oder Sukuro deinstallieren. Zähler bleiben an der Karte, solange sie für den Inhalt nützlich sind. Fingerabdrücke von IP-Adressen werden nach etwa 2 Tagen gelöscht, Bestätigungen von Werbevideos mit Belohnung nach etwa 30 Tagen. Ein anonymes Konto, das 90 Tage lang nicht genutzt wurde, wird geschlossen und mit seinem Guthaben archiviert; dieses Archiv behalten wir 12 Monate lang, um das Konto wiederzuerkennen und Missbrauch von Guthaben zu verhindern, und Sie können seine Löschung verlangen. Von der KI erstellte Quizze und Lesetexte werden aufbewahrt, solange sie für den Inhalt nützlich sind. Werbeentscheidungen bleiben auf dem Gerät in den Einwilligungswerkzeugen von Google, bis Sie sie ändern. Das Sprach-Cookie gilt höchstens ein Jahr."
     },
     "rights": {
       "title": "7. Ihre Rechte",
-      "text": "Wenn Sie im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in einem Land mit vergleichbaren Regeln leben, können Sie Auskunft, Berichtigung oder Löschung der personenbezogenen Daten verlangen, die wir über Sie haben, bestimmten Verarbeitungen widersprechen oder sie einschränken lassen und die Werbeeinwilligung widerrufen, ohne bereits erfolgte Verarbeitungen zu berühren. Sukuro führt kein Konto: Die meisten Daten liegen auf Ihrem Gerät. Die Deinstallation löscht sie, und die Datenschutzoptionen der App erlauben es, die Werbeeinwilligung zu ändern, wenn sie angezeigt werden. Sie können sich auch bei der Datenschutzbehörde Ihres Landes beschweren. Um ein Recht auszuüben, schreiben Sie uns. Da wir keine Identität speichern, können wir Angaben brauchen, um die Daten zu finden."
+      "text": "Wenn Sie im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in einem Land mit vergleichbaren Regeln leben, können Sie Auskunft, Berichtigung oder Löschung der personenbezogenen Daten verlangen, die wir über Sie haben, bestimmten Verarbeitungen widersprechen oder sie einschränken lassen und die Werbeeinwilligung widerrufen, ohne bereits erfolgte Verarbeitungen zu berühren. Die meisten Daten liegen auf Ihrem Gerät: Die Deinstallation löscht sie. Das für KI-Funktionen verwendete anonyme Konto wird wie oben beschrieben auf unserem Server gespeichert. Die Datenschutzoptionen der App erlauben es, die Werbeeinwilligung zu ändern, wenn sie angezeigt werden. Sie können sich auch bei der Datenschutzbehörde Ihres Landes beschweren. Um ein Recht auszuüben, schreiben Sie uns. Da wir keine Identität speichern, können wir Angaben brauchen, um die Daten zu finden."
     },
     "children": {
       "title": "8. Kinder",
@@ -503,7 +504,7 @@
       },
       "q2": {
         "q": "Erfasst Sukuro personenbezogene Daten?",
-        "a": "Sukuro erfordert kein Konto und sammelt keine personenbezogenen Daten. Ihr Lernfortschritt bleibt auf Ihrem Gerät. Die App nutzt Google AdMob für Werbung (das eine Werbekennung erfassen kann) und Google Gemini für KI-Erklärungen. Ausführliche Informationen finden Sie in unserer Datenschutzerklärung."
+        "a": "Sukuro erfordert keine Registrierung und fragt weder nach Ihrem Namen noch nach Ihrer E-Mail-Adresse. Ihr Lernfortschritt bleibt auf Ihrem Gerät. Ab Version 1.5.0 nutzen die KI-Funktionen ein anonymes Konto, um Ihr Guthaben zu speichern. Die App nutzt Google AdMob für Werbung (das eine Werbekennung erfassen kann) und Google Gemini für KI-Erklärungen. Ausführliche Informationen finden Sie in unserer Datenschutzerklärung."
       }
     }
   }

@@ -186,6 +186,20 @@ html::-webkit-scrollbar-thumb:hover {
   }
 }
 
+/* Birman et thaï : signes au-dessus et au-dessous des lettres. L'interligne
+   serré les coupe, et l'espacement entre lettres les sépare. */
+:is(:lang(my), :lang(th)) :is(h1, h2, h3, h4, p, span) {
+  letter-spacing: normal;
+}
+:is(:lang(my), :lang(th)) :is(h1, h2, h3, h4) {
+  text-wrap: balance;
+  line-height: 1.5;
+}
+:lang(my) .text-gradient-primary,
+:lang(th) .text-gradient-primary {
+  line-height: 1.6;
+}
+
 @keyframes fade-up {
   from { opacity: 0; transform: translateY(20px); }
   to   { opacity: 1; transform: translateY(0); }

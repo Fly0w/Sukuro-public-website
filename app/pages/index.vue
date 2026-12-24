@@ -2,7 +2,7 @@
 const { t } = useI18n()
 const appConfig = useAppConfig()
 
-const SITE_URL = 'https://sukuro-app.com'
+const SITE_URL = 'https://www.sukuro.org'
 
 useSeoMeta({
   title: t('nav.home'),
@@ -26,7 +26,7 @@ const jsonLdApp = {
   image: `${SITE_URL}/app_icon.png`,
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'ANDROID, IOS',
-  inLanguage: ['en', 'ja', 'zh', 'es', 'fr', 'vi', 'tl', 'ko', 'ru', 'hi', 'de'],
+  inLanguage: ['en', 'fr', 'zh', 'ko', 'vi', 'th', 'tl', 'es', 'it', 'ja', 'da', 'sv', 'hi', 'el', 'tr', 'pt', 'de', 'ru', 'id', 'nl', 'pl', 'my'],
   offers: {
     '@type': 'Offer',
     price: '0',

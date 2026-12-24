@@ -5,7 +5,7 @@ const localesDir = path.join(process.cwd(), 'locales')
 const enPath = path.join(localesDir, 'en.json')
 const enData = JSON.parse(fs.readFileSync(enPath, 'utf8'))
 
-const languages = ['ja', 'zh', 'es', 'fr', 'vi', 'tl', 'ko', 'ru', 'hi', 'de']
+const languages = ['fr', 'zh', 'ko', 'vi', 'th', 'tl', 'es', 'it', 'ja', 'da', 'sv', 'hi', 'el', 'tr', 'pt', 'de', 'ru', 'id', 'nl', 'pl', 'my']
 
 function syncKeys(source, target) {
   const result = { ...target }
