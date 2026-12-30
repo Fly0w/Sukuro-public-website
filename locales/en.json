@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About",
     "privacy": "Privacy Policy",
     "support": "Support"
   },
   "landing": {
     "hero": {
       "title": "Learn Japanese with Sukuro",
-      "subtitle": "Master vocabulary, kanji, and grammar with our smart flashcards and AI explanations.",
-      "getApp": "Get the app"
+      "subtitle": "Master vocabulary, kanji, and grammar with our smart flashcards and AI explanations."
     },
     "creator": {
       "title": "A word from the creator",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Discover how Sukuro helps you master Japanese vocabulary, kanji, and grammar with smart flashcards and AI-powered explanations.",
-    "hero": {
-      "eyebrow": "About Sukuro",
-      "titleBefore": "Your smart companion for",
-      "titleHighlight": "learning Japanese",
-      "subtitle": "Sukuro combines JLPT flashcards, structured kanji study, grammar patterns, and AI-powered explanations — all in one focused app."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Vocabulary",
@@ -43,23 +34,7 @@
       "eyebrow": "Vocabulary",
       "title": "Build your word bank",
       "levelLabel": "Choose JLPT level for vocabulary examples:",
-      "description": "Learn new words with their hiragana reading, romaji, and meaning. Each card includes an example sentence so you see the word in context.",
-      "water": {
-        "meaning": "Water",
-        "exampleMeaning": "to drink water"
-      },
-      "eat": {
-        "meaning": "To eat",
-        "exampleMeaning": "to eat breakfast"
-      },
-      "school": {
-        "meaning": "School",
-        "exampleMeaning": "to go to school"
-      },
-      "friend": {
-        "meaning": "Friend",
-        "exampleMeaning": "to play with a friend"
-      }
+      "description": "Learn new words with their hiragana reading, romaji, and meaning. Each card includes an example sentence so you see the word in context."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Choose JLPT level for kanji examples:",
       "description": "Each kanji is presented with its on'yomi (Chinese reading), kun'yomi (Japanese reading), core meaning, and JLPT level — everything you need in one glance.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Sun · Day" },
-      "moon": { "meaning": "Moon · Month" },
-      "mountain": { "meaning": "Mountain" },
-      "river": { "meaning": "River" },
-      "person": { "meaning": "Person" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Grammar",
       "title": "Learn sentence patterns",
       "levelLabel": "Choose JLPT level for grammar examples:",
-      "description": "Grammar in Sukuro is taught through practical patterns. Each lesson shows the structure, explains the usage, and provides a real example sentence with translation.",
-      "p1": {
-        "label": "Basic assertion",
-        "explanation": "States a fact or describes something. The most fundamental sentence structure in Japanese.",
-        "translation": "This is a book."
-      },
-      "p2": {
-        "label": "Ongoing action",
-        "explanation": "Expresses an action in progress or a continuing state at the moment of speaking.",
-        "translation": "I am studying Japanese."
-      },
-      "p3": {
-        "label": "Expressing likes",
-        "explanation": "Used to express that you like or are fond of something or someone.",
-        "translation": "I like Japanese."
-      }
+      "description": "Grammar in Sukuro is taught through practical patterns. Each lesson shows the structure, explains the usage, and provides a real example sentence with translation."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: December 24, 2026",
+    "lastUpdated": "Last updated: December 30, 2026",
     "intro": {
       "title": "1. Introduction",
       "text": "This policy describes how Sukuro — the mobile app and the website www.sukuro.org — handles information. The controller is Florian Budniewski, an independent developer. Sukuro does not ask you to create an account. The app is free and funded by advertising."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. Data we process",
       "text": "Sukuro does not ask for your name, email address, or account credentials. The information involved is:",
-      "local": "Learning preferences and progress (favorites, filters, language and display settings, and which cards you have reported): kept on your device. They are not sent to our servers as a profile.",
+      "local": "Learning preferences and progress (favorites, personal notes, filters, language and display settings, and which cards you have reported): kept on your device. They are not sent to our servers as a profile.",
       "account": "Anonymous account (from version 1.5.0): the first time you use an AI feature, the app creates an anonymous account, which is a random identifier without your name or email address. It is linked to your AI credits, the number and dates of your AI requests, and the rewarded ads you watch to earn credits. If the app already had an earlier anonymous account, its identifier is kept with the new one. To limit abuse, we also store a fingerprint of your IP address, not the address itself.",
-      "reports": "Content counters: when a card is shown, the app sends its identifier so we can count appearances. When you report a card, the app sends its identifier and the reason categories you selected, so we can increase a counter on that card. These requests do not include your name, an account, or a device identifier that we store.",
+      "cards": "Loading and searching cards (from version 1.6.0): our server counts the requests sent from the same IP address when the app loads or searches cards, or checks for an announcement. This limits abuse. We store a fingerprint of the IP address for about 2 days, not the address itself. The words you search for are used only to find cards, and we do not store them.",
+      "reports": "Content counters (versions before 1.6.0): when a card is shown, the app sends its identifier so we can count appearances. When you report a card, the app sends its identifier and the reason categories you selected, so we can increase a counter on that card. These requests do not include your name, an account, or a device identifier that we store.",
       "technical": "Technical data: Google Play or the App Store may collect crash reports and basic usage statistics under their own privacy policies. Sukuro does not use a separate analytics service.",
       "ads": "Advertising: Google AdMob may process your advertising identifier (IDFA on iOS, advertising ID on Android), device information, IP address (used for coarse location and fraud prevention), and ad interactions (impressions and clicks). In the European Economic Area and the United Kingdom, a consent form is shown before ads. If you refuse where consent is required, ads are not loaded. On iOS, the App Tracking Transparency prompt appears only if that consent allows tracking. In applicable US states, the message is not shown at launch: Privacy choices in the app settings let you opt out of personalized ads, and ads keep loading. You can change these choices later in the app settings, when the privacy options entry is shown.",
       "website": "Website: www.sukuro.org stores a cookie named sukuro_locale to remember your language. It is not used for advertising or analytics. The site does not use a tracking or analytics tool."
@@ -333,7 +289,7 @@
       "title": "4. Purposes and legal bases",
       "text": "Where the GDPR or the UK GDPR applies:",
       "point1": "Providing the app, the AI content you request, and your AI credits is necessary to perform the service.",
-      "point2": "Appearance and report counters are based on our legitimate interest in correcting and monitoring flashcards. The stored data is a counter on the card, not a profile of you. Limiting abuse of the AI features, including with the IP address fingerprint, is also based on our legitimate interest.",
+      "point2": "Appearance and report counters are based on our legitimate interest in correcting and monitoring flashcards. The stored data is a counter on the card, not a profile of you. Limiting abuse of the AI features and of card loading and search, including with the IP address fingerprint, is also based on our legitimate interest.",
       "point3": "Personalized advertising and tracking rely on your consent, collected through Google's consent form and, on iOS, App Tracking Transparency. In applicable US states, the same privacy choices let you opt out of ad personalization. You can change these choices from the app's privacy options when they are shown.",
       "point4": "The language cookie is based on our legitimate interest in showing the site in the language you chose."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. Contact",
       "text": "For a question about this policy, or a request about your data:",
-      "name": "Florian Budniewski",
-      "email": "Email: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {

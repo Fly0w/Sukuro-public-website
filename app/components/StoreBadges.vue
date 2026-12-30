@@ -30,7 +30,8 @@ const props = defineProps<{
 
 const { locale } = useI18n()
 
-const localeCode = computed(() => locale.value.toLowerCase().split('-')[0] ?? 'en')
+// Pas de badge en chinois traditionnel : zh-Hant prend le badge anglais, pas le simplifié.
+const localeCode = computed(() => locale.value === 'zh-Hant' ? 'en' : locale.value.toLowerCase().split('-')[0] ?? 'en')
 
 const googlePlayByLocale: Record<string, string> = {
   en: gpEnglish,

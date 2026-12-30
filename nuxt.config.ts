@@ -85,7 +85,8 @@ export default defineNuxtConfig({
     locales: [
       { code: 'en', language: 'en-US', name: 'English', file: 'en.json' },
       { code: 'fr', language: 'fr-FR', name: 'Français', file: 'fr.json' },
-      { code: 'zh', language: 'zh-CN', name: '中文', file: 'zh.json' },
+      { code: 'zh', language: 'zh-CN', name: '中文（简体）', file: 'zh.json' },
+      { code: 'zh-Hant', language: 'zh-TW', name: '繁體中文', file: 'zh-Hant.json' },
       { code: 'ko', language: 'ko-KR', name: '한국어', file: 'ko.json' },
       { code: 'vi', language: 'vi-VN', name: 'Tiếng Việt', file: 'vi.json' },
       { code: 'th', language: 'th-TH', name: 'ภาษาไทย', file: 'th.json' },
@@ -104,7 +105,8 @@ export default defineNuxtConfig({
       { code: 'id', language: 'id-ID', name: 'Bahasa Indonesia', file: 'id.json' },
       { code: 'nl', language: 'nl-NL', name: 'Nederlands', file: 'nl.json' },
       { code: 'pl', language: 'pl-PL', name: 'Polski', file: 'pl.json' },
-      { code: 'my', language: 'my-MM', name: 'မြန်မာ', file: 'my.json' }
+      { code: 'my', language: 'my-MM', name: 'မြန်မာ', file: 'my.json' },
+      { code: 'ne', language: 'ne-NP', name: 'नेपाली', file: 'ne.json' }
     ],
     baseUrl: 'https://www.sukuro.org',
     defaultLocale: 'en',

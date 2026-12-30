@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Ana Sayfa",
-    "about": "Hakkında",
     "privacy": "Gizlilik Politikası",
     "support": "Destek"
   },
   "landing": {
     "hero": {
       "title": "Sukuro ile Japonca öğrenin",
-      "subtitle": "Akıllı kartlarımız ve yapay zeka açıklamalarımızla kelime, kanji ve dil bilgisinde ustalaşın.",
-      "getApp": "Uygulamayı edinin"
+      "subtitle": "Akıllı kartlarımız ve yapay zeka açıklamalarımızla kelime, kanji ve dil bilgisinde ustalaşın."
     },
     "creator": {
       "title": "Geliştiriciden bir not",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Sukuro'nun akıllı kartlar ve yapay zeka destekli açıklamalarla Japonca kelime, kanji ve dil bilgisinde ustalaşmanıza nasıl yardımcı olduğunu keşfedin.",
-    "hero": {
-      "eyebrow": "Sukuro hakkında",
-      "titleBefore": "Akıllı yol arkadaşınızla",
-      "titleHighlight": "Japonca öğrenin",
-      "subtitle": "Sukuro; JLPT kartlarını, düzenli kanji çalışmasını, dil bilgisi kalıplarını ve yapay zeka destekli açıklamaları tek bir odaklı uygulamada bir araya getirir."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Kelime",
@@ -43,23 +34,7 @@
       "eyebrow": "Kelime",
       "title": "Kelime dağarcığınızı oluşturun",
       "levelLabel": "Kelime örnekleri için JLPT seviyesi seçin:",
-      "description": "Yeni kelimeleri hiragana okunuşu, romaji ve anlamıyla öğrenin. Her kartta, kelimeyi bağlam içinde görmeniz için bir örnek cümle bulunur.",
-      "water": {
-        "meaning": "Su",
-        "exampleMeaning": "su içmek"
-      },
-      "eat": {
-        "meaning": "Yemek yemek",
-        "exampleMeaning": "kahvaltı yapmak"
-      },
-      "school": {
-        "meaning": "Okul",
-        "exampleMeaning": "okula gitmek"
-      },
-      "friend": {
-        "meaning": "Arkadaş",
-        "exampleMeaning": "arkadaşla oynamak"
-      }
+      "description": "Yeni kelimeleri hiragana okunuşu, romaji ve anlamıyla öğrenin. Her kartta, kelimeyi bağlam içinde görmeniz için bir örnek cümle bulunur."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Kanji örnekleri için JLPT seviyesi seçin:",
       "description": "Her kanji; on'yomi (Çince okunuş), kun'yomi (Japonca okunuş), temel anlam ve JLPT seviyesiyle sunulur — ihtiyacınız olan her şey tek bakışta.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Güneş · Gün" },
-      "moon": { "meaning": "Ay (gökyüzü) · Ay (takvim)" },
-      "mountain": { "meaning": "Dağ" },
-      "river": { "meaning": "Nehir" },
-      "person": { "meaning": "İnsan" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Dil bilgisi",
       "title": "Cümle kalıplarını öğrenin",
       "levelLabel": "Dil bilgisi örnekleri için JLPT seviyesi seçin:",
-      "description": "Sukuro'da dil bilgisi pratik kalıplarla öğretilir. Her ders yapıyı gösterir, kullanımı açıklar ve çevirisiyle birlikte gerçek bir örnek cümle verir.",
-      "p1": {
-        "label": "Temel bildirme",
-        "explanation": "Bir gerçeği belirtir veya bir şeyi tanımlar. Japoncadaki en temel cümle yapısıdır.",
-        "translation": "Bu bir kitaptır."
-      },
-      "p2": {
-        "label": "Süren eylem",
-        "explanation": "Konuşma anında devam eden bir eylemi veya süren bir durumu ifade eder.",
-        "translation": "Japonca çalışıyorum."
-      },
-      "p3": {
-        "label": "Beğeni belirtme",
-        "explanation": "Bir şeyi veya birini sevdiğinizi ya da beğendiğinizi ifade etmek için kullanılır.",
-        "translation": "Japoncayı seviyorum."
-      }
+      "description": "Sukuro'da dil bilgisi pratik kalıplarla öğretilir. Her ders yapıyı gösterir, kullanımı açıklar ve çevirisiyle birlikte gerçek bir örnek cümle verir."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "lastUpdated": "Son güncelleme: 24 Aralık 2026",
+    "lastUpdated": "Son güncelleme: 30 Aralık 2026",
     "intro": {
       "title": "1. Giriş",
       "text": "Bu politika, Sukuro'nun — mobil uygulama ve www.sukuro.org web sitesinin — bilgileri nasıl işlediğini açıklar. Veri sorumlusu, bağımsız bir geliştirici olan Florian Budniewski'dir. Sukuro sizden hesap oluşturmanızı istemez. Uygulama ücretsizdir ve gelirini reklamlardan sağlar."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. İşlediğimiz veriler",
       "text": "Sukuro adınızı, e-posta adresinizi veya hesap giriş bilgilerinizi istemez. Söz konusu bilgiler şunlardır:",
-      "local": "Öğrenme tercihleri ve ilerleme (favoriler, filtreler, dil ve görüntüleme ayarları ve hangi kartları bildirdiğiniz): cihazınızda tutulur. Sunucularımıza bir profil olarak gönderilmez.",
+      "local": "Öğrenme tercihleri ve ilerleme (favoriler, kişisel notlar, filtreler, dil ve görüntüleme ayarları ve hangi kartları bildirdiğiniz): cihazınızda tutulur. Sunucularımıza bir profil olarak gönderilmez.",
       "account": "Anonim hesap (1.5.0 sürümünden itibaren): bir yapay zeka özelliğini ilk kez kullandığınızda uygulama anonim bir hesap oluşturur; bu, adınızı veya e-posta adresinizi içermeyen rastgele bir tanımlayıcıdır. Bu hesap; AI kredilerinizle, yapay zeka isteklerinizin sayısı ve tarihleriyle ve kredi kazanmak için izlediğiniz ödüllü reklamlarla ilişkilendirilir. Uygulamada daha önceden bir anonim hesap bulunuyorsa, onun tanımlayıcısı yenisiyle birlikte saklanır. Kötüye kullanımı sınırlamak için ayrıca IP adresinizin kendisini değil, ondan türetilen bir parmak izini saklarız.",
-      "reports": "İçerik sayaçları: bir kart gösterildiğinde, gösterim sayısını tutabilmemiz için uygulama kartın tanımlayıcısını gönderir. Bir kartı bildirdiğinizde, o karttaki bir sayacı artırabilmemiz için uygulama kartın tanımlayıcısını ve seçtiğiniz neden kategorilerini gönderir. Bu istekler adınızı, bir hesabı veya bizim sakladığımız bir cihaz tanımlayıcısını içermez.",
+      "cards": "Kartların yüklenmesi ve aranması (1.6.0 sürümünden itibaren): uygulama kart yüklediğinde, kart aradığında veya bir duyuru olup olmadığını kontrol ettiğinde sunucumuz aynı IP adresinden gelen istekleri sayar. Bu, kötüye kullanımı sınırlar. IP adresinin kendisini değil, ondan türetilen bir parmak izini yaklaşık 2 gün saklarız. Aradığınız kelimeler yalnızca kartları bulmak için kullanılır ve saklanmaz.",
+      "reports": "İçerik sayaçları (1.6.0 öncesi sürümler): bir kart gösterildiğinde, gösterim sayısını tutabilmemiz için uygulama kartın tanımlayıcısını gönderir. Bir kartı bildirdiğinizde, o karttaki bir sayacı artırabilmemiz için uygulama kartın tanımlayıcısını ve seçtiğiniz neden kategorilerini gönderir. Bu istekler adınızı, bir hesabı veya bizim sakladığımız bir cihaz tanımlayıcısını içermez.",
       "technical": "Teknik veriler: Google Play veya App Store, kendi gizlilik politikaları uyarınca çökme raporları ve temel kullanım istatistikleri toplayabilir. Sukuro ayrı bir analiz hizmeti kullanmaz.",
       "ads": "Reklamcılık: Google AdMob reklam tanımlayıcınızı (iOS'ta IDFA, Android'de reklam kimliği), cihaz bilgilerini, IP adresini (yaklaşık konum belirleme ve dolandırıcılığı önleme amacıyla kullanılır) ve reklam etkileşimlerini (gösterimler ve tıklamalar) işleyebilir. Avrupa Ekonomik Alanı'nda ve Birleşik Krallık'ta reklamlardan önce bir onay formu gösterilir. Onayın gerekli olduğu yerlerde reddederseniz reklamlar yüklenmez. iOS'ta App Tracking Transparency istemi yalnızca bu onay izlemeye izin veriyorsa görünür. İlgili ABD eyaletlerinde mesaj açılışta gösterilmez: uygulama ayarlarındaki “Gizlilik tercihleri” kişiselleştirilmiş reklamları devre dışı bırakmanızı sağlar ve reklamlar yüklenmeye devam eder. Bu tercihleri daha sonra, gizlilik seçenekleri girişi gösterildiğinde uygulama ayarlarından değiştirebilirsiniz.",
       "website": "Web sitesi: www.sukuro.org, dilinizi hatırlamak için sukuro_locale adlı bir çerez saklar. Bu çerez reklam veya analiz amacıyla kullanılmaz. Site bir izleme veya analiz aracı kullanmaz."
@@ -333,7 +289,7 @@
       "title": "4. Amaçlar ve hukuki dayanaklar",
       "text": "GDPR veya UK GDPR'ın uygulandığı durumlarda:",
       "point1": "Uygulamanın, istediğiniz yapay zeka içeriğinin ve AI kredilerinizin sağlanması, hizmetin yerine getirilmesi için gereklidir.",
-      "point2": "Gösterim ve kart bildirimi sayaçları, kartları düzeltme ve takip etme konusundaki meşru menfaatimize dayanır. Saklanan veri, sizin bir profiliniz değil, kart üzerindeki bir sayaçtır. IP adresi parmak izinin kullanılması dahil, yapay zeka özelliklerinin kötüye kullanımının sınırlandırılması da meşru menfaatimize dayanır.",
+      "point2": "Gösterim ve kart bildirimi sayaçları, kartları düzeltme ve takip etme konusundaki meşru menfaatimize dayanır. Saklanan veri, sizin bir profiliniz değil, kart üzerindeki bir sayaçtır. IP adresi parmak izinin kullanılması dahil, yapay zeka özelliklerinin ve kart yükleme ile aramanın kötüye kullanımının sınırlandırılması da meşru menfaatimize dayanır.",
       "point3": "Kişiselleştirilmiş reklamcılık ve izleme, Google'ın onay formu ve iOS'ta App Tracking Transparency aracılığıyla alınan onayınıza dayanır. İlgili ABD eyaletlerinde aynı gizlilik tercihleri, reklam kişiselleştirmesini devre dışı bırakmanızı sağlar. Bu tercihleri, gösterildiklerinde uygulamanın gizlilik seçeneklerinden değiştirebilirsiniz.",
       "point4": "Dil çerezi, siteyi seçtiğiniz dilde gösterme konusundaki meşru menfaatimize dayanır."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. İletişim",
       "text": "Bu politikayla ilgili bir soru veya verilerinizle ilgili bir talep için:",
-      "name": "Florian Budniewski",
-      "email": "E-posta: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {

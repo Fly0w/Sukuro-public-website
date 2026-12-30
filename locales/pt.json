@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Início",
-    "about": "Sobre",
     "privacy": "Política de Privacidade",
     "support": "Suporte"
   },
   "landing": {
     "hero": {
       "title": "Aprenda japonês com o Sukuro",
-      "subtitle": "Domine vocabulário, kanji e gramática com nossos flashcards inteligentes e explicações de IA.",
-      "getApp": "Baixar o app"
+      "subtitle": "Domine vocabulário, kanji e gramática com nossos flashcards inteligentes e explicações de IA."
     },
     "creator": {
       "title": "Uma palavra do criador",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Descubra como o Sukuro ajuda você a dominar vocabulário, kanji e gramática do japonês com flashcards inteligentes e explicações geradas por IA.",
-    "hero": {
-      "eyebrow": "Sobre o Sukuro",
-      "titleBefore": "Seu companheiro inteligente para",
-      "titleHighlight": "aprender japonês",
-      "subtitle": "O Sukuro reúne flashcards JLPT, estudo estruturado de kanji, padrões gramaticais e explicações geradas por IA, tudo em um único app focado."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Vocabulário",
@@ -43,23 +34,7 @@
       "eyebrow": "Vocabulário",
       "title": "Amplie seu repertório de palavras",
       "levelLabel": "Escolha o nível JLPT dos exemplos de vocabulário:",
-      "description": "Aprenda palavras novas com a leitura em hiragana, o romaji e o significado. Cada cartão traz uma frase de exemplo, para você ver a palavra em contexto.",
-      "water": {
-        "meaning": "Água",
-        "exampleMeaning": "beber água"
-      },
-      "eat": {
-        "meaning": "Comer",
-        "exampleMeaning": "tomar o café da manhã"
-      },
-      "school": {
-        "meaning": "Escola",
-        "exampleMeaning": "ir à escola"
-      },
-      "friend": {
-        "meaning": "Amigo",
-        "exampleMeaning": "brincar com um amigo"
-      }
+      "description": "Aprenda palavras novas com a leitura em hiragana, o romaji e o significado. Cada cartão traz uma frase de exemplo, para você ver a palavra em contexto."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Escolha o nível JLPT dos exemplos de kanji:",
       "description": "Cada kanji é apresentado com seu on'yomi (leitura chinesa), seu kun'yomi (leitura japonesa), o significado principal e o nível JLPT: tudo o que você precisa em um só olhar.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Sol · Dia" },
-      "moon": { "meaning": "Lua · Mês" },
-      "mountain": { "meaning": "Montanha" },
-      "river": { "meaning": "Rio" },
-      "person": { "meaning": "Pessoa" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Gramática",
       "title": "Aprenda padrões de frase",
       "levelLabel": "Escolha o nível JLPT dos exemplos de gramática:",
-      "description": "No Sukuro, a gramática é ensinada por meio de padrões práticos. Cada lição mostra a estrutura, explica o uso e apresenta uma frase de exemplo real com tradução.",
-      "p1": {
-        "label": "Afirmação básica",
-        "explanation": "Declara um fato ou descreve algo. É a estrutura de frase mais fundamental do japonês.",
-        "translation": "Este é um livro."
-      },
-      "p2": {
-        "label": "Ação em andamento",
-        "explanation": "Expressa uma ação em curso ou um estado que continua no momento da fala.",
-        "translation": "Estou estudando japonês."
-      },
-      "p3": {
-        "label": "Falar de gostos",
-        "explanation": "Usado para dizer que você gosta de algo ou de alguém, ou que tem um carinho especial.",
-        "translation": "Eu gosto de japonês."
-      }
+      "description": "No Sukuro, a gramática é ensinada por meio de padrões práticos. Cada lição mostra a estrutura, explica o uso e apresenta uma frase de exemplo real com tradução."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Política de Privacidade",
-    "lastUpdated": "Última atualização: 24 de dezembro de 2026",
+    "lastUpdated": "Última atualização: 30 de dezembro de 2026",
     "intro": {
       "title": "1. Introdução",
       "text": "Esta política descreve como o Sukuro (o aplicativo móvel e o site www.sukuro.org) trata as informações. O responsável pelo tratamento é Florian Budniewski, desenvolvedor independente. O Sukuro não pede que você crie uma conta. O app é gratuito e financiado por publicidade."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. Dados que tratamos",
       "text": "O Sukuro não pede seu nome, endereço de e-mail ou credenciais de conta. As informações envolvidas são:",
-      "local": "Preferências e progresso de aprendizado (favoritos, filtros, configurações de idioma e de exibição, e quais cartões você relatou): ficam no seu dispositivo. Eles não são enviados aos nossos servidores na forma de um perfil.",
+      "local": "Preferências e progresso de aprendizado (favoritos, notas pessoais, filtros, configurações de idioma e de exibição, e quais cartões você relatou): ficam no seu dispositivo. Eles não são enviados aos nossos servidores na forma de um perfil.",
       "account": "Conta anônima (a partir da versão 1.5.0): na primeira vez que você usa um recurso de IA, o app cria uma conta anônima, que é um identificador aleatório sem seu nome nem seu endereço de e-mail. Ela fica vinculada aos seus créditos de IA, ao número e às datas das suas solicitações de IA e aos anúncios recompensados a que você assiste para ganhar créditos. Se o app já tinha uma conta anônima anterior, o identificador dela é mantido junto com o da nova. Para limitar abusos, também armazenamos uma impressão digital do seu endereço IP (um valor derivado dele), e não o endereço em si.",
-      "reports": "Contadores de conteúdo: quando um cartão é exibido, o app envia o identificador dele para que possamos contar as exibições. Quando você relata um cartão, o app envia o identificador dele e as categorias de motivo que você selecionou, para que possamos aumentar um contador nesse cartão. Essas solicitações não incluem seu nome, uma conta nem um identificador de dispositivo que armazenemos.",
+      "cards": "Carregamento e busca de cartões (a partir da versão 1.6.0): nosso servidor conta as solicitações vindas de um mesmo endereço IP quando o app carrega ou busca cartões, ou verifica se há um comunicado. Isso limita abusos. Armazenamos uma impressão digital do endereço IP por cerca de 2 dias, e não o endereço em si. As palavras que você busca servem apenas para encontrar cartões e não são armazenadas.",
+      "reports": "Contadores de conteúdo (versões anteriores à 1.6.0): quando um cartão é exibido, o app envia o identificador dele para que possamos contar as exibições. Quando você relata um cartão, o app envia o identificador dele e as categorias de motivo que você selecionou, para que possamos aumentar um contador nesse cartão. Essas solicitações não incluem seu nome, uma conta nem um identificador de dispositivo que armazenemos.",
       "technical": "Dados técnicos: o Google Play ou a App Store podem coletar relatórios de falhas e estatísticas básicas de uso de acordo com suas próprias políticas de privacidade. O Sukuro não utiliza um serviço de análise separado.",
       "ads": "Publicidade: o Google AdMob pode tratar seu identificador de publicidade (IDFA no iOS, ID de publicidade no Android), informações do dispositivo, endereço IP (usado para localização aproximada e prevenção de fraudes) e interações com anúncios (impressões e cliques). No Espaço Econômico Europeu e no Reino Unido, um formulário de consentimento é exibido antes dos anúncios. Se você recusar onde o consentimento é exigido, os anúncios não são carregados. No iOS, a solicitação do App Tracking Transparency só aparece se esse consentimento permitir o rastreamento. Nos estados dos EUA em que se aplica, a mensagem não é exibida na abertura: as opções de privacidade nas configurações do app permitem que você recuse anúncios personalizados, e os anúncios continuam sendo carregados. Você pode alterar essas escolhas depois nas configurações do app, quando a entrada das opções de privacidade estiver sendo exibida.",
       "website": "Site: o www.sukuro.org armazena um cookie chamado sukuro_locale para lembrar o seu idioma. Ele não é usado para publicidade nem para análise. O site não utiliza ferramentas de rastreamento ou de análise."
@@ -333,7 +289,7 @@
       "title": "4. Finalidades e bases legais",
       "text": "Onde o GDPR ou o GDPR do Reino Unido se aplica:",
       "point1": "Fornecer o app, o conteúdo de IA que você solicita e seus créditos de IA é necessário para a prestação do serviço.",
-      "point2": "Os contadores de exibições e de relatos baseiam-se no nosso legítimo interesse em corrigir e monitorar os flashcards. O dado armazenado é um contador no cartão, não um perfil seu. A limitação de abusos dos recursos de IA, inclusive com a impressão digital do endereço IP, também se baseia no nosso legítimo interesse.",
+      "point2": "Os contadores de exibições e de relatos baseiam-se no nosso legítimo interesse em corrigir e monitorar os flashcards. O dado armazenado é um contador no cartão, não um perfil seu. A limitação de abusos dos recursos de IA e do carregamento e da busca de cartões, inclusive com a impressão digital do endereço IP, também se baseia no nosso legítimo interesse.",
       "point3": "A publicidade personalizada e o rastreamento dependem do seu consentimento, coletado por meio do formulário de consentimento do Google e, no iOS, do App Tracking Transparency. Nos estados dos EUA em que se aplica, as mesmas opções de privacidade permitem que você recuse a personalização de anúncios. Você pode alterar essas escolhas nas opções de privacidade do app, quando elas forem exibidas.",
       "point4": "O cookie de idioma baseia-se no nosso legítimo interesse em exibir o site no idioma que você escolheu."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. Contato",
       "text": "Para uma dúvida sobre esta política ou uma solicitação sobre seus dados:",
-      "name": "Florian Budniewski",
-      "email": "E-mail: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {

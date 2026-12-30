@@ -26,7 +26,7 @@ const jsonLdApp = {
   image: `${SITE_URL}/app_icon.png`,
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'ANDROID, IOS',
-  inLanguage: ['en', 'fr', 'zh', 'ko', 'vi', 'th', 'tl', 'es', 'it', 'ja', 'da', 'sv', 'hi', 'el', 'tr', 'pt', 'de', 'ru', 'id', 'nl', 'pl', 'my'],
+  inLanguage: ['en', 'fr', 'zh', 'zh-Hant', 'ko', 'vi', 'th', 'tl', 'es', 'it', 'ja', 'da', 'sv', 'hi', 'el', 'tr', 'pt', 'de', 'ru', 'id', 'nl', 'pl', 'my', 'ne'],
   offers: {
     '@type': 'Offer',
     price: '0',

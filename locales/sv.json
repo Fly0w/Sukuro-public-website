@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Hem",
-    "about": "Om",
     "privacy": "Integritetspolicy",
     "support": "Support"
   },
   "landing": {
     "hero": {
       "title": "Lär dig japanska med Sukuro",
-      "subtitle": "Bemästra ordförråd, kanji och grammatik med våra smarta flashcards och AI-förklaringar.",
-      "getApp": "Hämta appen"
+      "subtitle": "Bemästra ordförråd, kanji och grammatik med våra smarta flashcards och AI-förklaringar."
     },
     "creator": {
       "title": "Några ord från skaparen",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Upptäck hur Sukuro hjälper dig att bemästra japanskt ordförråd, kanji och grammatik med smarta flashcards och AI-drivna förklaringar.",
-    "hero": {
-      "eyebrow": "Om Sukuro",
-      "titleBefore": "Din smarta följeslagare för att",
-      "titleHighlight": "lära dig japanska",
-      "subtitle": "Sukuro kombinerar JLPT-flashcards, strukturerade kanjistudier, grammatiska mönster och AI-drivna förklaringar — allt i en och samma fokuserade app."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Ordförråd",
@@ -43,23 +34,7 @@
       "eyebrow": "Ordförråd",
       "title": "Bygg upp ditt ordförråd",
       "levelLabel": "Välj JLPT-nivå för ordförrådsexemplen:",
-      "description": "Lär dig nya ord med läsning på hiragana, romaji och betydelse. Varje kort har en exempelmening så att du ser ordet i sitt sammanhang.",
-      "water": {
-        "meaning": "Vatten",
-        "exampleMeaning": "att dricka vatten"
-      },
-      "eat": {
-        "meaning": "Att äta",
-        "exampleMeaning": "att äta frukost"
-      },
-      "school": {
-        "meaning": "Skola",
-        "exampleMeaning": "att gå till skolan"
-      },
-      "friend": {
-        "meaning": "Vän",
-        "exampleMeaning": "att leka med en vän"
-      }
+      "description": "Lär dig nya ord med läsning på hiragana, romaji och betydelse. Varje kort har en exempelmening så att du ser ordet i sitt sammanhang."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Välj JLPT-nivå för kanjiexemplen:",
       "description": "Varje kanji visas med sin on'yomi (kinesisk läsning), kun'yomi (japansk läsning), grundbetydelse och JLPT-nivå — allt du behöver i en enda överblick.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Sol · Dag" },
-      "moon": { "meaning": "Måne · Månad" },
-      "mountain": { "meaning": "Berg" },
-      "river": { "meaning": "Flod" },
-      "person": { "meaning": "Person" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Grammatik",
       "title": "Lär dig meningsmönster",
       "levelLabel": "Välj JLPT-nivå för grammatikexemplen:",
-      "description": "I Sukuro lärs grammatiken ut genom praktiska mönster. Varje lektion visar uppbyggnaden, förklarar användningen och ger en riktig exempelmening med översättning.",
-      "p1": {
-        "label": "Grundläggande påstående",
-        "explanation": "Konstaterar ett faktum eller beskriver något. Den mest grundläggande meningsbyggnaden på japanska.",
-        "translation": "Det här är en bok."
-      },
-      "p2": {
-        "label": "Pågående handling",
-        "explanation": "Uttrycker en pågående handling eller ett tillstånd som fortfarande råder i det ögonblick man talar.",
-        "translation": "Jag håller på att studera japanska."
-      },
-      "p3": {
-        "label": "Uttrycka vad man gillar",
-        "explanation": "Används för att uttrycka att man gillar eller tycker om något eller någon.",
-        "translation": "Jag gillar japanska."
-      }
+      "description": "I Sukuro lärs grammatiken ut genom praktiska mönster. Varje lektion visar uppbyggnaden, förklarar användningen och ger en riktig exempelmening med översättning."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Integritetspolicy",
-    "lastUpdated": "Senast uppdaterad: 24 december 2026",
+    "lastUpdated": "Senast uppdaterad: 30 december 2026",
     "intro": {
       "title": "1. Inledning",
       "text": "Denna policy beskriver hur Sukuro — mobilappen och webbplatsen www.sukuro.org — hanterar information. Personuppgiftsansvarig är Florian Budniewski, en oberoende utvecklare. Sukuro ber dig inte att skapa ett konto. Appen är gratis och finansieras med reklam."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. Uppgifter som vi behandlar",
       "text": "Sukuro ber inte om ditt namn, din e-postadress eller dina inloggningsuppgifter. Den information det rör sig om är:",
-      "local": "Inlärningsinställningar och framsteg (favoriter, filter, språk- och visningsinställningar samt vilka kort du har rapporterat): sparas på din enhet. De skickas inte till våra servrar som en profil.",
+      "local": "Inlärningsinställningar och framsteg (favoriter, personliga anteckningar, filter, språk- och visningsinställningar samt vilka kort du har rapporterat): sparas på din enhet. De skickas inte till våra servrar som en profil.",
       "account": "Anonymt konto (från version 1.5.0): Första gången du använder en AI-funktion skapar appen ett anonymt konto, som är en slumpmässig identifierare utan ditt namn eller din e-postadress. Den är kopplad till dina AI-krediter, antalet och datumen för dina AI-förfrågningar samt de belöningsannonser du tittar på för att tjäna krediter. Om appen redan hade ett tidigare anonymt konto sparas dess identifierare tillsammans med det nya. För att begränsa missbruk lagrar vi även ett fingeravtryck av din IP-adress, inte själva adressen.",
-      "reports": "Innehållsräknare: När ett kort visas skickar appen kortets identifierare så att vi kan räkna visningar. När du rapporterar ett kort skickar appen kortets identifierare och de orsakskategorier du har valt, så att vi kan öka en räknare på det kortet. Dessa förfrågningar innehåller inte ditt namn, något konto eller någon enhetsidentifierare som vi lagrar.",
+      "cards": "Inläsning och sökning av kort (från version 1.6.0): Vår server räknar förfrågningar från samma IP-adress när appen läser in eller söker efter kort, eller kontrollerar om det finns ett meddelande. Det begränsar missbruk. Vi lagrar ett fingeravtryck av IP-adressen i ungefär 2 dagar, inte själva adressen. Orden du söker efter används bara för att hitta kort och lagras inte.",
+      "reports": "Innehållsräknare (versioner före 1.6.0): När ett kort visas skickar appen kortets identifierare så att vi kan räkna visningar. När du rapporterar ett kort skickar appen kortets identifierare och de orsakskategorier du har valt, så att vi kan öka en räknare på det kortet. Dessa förfrågningar innehåller inte ditt namn, något konto eller någon enhetsidentifierare som vi lagrar.",
       "technical": "Tekniska uppgifter: Google Play eller App Store kan samla in kraschrapporter och grundläggande användningsstatistik enligt sina egna integritetspolicyer. Sukuro använder ingen separat analystjänst.",
       "ads": "Reklam: Google AdMob kan behandla din annonsidentifierare (IDFA på iOS, annons-ID på Android), enhetsinformation, IP-adress (används för ungefärlig plats och för att förebygga bedrägeri) och annonsinteraktioner (visningar och klick). Inom Europeiska ekonomiska samarbetsområdet och i Storbritannien visas ett samtyckesformulär före annonser. Om du nekar där samtycke krävs läses inga annonser in. På iOS visas frågan från App Tracking Transparency endast om det samtycket tillåter spårning. I berörda delstater i USA visas inte meddelandet vid start: Integritetsval i appens inställningar låter dig välja bort personanpassade annonser, och annonser fortsätter att läsas in. Du kan ändra dessa val senare i appens inställningar, när menyvalet för integritetsval visas.",
       "website": "Webbplats: www.sukuro.org lagrar en cookie med namnet sukuro_locale för att komma ihåg ditt språk. Den används inte för reklam eller analys. Webbplatsen använder inget spårnings- eller analysverktyg."
@@ -333,7 +289,7 @@
       "title": "4. Ändamål och rättsliga grunder",
       "text": "Där GDPR eller brittiska GDPR är tillämplig:",
       "point1": "Att tillhandahålla appen, det AI-innehåll du begär och dina AI-krediter är nödvändigt för att utföra tjänsten.",
-      "point2": "Räknarna för visningar och rapporter grundar sig på vårt berättigade intresse av att rätta och övervaka flashcards. Den lagrade uppgiften är en räknare på kortet, inte en profil av dig. Att begränsa missbruk av AI-funktionerna, bland annat med hjälp av fingeravtrycket av IP-adressen, grundar sig också på vårt berättigade intresse.",
+      "point2": "Räknarna för visningar och rapporter grundar sig på vårt berättigade intresse av att rätta och övervaka flashcards. Den lagrade uppgiften är en räknare på kortet, inte en profil av dig. Att begränsa missbruk av AI-funktionerna och av inläsning och sökning av kort, bland annat med hjälp av fingeravtrycket av IP-adressen, grundar sig också på vårt berättigade intresse.",
       "point3": "Personanpassad reklam och spårning bygger på ditt samtycke, som inhämtas via Googles samtyckesformulär och, på iOS, App Tracking Transparency. I berörda delstater i USA låter samma integritetsval dig välja bort annonsanpassning. Du kan ändra dessa val via appens integritetsval när de visas.",
       "point4": "Språkcookien grundar sig på vårt berättigade intresse av att visa webbplatsen på det språk du har valt."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. Kontakt",
       "text": "Om du har en fråga om denna policy eller en begäran som gäller dina uppgifter:",
-      "name": "Florian Budniewski",
-      "email": "E-post: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {

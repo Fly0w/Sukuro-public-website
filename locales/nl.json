@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Home",
-    "about": "Over Sukuro",
     "privacy": "Privacybeleid",
     "support": "Support"
   },
   "landing": {
     "hero": {
       "title": "Leer Japans met Sukuro",
-      "subtitle": "Krijg woordenschat, kanji en grammatica onder de knie met onze slimme flashcards en AI-uitleg.",
-      "getApp": "Download de app"
+      "subtitle": "Krijg woordenschat, kanji en grammatica onder de knie met onze slimme flashcards en AI-uitleg."
     },
     "creator": {
       "title": "Een woord van de maker",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Ontdek hoe Sukuro je helpt Japanse woordenschat, kanji en grammatica onder de knie te krijgen met slimme flashcards en uitleg van AI.",
-    "hero": {
-      "eyebrow": "Over Sukuro",
-      "titleBefore": "Jouw slimme hulp bij het",
-      "titleHighlight": "Japans leren",
-      "subtitle": "Sukuro combineert JLPT-flashcards, gestructureerde kanjistudie, grammaticapatronen en uitleg van AI, allemaal in één gerichte app."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Woordenschat",
@@ -43,23 +34,7 @@
       "eyebrow": "Woordenschat",
       "title": "Bouw je woordenschat op",
       "levelLabel": "Kies het JLPT-niveau voor de woordvoorbeelden:",
-      "description": "Leer nieuwe woorden met hun lezing in hiragana, romaji en betekenis. Op elke kaart staat een voorbeeldzin, zodat je het woord in context ziet.",
-      "water": {
-        "meaning": "Water",
-        "exampleMeaning": "water drinken"
-      },
-      "eat": {
-        "meaning": "Eten",
-        "exampleMeaning": "ontbijten"
-      },
-      "school": {
-        "meaning": "School",
-        "exampleMeaning": "naar school gaan"
-      },
-      "friend": {
-        "meaning": "Vriend",
-        "exampleMeaning": "met een vriend spelen"
-      }
+      "description": "Leer nieuwe woorden met hun lezing in hiragana, romaji en betekenis. Op elke kaart staat een voorbeeldzin, zodat je het woord in context ziet."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Kies het JLPT-niveau voor de kanjivoorbeelden:",
       "description": "Bij elke kanji zie je de on'yomi (Chinese lezing), de kun'yomi (Japanse lezing), de kernbetekenis en het JLPT-niveau: alles wat je nodig hebt in één oogopslag.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Zon · Dag" },
-      "moon": { "meaning": "Maan · Maand" },
-      "mountain": { "meaning": "Berg" },
-      "river": { "meaning": "Rivier" },
-      "person": { "meaning": "Persoon" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Grammatica",
       "title": "Leer zinspatronen",
       "levelLabel": "Kies het JLPT-niveau voor de grammaticavoorbeelden:",
-      "description": "In Sukuro leer je grammatica aan de hand van praktische patronen. Elke les toont de opbouw, legt het gebruik uit en geeft een echte voorbeeldzin met vertaling.",
-      "p1": {
-        "label": "Eenvoudige bewering",
-        "explanation": "Stelt een feit vast of beschrijft iets. De meest fundamentele zinsbouw in het Japans.",
-        "translation": "Dit is een boek."
-      },
-      "p2": {
-        "label": "Handeling die bezig is",
-        "explanation": "Drukt een handeling uit die bezig is, of een toestand die voortduurt op het moment van spreken.",
-        "translation": "Ik ben Japans aan het studeren."
-      },
-      "p3": {
-        "label": "Zeggen wat je leuk vindt",
-        "explanation": "Wordt gebruikt om te zeggen dat je iets of iemand leuk vindt of graag mag.",
-        "translation": "Ik hou van Japans."
-      }
+      "description": "In Sukuro leer je grammatica aan de hand van praktische patronen. Elke les toont de opbouw, legt het gebruik uit en geeft een echte voorbeeldzin met vertaling."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Privacybeleid",
-    "lastUpdated": "Laatst bijgewerkt: 24 december 2026",
+    "lastUpdated": "Laatst bijgewerkt: 30 december 2026",
     "intro": {
       "title": "1. Inleiding",
       "text": "Dit beleid beschrijft hoe Sukuro (de mobiele app en de website www.sukuro.org) met informatie omgaat. De verwerkingsverantwoordelijke is Florian Budniewski, een zelfstandige ontwikkelaar. Sukuro vraagt je niet om een account aan te maken. De app is gratis en wordt gefinancierd met advertenties."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. Gegevens die we verwerken",
       "text": "Sukuro vraagt niet om je naam, e-mailadres of inloggegevens. Het gaat om de volgende informatie:",
-      "local": "Leervoorkeuren en voortgang (favorieten, filters, taal- en weergave-instellingen en welke kaarten je hebt gemeld): deze worden op je apparaat bewaard. Ze worden niet als profiel naar onze servers gestuurd.",
+      "local": "Leervoorkeuren en voortgang (favorieten, persoonlijke notities, filters, taal- en weergave-instellingen en welke kaarten je hebt gemeld): deze worden op je apparaat bewaard. Ze worden niet als profiel naar onze servers gestuurd.",
       "account": "Anoniem account (vanaf versie 1.5.0): de eerste keer dat je een AI-functie gebruikt, maakt de app een anoniem account aan. Dat is een willekeurige identificatiecode zonder je naam of e-mailadres. Daaraan zijn je AI-credits gekoppeld, het aantal en de datums van je AI-verzoeken, en de beloningsadvertenties die je bekijkt om credits te verdienen. Had de app al een eerder anoniem account, dan wordt de identificatiecode daarvan bij het nieuwe account bewaard. Om misbruik te beperken slaan we ook een digitale vingerafdruk van je IP-adres op, niet het adres zelf.",
-      "reports": "Tellers voor de inhoud: wanneer een kaart wordt getoond, stuurt de app de identificatiecode van die kaart, zodat we kunnen tellen hoe vaak ze verschijnt. Wanneer je een kaart meldt, stuurt de app de identificatiecode ervan en de redencategorieën die je hebt gekozen, zodat we een teller op die kaart kunnen verhogen. Deze verzoeken bevatten niet je naam, geen account en geen apparaat-ID die wij opslaan.",
+      "cards": "Kaarten laden en zoeken (vanaf versie 1.6.0): onze server telt de verzoeken vanaf hetzelfde IP-adres wanneer de app kaarten laadt of zoekt, of controleert of er een mededeling is. Zo beperken we misbruik. We bewaren ongeveer 2 dagen een digitale vingerafdruk van het IP-adres, niet het adres zelf. De woorden die je zoekt, worden alleen gebruikt om kaarten te vinden en worden niet opgeslagen.",
+      "reports": "Tellers voor de inhoud (versies vóór 1.6.0): wanneer een kaart wordt getoond, stuurt de app de identificatiecode van die kaart, zodat we kunnen tellen hoe vaak ze verschijnt. Wanneer je een kaart meldt, stuurt de app de identificatiecode ervan en de redencategorieën die je hebt gekozen, zodat we een teller op die kaart kunnen verhogen. Deze verzoeken bevatten niet je naam, geen account en geen apparaat-ID die wij opslaan.",
       "technical": "Technische gegevens: Google Play of de App Store kan crashrapporten en basisstatistieken over het gebruik verzamelen volgens hun eigen privacybeleid. Sukuro gebruikt geen aparte analysedienst.",
       "ads": "Advertenties: Google AdMob kan je advertentie-ID verwerken (IDFA op iOS, reclame-ID op Android), apparaatgegevens, je IP-adres (gebruikt voor een globale locatiebepaling en fraudepreventie) en interacties met advertenties (vertoningen en klikken). In de Europese Economische Ruimte en het Verenigd Koninkrijk wordt vóór de advertenties een toestemmingsformulier getoond. Weiger je waar toestemming vereist is, dan worden er geen advertenties geladen. Op iOS verschijnt de melding van App Tracking Transparency alleen als die toestemming tracking toestaat. In de Amerikaanse staten waar dit van toepassing is, wordt het bericht niet bij het starten getoond: via de privacyvoorkeuren in de app-instellingen kun je gepersonaliseerde advertenties weigeren, en advertenties blijven laden. Je kunt deze keuzes later wijzigen in de app-instellingen, wanneer het onderdeel met de privacyopties wordt getoond.",
       "website": "Website: www.sukuro.org bewaart een cookie met de naam sukuro_locale om je taal te onthouden. Deze wordt niet gebruikt voor advertenties of analyse. De site gebruikt geen tracking- of analysetool."
@@ -333,7 +289,7 @@
       "title": "4. Doeleinden en rechtsgronden",
       "text": "Waar de AVG (GDPR) of de UK GDPR van toepassing is:",
       "point1": "Het aanbieden van de app, de AI-inhoud die je opvraagt en je AI-credits is noodzakelijk om de dienst te leveren.",
-      "point2": "De tellers voor vertoningen en meldingen zijn gebaseerd op ons gerechtvaardigd belang om flashcards te verbeteren en te controleren. Wat wordt opgeslagen is een teller op de kaart, geen profiel van jou. Het beperken van misbruik van de AI-functies, ook met de vingerafdruk van het IP-adres, is eveneens gebaseerd op ons gerechtvaardigd belang.",
+      "point2": "De tellers voor vertoningen en meldingen zijn gebaseerd op ons gerechtvaardigd belang om flashcards te verbeteren en te controleren. Wat wordt opgeslagen is een teller op de kaart, geen profiel van jou. Het beperken van misbruik van de AI-functies en van het laden en zoeken van kaarten, ook met de vingerafdruk van het IP-adres, is eveneens gebaseerd op ons gerechtvaardigd belang.",
       "point3": "Gepersonaliseerde advertenties en tracking berusten op je toestemming, die wordt verzameld via het toestemmingsformulier van Google en, op iOS, via App Tracking Transparency. In de Amerikaanse staten waar dit van toepassing is, kun je met dezelfde privacyvoorkeuren de personalisatie van advertenties weigeren. Je kunt deze keuzes wijzigen via de privacyopties van de app, wanneer die worden getoond.",
       "point4": "De taalcookie is gebaseerd op ons gerechtvaardigd belang om de site te tonen in de taal die je hebt gekozen."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. Contact",
       "text": "Voor een vraag over dit beleid of een verzoek over je gegevens:",
-      "name": "Florian Budniewski",
-      "email": "E-mail: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {

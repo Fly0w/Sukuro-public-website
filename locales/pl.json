@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Strona główna",
-    "about": "O aplikacji",
     "privacy": "Polityka prywatności",
     "support": "Pomoc"
   },
   "landing": {
     "hero": {
       "title": "Ucz się japońskiego z Sukuro",
-      "subtitle": "Opanuj słownictwo, kanji i gramatykę dzięki naszym inteligentnym fiszkom i wyjaśnieniom AI.",
-      "getApp": "Pobierz aplikację"
+      "subtitle": "Opanuj słownictwo, kanji i gramatykę dzięki naszym inteligentnym fiszkom i wyjaśnieniom AI."
     },
     "creator": {
       "title": "Słowo od twórcy",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Zobacz, jak Sukuro pomaga opanować japońskie słownictwo, kanji i gramatykę dzięki inteligentnym fiszkom i wyjaśnieniom AI.",
-    "hero": {
-      "eyebrow": "O Sukuro",
-      "titleBefore": "Twój inteligentny pomocnik w",
-      "titleHighlight": "nauce japońskiego",
-      "subtitle": "Sukuro łączy fiszki JLPT, uporządkowaną naukę kanji, wzorce gramatyczne i wyjaśnienia AI w jednej aplikacji nastawionej na naukę."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Słownictwo",
@@ -43,23 +34,7 @@
       "eyebrow": "Słownictwo",
       "title": "Buduj swój zasób słów",
       "levelLabel": "Wybierz poziom JLPT dla przykładów słownictwa:",
-      "description": "Poznawaj nowe słowa wraz z czytaniem w hiraganie, zapisem romaji i znaczeniem. Każda karta zawiera przykładowe zdanie, dzięki któremu widzisz słowo w kontekście.",
-      "water": {
-        "meaning": "Woda",
-        "exampleMeaning": "pić wodę"
-      },
-      "eat": {
-        "meaning": "Jeść",
-        "exampleMeaning": "jeść śniadanie"
-      },
-      "school": {
-        "meaning": "Szkoła",
-        "exampleMeaning": "chodzić do szkoły"
-      },
-      "friend": {
-        "meaning": "Przyjaciel",
-        "exampleMeaning": "bawić się z przyjacielem"
-      }
+      "description": "Poznawaj nowe słowa wraz z czytaniem w hiraganie, zapisem romaji i znaczeniem. Każda karta zawiera przykładowe zdanie, dzięki któremu widzisz słowo w kontekście."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Wybierz poziom JLPT dla przykładów kanji:",
       "description": "Każdy znak kanji ma podane czytanie on'yomi (chińskie), kun'yomi (japońskie), podstawowe znaczenie i poziom JLPT: wszystko, czego potrzebujesz, widoczne od razu.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Słońce · Dzień" },
-      "moon": { "meaning": "Księżyc · Miesiąc" },
-      "mountain": { "meaning": "Góra" },
-      "river": { "meaning": "Rzeka" },
-      "person": { "meaning": "Człowiek" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Gramatyka",
       "title": "Poznawaj wzorce zdań",
       "levelLabel": "Wybierz poziom JLPT dla przykładów gramatyki:",
-      "description": "W Sukuro gramatyki uczysz się na praktycznych wzorcach. Każda lekcja pokazuje budowę, objaśnia użycie i podaje prawdziwe zdanie przykładowe z tłumaczeniem.",
-      "p1": {
-        "label": "Proste stwierdzenie",
-        "explanation": "Stwierdza fakt lub coś opisuje. To najbardziej podstawowa budowa zdania w języku japońskim.",
-        "translation": "To jest książka."
-      },
-      "p2": {
-        "label": "Czynność w toku",
-        "explanation": "Wyraża czynność w trakcie trwania lub stan, który trwa w chwili mówienia.",
-        "translation": "Uczę się japońskiego."
-      },
-      "p3": {
-        "label": "Mówienie, co się lubi",
-        "explanation": "Służy do powiedzenia, że coś lub kogoś się lubi.",
-        "translation": "Lubię japoński."
-      }
+      "description": "W Sukuro gramatyki uczysz się na praktycznych wzorcach. Każda lekcja pokazuje budowę, objaśnia użycie i podaje prawdziwe zdanie przykładowe z tłumaczeniem."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Polityka prywatności",
-    "lastUpdated": "Ostatnia aktualizacja: 24 grudnia 2026 r.",
+    "lastUpdated": "Ostatnia aktualizacja: 30 grudnia 2026 r.",
     "intro": {
       "title": "1. Wprowadzenie",
       "text": "Niniejsza polityka opisuje, jak Sukuro (aplikacja mobilna i strona www.sukuro.org) postępuje z informacjami. Administratorem jest Florian Budniewski, niezależny programista. Sukuro nie wymaga założenia konta. Aplikacja jest darmowa i finansowana z reklam."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. Przetwarzane dane",
       "text": "Sukuro nie prosi o imię i nazwisko, adres e-mail ani dane logowania. Chodzi o następujące informacje:",
-      "local": "Preferencje i postępy w nauce (ulubione, filtry, ustawienia języka i wyświetlania oraz informacje o zgłoszonych kartach): są przechowywane na twoim urządzeniu. Nie są wysyłane na nasze serwery w postaci profilu.",
+      "local": "Preferencje i postępy w nauce (ulubione, osobiste notatki, filtry, ustawienia języka i wyświetlania oraz informacje o zgłoszonych kartach): są przechowywane na twoim urządzeniu. Nie są wysyłane na nasze serwery w postaci profilu.",
       "account": "Konto anonimowe (od wersji 1.5.0): przy pierwszym użyciu funkcji AI aplikacja tworzy konto anonimowe, czyli losowy identyfikator bez imienia i nazwiska oraz adresu e-mail. Są z nim powiązane twoje kredyty AI, liczba i daty twoich żądań AI oraz reklamy z nagrodą oglądane w celu zdobycia kredytów. Jeśli aplikacja miała już wcześniejsze konto anonimowe, jego identyfikator jest przechowywany razem z nowym. Aby ograniczać nadużycia, zapisujemy też cyfrowy odcisk twojego adresu IP, a nie sam adres.",
-      "reports": "Liczniki treści: gdy wyświetla się karta, aplikacja wysyła jej identyfikator, abyśmy mogli liczyć wyświetlenia. Gdy zgłaszasz kartę, aplikacja wysyła jej identyfikator i wybrane przez ciebie kategorie powodów, abyśmy mogli zwiększyć licznik tej karty. Żądania te nie zawierają twojego imienia i nazwiska, konta ani przechowywanego przez nas identyfikatora urządzenia.",
+      "cards": "Wczytywanie i wyszukiwanie kart (od wersji 1.6.0): nasz serwer liczy żądania pochodzące z tego samego adresu IP, gdy aplikacja wczytuje lub wyszukuje karty albo sprawdza, czy jest ogłoszenie. Pozwala to ograniczać nadużycia. Przez około 2 dni przechowujemy cyfrowy odcisk adresu IP, a nie sam adres. Wyszukiwane słowa służą wyłącznie do znalezienia kart i nie są zapisywane.",
+      "reports": "Liczniki treści (wersje wcześniejsze niż 1.6.0): gdy wyświetla się karta, aplikacja wysyła jej identyfikator, abyśmy mogli liczyć wyświetlenia. Gdy zgłaszasz kartę, aplikacja wysyła jej identyfikator i wybrane przez ciebie kategorie powodów, abyśmy mogli zwiększyć licznik tej karty. Żądania te nie zawierają twojego imienia i nazwiska, konta ani przechowywanego przez nas identyfikatora urządzenia.",
       "technical": "Dane techniczne: Google Play lub App Store mogą zbierać raporty o awariach i podstawowe statystyki użytkowania zgodnie z własnymi politykami prywatności. Sukuro nie korzysta z osobnej usługi analitycznej.",
       "ads": "Reklamy: Google AdMob może przetwarzać twój identyfikator reklamowy (IDFA na iOS, identyfikator wyświetlania reklam na Androidzie), informacje o urządzeniu, adres IP (używany do przybliżonej lokalizacji i zapobiegania oszustwom) oraz interakcje z reklamami (wyświetlenia i kliknięcia). W Europejskim Obszarze Gospodarczym i Wielkiej Brytanii przed reklamami wyświetlany jest formularz zgody. Jeśli odmówisz tam, gdzie zgoda jest wymagana, reklamy nie są ładowane. Na iOS komunikat App Tracking Transparency pojawia się tylko wtedy, gdy ta zgoda zezwala na śledzenie. W stanach USA, których to dotyczy, komunikat nie jest wyświetlany przy uruchomieniu: opcje prywatności w ustawieniach aplikacji pozwalają zrezygnować z reklam spersonalizowanych, a reklamy nadal się ładują. Wybory te można później zmienić w ustawieniach aplikacji, gdy wyświetlana jest pozycja z opcjami prywatności.",
       "website": "Strona internetowa: www.sukuro.org zapisuje plik cookie o nazwie sukuro_locale, aby zapamiętać twój język. Nie służy on do celów reklamowych ani analitycznych. Strona nie korzysta z narzędzia do śledzenia ani analityki."
@@ -333,7 +289,7 @@
       "title": "4. Cele i podstawy prawne",
       "text": "W przypadkach, w których stosuje się RODO lub brytyjskie RODO (UK GDPR):",
       "point1": "Udostępnianie aplikacji, treści AI, o które prosisz, oraz twoich kredytów AI jest niezbędne do świadczenia usługi.",
-      "point2": "Liczniki wyświetleń i zgłoszeń opierają się na naszym prawnie uzasadnionym interesie w poprawianiu i monitorowaniu fiszek. Przechowywane dane to licznik przy karcie, a nie twój profil. Ograniczanie nadużyć funkcji AI, w tym za pomocą odcisku adresu IP, również opiera się na naszym prawnie uzasadnionym interesie.",
+      "point2": "Liczniki wyświetleń i zgłoszeń opierają się na naszym prawnie uzasadnionym interesie w poprawianiu i monitorowaniu fiszek. Przechowywane dane to licznik przy karcie, a nie twój profil. Ograniczanie nadużyć funkcji AI oraz wczytywania i wyszukiwania kart, w tym za pomocą odcisku adresu IP, również opiera się na naszym prawnie uzasadnionym interesie.",
       "point3": "Reklamy spersonalizowane i śledzenie opierają się na twojej zgodzie, zbieranej za pomocą formularza zgody Google, a na iOS także przez App Tracking Transparency. W stanach USA, których to dotyczy, te same opcje prywatności pozwalają zrezygnować z personalizacji reklam. Wybory te możesz zmienić w opcjach prywatności aplikacji, gdy są wyświetlane.",
       "point4": "Językowy plik cookie opiera się na naszym prawnie uzasadnionym interesie w wyświetlaniu strony w wybranym przez ciebie języku."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. Kontakt",
       "text": "W przypadku pytań o tę politykę lub wniosków dotyczących twoich danych:",
-      "name": "Florian Budniewski",
-      "email": "E-mail: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {

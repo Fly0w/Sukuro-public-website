@@ -1,20 +1,18 @@
 {
   "nav": {
     "home": "Home",
-    "about": "Tungkol Sa",
     "privacy": "Patakaran sa Pagkapribado",
     "support": "Suporta"
   },
   "landing": {
     "hero": {
-      "title": "Matuto ng Japanese kasama ang Sukuro",
-      "subtitle": "Kabisaduhin ang bokabularyo, kanji, at gramatika gamit ang aming matalinong flashcards at AI explanations.",
-      "getApp": "Kunin ang app"
+      "title": "Matuto ng Japanese gamit ang Sukuro",
+      "subtitle": "Kabisaduhin ang bokabularyo, kanji, at gramatika gamit ang aming matalinong flashcards at AI explanations."
     },
     "creator": {
       "title": "Mensahe mula sa lumikha",
       "role": "Tagalikha ng Sukuro",
-      "message": "Ang Japanese ay isang wikang puno ng mga nuance at kadalasang mahirap paghusayan kung hindi ka lumaki sa Japan. Sa pagitan ng komplikadong grammar at mga kanji na may maraming pagbasa, mabilis dumating ang frustration.\n\nBinabago iyon ng Sukuro. Sa tulong ng AI nito, inuunawa ng app ang mga terminong nakadepende sa konteksto at pinapasimple ang iyong pag-aaral.\n\nBiyahe sa tren? Coffee break? Gawing progreso ang bawat bakanteng sandali gamit ang aming smart flashcards."
+      "message": "Ang Japanese ay isang wikang puno ng mga nuance at kadalasang mahirap paghusayan kung hindi ka lumaki sa Japan. Sa pagitan ng komplikadong grammar at mga kanji na may maraming pagbasa, mabilis dumating ang frustration.\n\nBinabago iyon ng Sukuro. Sa tulong ng AI nito, ipinapaliwanag ng app ang mga terminong nakadepende sa konteksto at pinapasimple ang iyong pag-aaral.\n\nBiyahe sa tren? Coffee break? Gawing progreso ang bawat bakanteng sandali gamit ang aming smart flashcards."
     }
   },
   "footer": {
@@ -24,7 +22,7 @@
   },
   "privacy": {
     "title": "Patakaran sa Pagkapribado",
-    "lastUpdated": "Huling na-update: Disyembre 24, 2026",
+    "lastUpdated": "Huling na-update: Disyembre 30, 2026",
     "intro": {
       "title": "1. Panimula",
       "text": "Inilalarawan ng patakarang ito kung paano pinangangasiwaan ng Sukuro — ang mobile app at ang website na www.sukuro.org — ang impormasyon. Ang controller ay si Florian Budniewski, isang independiyenteng developer. Hindi hinihiling ng Sukuro na gumawa ng account. Libre ang app at pinopondohan ng advertising."
@@ -32,9 +30,10 @@
     "data": {
       "title": "2. Data na pinoproseso namin",
       "text": "Hindi hinihingi ng Sukuro ang iyong pangalan, email address, o mga kredensyal ng account. Ang mga impormasyong kasangkot ay:",
-      "local": "Mga kagustuhan at progreso sa pag-aaral (mga paborito, filter, wika, display, at mga card na iniulat mo): nananatili sa iyong device. Hindi ipinapadala ang mga ito sa aming server bilang isang profile.",
+      "local": "Mga kagustuhan at progreso sa pag-aaral (mga paborito, personal na tala, filter, wika, display, at mga card na iniulat mo): nananatili sa iyong device. Hindi ipinapadala ang mga ito sa aming server bilang isang profile.",
       "account": "Anonymous na account (mula sa bersyon 1.5.0): sa unang paggamit mo ng AI feature, gumagawa ang app ng anonymous na account, isang random na identifier na walang pangalan o email address mo. Nakaugnay ito sa iyong mga AI credit, sa bilang at petsa ng mga kahilingan mo sa AI, at sa mga rewarded ad na pinapanood mo para makakuha ng credit. Kung may naunang anonymous na account ang app, iniingatan ang identifier nito kasama ng bago. Para limitahan ang pang-aabuso, nag-iimbak din kami ng fingerprint ng iyong IP address, hindi ang mismong address.",
-      "reports": "Mga counter ng nilalaman: kapag ipinakita ang isang card, ipinapadala ng app ang identifier nito upang mabilang ang mga paglitaw. Kapag nag-ulat ka ng card, ipinapadala ng app ang identifier nito at ang mga kategorya ng dahilan na pinili mo, upang taasan ang counter sa card na iyon. Walang pangalan, account, o identifier ng device na iniimbak namin sa mga kahilingang ito.",
+      "cards": "Paglo-load at paghahanap ng mga card (mula sa bersyon 1.6.0): binibilang ng aming server ang mga kahilingang mula sa iisang IP address kapag naglo-load o naghahanap ng mga card ang app, o kapag tinitingnan nito kung may anunsyo. Nililimitahan nito ang pang-aabuso. Iniimbak namin ang fingerprint ng IP address nang humigit-kumulang 2 araw, hindi ang mismong address. Ginagamit lang ang mga salitang hinahanap mo para mahanap ang mga card, at hindi namin iniimbak ang mga ito.",
+      "reports": "Mga counter ng nilalaman (mga bersyong bago ang 1.6.0): kapag ipinakita ang isang card, ipinapadala ng app ang identifier nito upang mabilang ang mga paglitaw. Kapag nag-ulat ka ng card, ipinapadala ng app ang identifier nito at ang mga kategorya ng dahilan na pinili mo, upang taasan ang counter sa card na iyon. Walang pangalan, account, o identifier ng device na iniimbak namin sa mga kahilingang ito.",
       "technical": "Teknikal na data: maaaring mangolekta ang Google Play o ang App Store ng mga ulat ng pag-crash at pangunahing istatistika ng paggamit sa ilalim ng sarili nilang patakaran. Walang hiwalay na serbisyo ng analytics ang Sukuro.",
       "ads": "Advertising: maaaring iproseso ng Google AdMob ang iyong advertising identifier (IDFA sa iOS, advertising ID sa Android), impormasyon ng device, IP address (tinatayang lokasyon at pag-iwas sa pandaraya), at mga interaksiyon sa ad (mga impression at click). Sa European Economic Area at sa United Kingdom, may form ng pahintulot bago ang mga ad. Kung tumanggi ka kung saan kailangan ang pahintulot, hindi niloload ang mga ad. Sa iOS, lumalabas ang prompt ng App Tracking Transparency kung pinapayagan ng pahintulot na iyon ang tracking. Sa mga naaangkop na estado ng US, hindi ipinapakita ang mensahe sa pagbukas: ang Mga opsyon sa privacy sa mga setting ay nagpapahintulot na tumanggi sa mga personalized na ad, at patuloy na niloload ang mga ad. Maaari mong baguhin ang mga pagpiling ito sa mga setting ng app, kapag ipinapakita ang entry ng mga opsyon sa pagkapribado.",
       "website": "Website: nag-iimbak ang www.sukuro.org ng cookie na pinangalang sukuro_locale upang tandaan ang wika. Hindi ito ginagamit para sa advertising o analytics. Walang tracking o analytics tool ang site."
@@ -49,7 +48,7 @@
       "title": "4. Mga layunin at legal na batayan",
       "text": "Kung nalalapat ang GDPR o ang UK GDPR:",
       "point1": "Ang pagbibigay ng app, ng AI content na hinihiling mo, at ng iyong mga AI credit ay kailangan upang maisagawa ang serbisyo.",
-      "point2": "Ang mga counter ng paglitaw at ng ulat ay batay sa aming lehitimong interes na itama at subaybayan ang mga card. Ang nakaimbak na data ay counter sa card, hindi profile mo. Nakabatay din sa aming lehitimong interes ang paglilimita sa pang-aabuso sa mga AI feature, kasama ang paggamit ng fingerprint ng IP address.",
+      "point2": "Ang mga counter ng paglitaw at ng ulat ay batay sa aming lehitimong interes na itama at subaybayan ang mga card. Ang nakaimbak na data ay counter sa card, hindi profile mo. Nakabatay din sa aming lehitimong interes ang paglilimita sa pang-aabuso sa mga AI feature at sa paglo-load at paghahanap ng mga card, kasama ang paggamit ng fingerprint ng IP address.",
       "point3": "Ang personalized na advertising at tracking ay umaasa sa iyong pahintulot, na kinokolekta sa form ng Google at, sa iOS, sa App Tracking Transparency. Sa mga naaangkop na estado ng US, pinapayagan ng parehong mga opsyon na tumanggi sa pag-personalize ng mga ad. Maaari mong baguhin ang mga pagpiling ito sa mga opsyon sa pagkapribado ng app kapag ipinapakita ang mga ito.",
       "point4": "Ang cookie ng wika ay batay sa aming lehitimong interes na ipakita ang site sa piniling wika."
     },
@@ -81,8 +80,7 @@
     "contact": {
       "title": "10. Makipag-ugnayan",
       "text": "Para sa tanong tungkol sa patakarang ito, o sa kahilingan tungkol sa iyong data:",
-      "name": "Florian Budniewski",
-      "email": "Email: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {
@@ -105,13 +103,6 @@
     }
   },
   "about": {
-    "seoDescription": "Alamin kung paano ka tinutulungan ng Sukuro na ma-master ang Japanese vocabulary, kanji, at grammar gamit ang smart flashcards at AI na paliwanag.",
-    "hero": {
-      "eyebrow": "Tungkol sa Sukuro",
-      "titleBefore": "Ang iyong smart companion para",
-      "titleHighlight": "matuto ng Japanese",
-      "subtitle": "Pinagsasama ng Sukuro ang JLPT flashcards, structured na pag-aaral ng kanji, grammar patterns, at AI explanations — lahat sa iisang nakatuong app."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Bokabularyo",
@@ -128,86 +119,34 @@
     },
     "vocab": {
       "eyebrow": "Bokabularyo",
-      "title": "Palakasin ang iyong salitaan",
+      "title": "Palawakin ang iyong bokabularyo",
       "description": "Matuto ng bagong salita gamit ang hiragana, romaji, at kahulugan. May halimbawang pangungusap ang bawat card para makita ang salita sa konteksto.",
-      "water": {
-        "meaning": "Tubig",
-        "exampleMeaning": "uminom ng tubig"
-      },
-      "eat": {
-        "meaning": "Kumain",
-        "exampleMeaning": "kumain ng almusal"
-      },
-      "school": {
-        "meaning": "Paaralan",
-        "exampleMeaning": "pumunta sa paaralan"
-      },
-      "friend": {
-        "meaning": "Kaibigan",
-        "exampleMeaning": "maglaro kasama ang kaibigan"
-      },
       "levelLabel": "Piliin ang antas ng JLPT para sa mga halimbawa ng bokabularyo:"
     },
     "kanji": {
       "eyebrow": "Kanji",
-      "title": "Mahasaan ang mga karakter",
+      "title": "Maging bihasa sa mga karakter",
       "description": "Ipinapakita ang bawat kanji na may on'yomi, kun'yomi, pangunahing kahulugan, at JLPT level — lahat ng kailangan sa isang tingin.",
       "onLabel": "On:",
       "kunLabel": "Kun:",
-      "sun": {
-        "meaning": "Araw · araw (petsa)"
-      },
-      "moon": {
-        "meaning": "Buwan · buwan (kalendaryo)"
-      },
-      "mountain": {
-        "meaning": "Bundok"
-      },
-      "river": {
-        "meaning": "Ilog"
-      },
-      "person": {
-        "meaning": "Tao"
-      },
       "levelLabel": "Piliin ang antas ng JLPT para sa mga halimbawa ng kanji:"
     },
     "grammar": {
       "eyebrow": "Grammar",
       "title": "Matuto ng mga pattern ng pangungusap",
       "description": "Itinuturo ang grammar sa Sukuro sa pamamagitan ng praktikal na pattern: istruktura, paggamit, at halimbawang pangungusap na may salin.",
-      "p1": {
-        "label": "Pangunahing pagpapahayag",
-        "explanation": "Nagsasaad ng katotohanan o naglalarawan. Pinaka pundasyonal na istruktura ng pangungusap sa Japanese.",
-        "translation": "Ito ay libro."
-      },
-      "p2": {
-        "label": "Isinasagawang aksyon",
-        "explanation": "Inihahayag ang aksyon na nagaganap o patuloy na estado sa sandali ng pagsasalita.",
-        "translation": "Nag-aaral ako ng Japanese."
-      },
-      "p3": {
-        "label": "Pagpapahayag ng hilig",
-        "explanation": "Ginagamit upang sabihing gusto mo ang isang bagay o tao.",
-        "translation": "Gusto ko ang Japanese."
-      },
       "levelLabel": "Piliin ang antas ng JLPT para sa mga halimbawa ng grammar:"
     },
     "ai": {
       "eyebrow": "AI",
       "title": "Pinapagana ng AI",
-      "description": "Kapag nagkamali ka o hindi naintindihan ang konsepto, lumilikha ang AI ng Sukuro (Google Gemini) ng malinaw na paliwanag na akma sa konteksto — mismo sa app, walang karagdagang paghahanap.",
-      "chatHeader": "Sukuro AI · Paliwanag",
-      "userQuestion": "Ano ang pagkakaiba ng は (wa) at が (ga)?",
-      "waExplanation": "minamarkahan ang paksa ng pangungusap.",
-      "gaExplanation": "minamarkahan ang paksa ng aksyon — ang gumagawa.",
-      "example1Note": "Kumakain ang pusa ng isda. (paksa: pusa)",
-      "example2Note": "Dumating ang pusa. (paksa ng aksyon: pusa)",
+      "description": "I-tap ang AI button sa alinmang flashcard para makakuha ng malinaw na paliwanag na akma sa konteksto mula sa Google Gemini — mismo sa app, walang karagdagang paghahanap.",
       "wordMeaning": "Malabo, hindi malinaw",
       "askAi": "Tanungin ang AI",
       "analyzing": "Sinusuri...",
       "resultHeader": "Sukuro AI · Paliwanag",
       "s1Title": "Kahulugan",
-      "s1Body": "Ang 曖昧 (aimai) ay tumutukoy sa bagay na malabo, ambiguous, o kulang sa linaw. Puwede itong ilapat sa sagot, kilos, patakaran, damdamin, o sitwasyong hindi tiyak ang hangganan. Ang kanjing 曖 ay may himig ng pagkalabo o pagtatabing, habang ang 昧 ay nagpapahiwatig ng hindi pagiging malinaw; kapag pinagsama, nabubuo ang ideya ng sinadyang o di-sinasadyang pagiging hindi direkta.",
+      "s1Body": "Ang 曖昧 (aimai) ay tumutukoy sa bagay na malabo, hindi tiyak, o kulang sa linaw. Puwede itong ilapat sa sagot, kilos, patakaran, damdamin, o sitwasyong hindi tiyak ang hangganan. Ang kanji na 曖 ay may himig ng pagkalabo o pagtatabing, habang ang 昧 ay nagpapahiwatig ng hindi pagiging malinaw; kapag pinagsama, nabubuo ang ideya ng sinadyang o di-sinasadyang pagiging hindi direkta.",
       "s2Title": "Paggamit",
       "s2Body": "Ang 曖昧 ay isang な-adjective. Kaya sa pag-modify ng pangngalan, ginagamit ang 曖昧な + noun; at bilang adverb, 曖昧に + verb. Karaniwang parirala: 曖昧な返事 (malabong sagot), 曖昧な態度 (di-tiyak na asal), at 曖昧に答える (sumagot nang hindi direkta). Madalas ito kapag ayaw maging sobrang matigas o tuwiran ang pahayag.",
       "s3Title": "Tala sa kultura",
@@ -221,7 +160,7 @@
     "cta": {
       "eyebrow": "Magsimula",
       "title": "Handa ka na bang matuto?",
-      "description": "I-download nang libre ang Sukuro sa Android o iOS at simulan ang iyong Japanese journey ngayon."
+      "description": "I-download nang libre ang Sukuro sa Android o iOS at simulang matuto ng Japanese ngayon."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -366,10 +305,10 @@
       "kanji": {
         "n5": {
           "k1": {
-            "meaning": "Araw · Araw (petsa)"
+            "meaning": "Araw (sun) · Araw (day)"
           },
           "k2": {
-            "meaning": "Buwan · Buwan (month)"
+            "meaning": "Buwan (moon) · Buwan (month)"
           },
           "k3": {
             "meaning": "Bundok"

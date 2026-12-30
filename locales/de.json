@@ -1,154 +1,99 @@
 {
   "nav": {
-    "home": "Heim",
-    "about": "Um",
-    "privacy": "Datenschutzrichtlinie",
-    "support": "Unterstützung"
+    "home": "Startseite",
+    "privacy": "Datenschutzerklärung",
+    "support": "Support"
   },
   "landing": {
     "hero": {
-      "title": "Lernen Sie Japanisch mit Sukuro",
-      "subtitle": "Meistern Sie Vokabeln, Kanji und Grammatik mit unseren intelligenten Lernkarten und KI-Erklärungen.",
-      "getApp": "Holen Sie sich die App"
+      "title": "Japanisch lernen mit Sukuro",
+      "subtitle": "Meistern Sie Vokabeln, Kanji und Grammatik mit unseren intelligenten Lernkarten und KI-Erklärungen."
     },
     "creator": {
-      "title": "Ein Wort vom Schöpfer",
+      "title": "Ein Wort des Entwicklers",
       "role": "Entwickler von Sukuro",
-      "message": "Japanisch ist eine Sprache voller Nuancen und oft schwer zu meistern, wenn man nicht in Japan aufgewachsen ist. Zwischen komplexer Grammatik und Kanji mit mehreren Lesungen ist Frustration schnell da.\n\nSukuro verändert das Spiel. Dank seiner KI entschlüsselt die App stark kontextabhängige Begriffe und macht dein Lernen einfacher.\n\nEine Zugfahrt? Eine Kaffeepause? Verwandle jede freie Minute mit unseren intelligenten Flashcards in Fortschritt."
+      "message": "Japanisch ist eine Sprache voller Nuancen und oft schwer zu meistern, wenn man nicht in Japan aufgewachsen ist. Zwischen komplexer Grammatik und Kanji mit mehreren Lesungen kommt schnell Frust auf.\n\nSukuro ändert das. Dank KI entschlüsselt die App stark kontextabhängige Begriffe und macht Ihren Lernweg klarer und einfacher.\n\nEine Zugfahrt? Eine Kaffeepause? Machen Sie mit unseren intelligenten Lernkarten aus jeder freien Minute einen Fortschritt."
     }
   },
   "about": {
-    "seoDescription": "Entdecken Sie, wie Sukuro Ihnen hilft, japanische Vokabeln, Kanji und Grammatik mit intelligenten Lernkarten und KI-gestützten Erklärungen zu beherrschen.",
-    "hero": {
-      "eyebrow": "Über Sukuro",
-      "titleBefore": "Ihr smarter Begleiter für",
-      "titleHighlight": "Japanisch lernen",
-      "subtitle": "Sukuro kombiniert JLPT-Lernkarten, strukturiertes Kanji-Lernen, Grammatikmuster und KI-gestützte Erklärungen – alles in einer fokussierten App."
-    },
     "pillars": {
       "vocabulary": {
-        "title": "Vokabular",
-        "desc": "Lernkarten mit Lesung, Bedeutung und Beispielen"
+        "title": "Wortschatz",
+        "desc": "Lernkarten mit Lesungen, Bedeutungen und Beispielen"
       },
       "kanji": {
         "title": "Kanji",
-        "desc": "Lesarten, Bedeutungen und Strichzahl"
+        "desc": "Lesungen, Bedeutungen und Strichzahl"
       },
       "grammar": {
         "title": "Grammatik",
-        "desc": "Musterbasierter Unterricht mit Beispielen"
+        "desc": "Lektionen nach Satzmustern, mit Beispielen"
       }
     },
     "vocab": {
-      "eyebrow": "Vokabular",
-      "title": "Bauen Sie Ihre Wortbank auf",
-      "levelLabel": "Wählen Sie die JLPT-Stufe für Vokabelbeispiele:",
-      "description": "Lernen Sie neue Wörter mit ihrer Hiragana-Lesung, ihrem Romaji und ihrer Bedeutung. Jede Karte enthält einen Beispielsatz, sodass Sie das Wort im Kontext sehen können.",
-      "water": {
-        "meaning": "Wasser",
-        "exampleMeaning": "Wasser trinken"
-      },
-      "eat": {
-        "meaning": "Zum Essen",
-        "exampleMeaning": "frühstücken"
-      },
-      "school": {
-        "meaning": "Schule",
-        "exampleMeaning": "zur Schule gehen"
-      },
-      "friend": {
-        "meaning": "Freund",
-        "exampleMeaning": "mit einem Freund spielen"
-      }
+      "eyebrow": "Wortschatz",
+      "title": "Bauen Sie Ihren Wortschatz auf",
+      "levelLabel": "Wählen Sie die JLPT-Stufe für die Wortschatzbeispiele:",
+      "description": "Lernen Sie neue Wörter mit Hiragana-Lesung, Romaji und Bedeutung. Jede Karte enthält einen Beispielsatz, sodass Sie das Wort im Kontext sehen."
     },
     "kanji": {
       "eyebrow": "Kanji",
-      "title": "Beherrsche die Charaktere",
+      "title": "Meistern Sie die Schriftzeichen",
       "levelLabel": "Wählen Sie die JLPT-Stufe für Kanji-Beispiele:",
-      "description": "Für jedes Kanji werden On'yomi (chinesische Lesart), Kun'yomi (japanische Lesart), Kernbedeutung und JLPT-Stufe angezeigt – alles, was Sie brauchen, auf einen Blick.",
-      "onLabel": "An:",
-      "kunLabel": "Kun:",
-      "sun": {
-        "meaning": "Sonntag"
-      },
-      "moon": {
-        "meaning": "Mond · Monat"
-      },
-      "mountain": {
-        "meaning": "Berg"
-      },
-      "river": {
-        "meaning": "Fluss"
-      },
-      "person": {
-        "meaning": "Person"
-      }
+      "description": "Zu jedem Kanji sehen Sie On'yomi (chinesische Lesung), Kun'yomi (japanische Lesung), Grundbedeutung und JLPT-Stufe – alles Wichtige auf einen Blick.",
+      "onLabel": "On:",
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Grammatik",
       "title": "Satzmuster lernen",
       "levelLabel": "Wählen Sie die JLPT-Stufe für Grammatikbeispiele:",
-      "description": "Die Grammatik in Sukuro wird durch praktische Muster gelehrt. Jede Lektion zeigt die Struktur, erklärt die Verwendung und bietet einen echten Beispielsatz mit Übersetzung.",
-      "p1": {
-        "label": "Grundaussage",
-        "explanation": "Stellt eine Tatsache dar oder beschreibt etwas. Die grundlegendste Satzstruktur im Japanischen.",
-        "translation": "Das ist ein Buch."
-      },
-      "p2": {
-        "label": "Laufende Aktion",
-        "explanation": "Drückt eine laufende Aktion oder einen anhaltenden Zustand zum Zeitpunkt des Sprechens aus.",
-        "translation": "Ich lerne Japanisch."
-      },
-      "p3": {
-        "label": "Likes ausdrücken",
-        "explanation": "Wird verwendet, um auszudrücken, dass man etwas oder jemanden mag oder mag.",
-        "translation": "Ich mag Japanisch."
-      }
+      "description": "In Sukuro lernen Sie Grammatik anhand praktischer Satzmuster. Jede Lektion zeigt die Struktur, erklärt die Verwendung und bietet einen echten Beispielsatz mit Übersetzung."
     },
     "kana": {
       "eyebrow": "Kana",
-      "title": "Lerne Hiragana und Katakana",
-      "description": "Sukuro hilft Ihnen auch dabei, eine solide Lesegrundlage mit beiden japanischen Silbenschriften aufzubauen.",
+      "title": "Hiragana und Katakana lernen",
+      "description": "Sukuro hilft Ihnen auch, mit den beiden japanischen Silbenschriften eine solide Lesegrundlage aufzubauen.",
       "hiragana": {
         "title": "Hiragana",
-        "description": "Wird für einheimische japanische Wörter und Grammatikendungen verwendet."
+        "description": "Für ursprünglich japanische Wörter und grammatische Endungen."
       },
       "katakana": {
         "title": "Katakana",
-        "description": "Wird hauptsächlich für Fremdwörter, Namen und Hervorhebungen verwendet."
+        "description": "Hauptsächlich für Fremdwörter, Namen und Hervorhebungen."
       }
     },
     "jlpt": {
       "eyebrow": "JLPT",
-      "title": "Wählen Sie Ihr bevorzugtes JLPT-Level",
-      "description": "Sie können Ihr Lernen auf das JLPT-Niveau konzentrieren, das Ihrem Ziel entspricht, vom Anfänger bis zum Fortgeschrittenen.",
-      "selectLabel": "Wählen Sie Ihr bevorzugtes Level:",
-      "favoriteLabel": "Ausgewählte Ebene",
+      "title": "Wählen Sie Ihre JLPT-Stufe",
+      "description": "Konzentrieren Sie sich auf die JLPT-Stufe, die zu Ihrem Ziel passt – vom Anfänger bis zum Fortgeschrittenen.",
+      "selectLabel": "Wählen Sie Ihre bevorzugte Stufe:",
+      "favoriteLabel": "Ausgewählte Stufe",
       "levels": {
         "n5": {
           "label": "Anfänger",
-          "focus": "Grundlage des alltäglichen Japanisch",
-          "description": "Konzentriert sich auf den Grundwortschatz, wichtige Kanji und einfache Satzmuster für die tägliche Konversation."
+          "focus": "Grundlagen des Alltagsjapanischen",
+          "description": "Im Mittelpunkt stehen Grundwortschatz, wichtige Kanji und einfache Satzmuster für Alltagsgespräche."
         },
         "n4": {
-          "label": "Grundschule",
-          "focus": "Erweitern Sie die praktische Kommunikation",
-          "description": "Führt mehr Grammatik und Vokabular ein, um häufige Situationen und kurze Passagen zu verstehen."
+          "label": "Grundstufe",
+          "focus": "Praktische Kommunikation ausbauen",
+          "description": "Mehr Grammatik und Wortschatz, um häufige Situationen und kurze Texte zu verstehen."
         },
         "n3": {
-          "label": "Dazwischenliegend",
-          "focus": "Brücke zur Sprachkompetenz in der Praxis",
-          "description": "Behandelt eine differenziertere Grammatik und ein breiteres Vokabular, das in realen Gesprächen und Medien verwendet wird."
+          "label": "Mittelstufe",
+          "focus": "Der Weg zu flüssigem Japanisch im Alltag",
+          "description": "Feinere Grammatik und ein breiterer Wortschatz, wie sie in echten Gesprächen und Medien vorkommen."
         },
         "n2": {
           "label": "Obere Mittelstufe",
-          "focus": "Hohe Auffassungsgabe und Präzision",
-          "description": "Zielt auf ein fortgeschrittenes Lese-/Hörverständnis für Nachrichten, formelle Zusammenhänge und komplexe Themen ab."
+          "focus": "Hohes Verständnis und Präzision",
+          "description": "Fortgeschrittenes Lese- und Hörverständnis für Nachrichten, formelle Situationen und komplexe Themen."
         },
         "n1": {
-          "label": "Fortschrittlich",
-          "focus": "Nahezu muttersprachliches Verständnis",
-          "description": "Betont subtile Grammatik, abstrakte Themen und ein umfassendes Verständnis, das dem muttersprachlichen Sprachgebrauch nahe kommt."
+          "label": "Fortgeschritten",
+          "focus": "Verständnis fast wie Muttersprachler",
+          "description": "Grammatische Feinheiten, abstrakte Themen und ein Verständnis auf hohem Niveau, nahe am muttersprachlichen Gebrauch."
         }
       }
     },
@@ -160,7 +105,7 @@
             "exampleMeaning": "Wasser trinken"
           },
           "w2": {
-            "meaning": "Zum Essen",
+            "meaning": "Essen",
             "exampleMeaning": "frühstücken"
           },
           "w3": {
@@ -179,32 +124,32 @@
           },
           "w2": {
             "meaning": "Erfahrung",
-            "exampleMeaning": "Erfahrungen im Ausland zu sammeln"
+            "exampleMeaning": "Erfahrungen im Ausland sammeln"
           },
           "w3": {
-            "meaning": "Rezension",
-            "exampleMeaning": "jeden Tag zu überprüfen"
+            "meaning": "Wiederholung",
+            "exampleMeaning": "jeden Tag wiederholen"
           },
           "w4": {
             "meaning": "Hobby",
-            "exampleMeaning": "Mein Hobby ist Fotografie"
+            "exampleMeaning": "mein Hobby ist Fotografie"
           }
         },
         "n3": {
           "w1": {
-            "meaning": "Umfeld",
-            "exampleMeaning": "über Umweltthemen nachzudenken"
+            "meaning": "Umwelt",
+            "exampleMeaning": "über Umweltprobleme nachdenken"
           },
           "w2": {
-            "meaning": "Abschluss",
-            "exampleMeaning": "um zunächst die Schlussfolgerung zu formulieren"
+            "meaning": "Schlussfolgerung",
+            "exampleMeaning": "zuerst die Schlussfolgerung nennen"
           },
           "w3": {
-            "meaning": "Realisierung",
-            "exampleMeaning": "um einen Traum wahr werden zu lassen"
+            "meaning": "Verwirklichung",
+            "exampleMeaning": "einen Traum verwirklichen"
           },
           "w4": {
-            "meaning": "Geeignet",
+            "meaning": "Passend",
             "exampleMeaning": "einen passenden Ausdruck wählen"
           }
         },
@@ -219,28 +164,28 @@
           },
           "w3": {
             "meaning": "Phänomen",
-            "exampleMeaning": "soziale Phänomene zu studieren"
+            "exampleMeaning": "gesellschaftliche Phänomene erforschen"
           },
           "w4": {
             "meaning": "Politische Maßnahme",
-            "exampleMeaning": "eine neue politische Maßnahme einzuführen"
+            "exampleMeaning": "eine neue Maßnahme einführen"
           }
         },
         "n1": {
           "w1": {
-            "meaning": "Geist / Antrieb",
+            "meaning": "Entschlossenheit / Elan",
             "exampleMeaning": "eine Rede voller Entschlossenheit"
           },
           "w2": {
-            "meaning": "Öffentliches Bewusstsein",
-            "exampleMeaning": "Regeln gründlich zu verbreiten"
+            "meaning": "Allgemeine Bekanntmachung",
+            "exampleMeaning": "Regeln allen gründlich bekannt machen"
           },
           "w3": {
-            "meaning": "Gültig / Angemessen",
-            "exampleMeaning": "ein fundiertes Urteil zu fällen"
+            "meaning": "Angemessen / Vernünftig",
+            "exampleMeaning": "ein angemessenes Urteil fällen"
           },
           "w4": {
-            "meaning": "Kategorie/Bereich",
+            "meaning": "Kategorie / Bereich",
             "exampleMeaning": "über das eigene Fachgebiet hinausgehen"
           }
         }
@@ -248,7 +193,7 @@
       "kanji": {
         "n5": {
           "k1": {
-            "meaning": "Sonntag"
+            "meaning": "Sonne · Tag"
           },
           "k2": {
             "meaning": "Mond · Monat"
@@ -265,10 +210,10 @@
         },
         "n4": {
           "k1": {
-            "meaning": "Passieren · Pendeln"
+            "meaning": "Vorbeigehen · Pendeln"
           },
           "k2": {
-            "meaning": "Wirtschaft · Studium"
+            "meaning": "Arbeit · Studium"
           },
           "k3": {
             "meaning": "Besonders"
@@ -277,24 +222,24 @@
             "meaning": "Erklären"
           },
           "k5": {
-            "meaning": "Weitermachen"
+            "meaning": "Fortsetzen"
           }
         },
         "n3": {
           "k1": {
-            "meaning": "Gewöhnen"
+            "meaning": "Sich gewöhnen"
           },
           "k2": {
             "meaning": "Zustand"
           },
           "k3": {
-            "meaning": "Präsentieren · Senden"
+            "meaning": "Vorlegen · Einreichen"
           },
           "k4": {
             "meaning": "Plan · Vorschlag"
           },
           "k5": {
-            "meaning": "Arbeiten"
+            "meaning": "Betreiben"
           }
         },
         "n2": {
@@ -308,18 +253,18 @@
             "meaning": "Messen · Schätzen"
           },
           "k4": {
-            "meaning": "Nachweisen"
+            "meaning": "Beweis"
           },
           "k5": {
-            "meaning": "Führung"
+            "meaning": "Leiten"
           }
         },
         "n1": {
           "k1": {
-            "meaning": "Manifest"
+            "meaning": "Offenbar werden"
           },
           "k2": {
-            "meaning": "Rücksichtnahme"
+            "meaning": "Überlegung · Rücksicht"
           },
           "k3": {
             "meaning": "Folgen"
@@ -340,7 +285,7 @@
             "translation": "Das ist ein Buch."
           },
           "g2": {
-            "label": "Likes ausdrücken",
+            "label": "Vorlieben ausdrücken",
             "explanation": "Wird verwendet, um auszudrücken, was Ihnen gefällt.",
             "translation": "Ich mag Japanisch."
           }
@@ -364,71 +309,71 @@
             "translation": "Ich übe, damit ich Japanisch sprechen kann."
           },
           "g2": {
-            "label": "Etablierte Regel",
-            "explanation": "Zeigt eine bereits beschlossene Regel, einen Zeitplan oder eine Vereinbarung an.",
-            "translation": "Im Unterricht sollen wir nur Japanisch sprechen."
+            "label": "Festgelegte Regel",
+            "explanation": "Zeigt eine Regel, einen Zeitplan oder eine Vereinbarung an, die bereits feststeht.",
+            "translation": "Im Unterricht gilt die Regel, nur Japanisch zu verwenden."
           }
         },
         "n2": {
           "g1": {
             "label": "Nicht mehr als",
-            "explanation": "Betont, dass etwas lediglich / nur ist.",
+            "explanation": "Betont, dass etwas nur das ist und nicht mehr.",
             "translation": "Dies ist nichts weiter als ein Beispiel."
           },
           "g2": {
-            "label": "Zusammen mit",
-            "explanation": "Zeigt an, dass eine Änderung mit einer anderen einhergeht.",
-            "translation": "Wenn sich Ihr Niveau verbessert, wächst auch Ihr Wortschatz."
+            "label": "Einhergehend mit",
+            "explanation": "Zeigt an, dass eine Veränderung mit einer anderen einhergeht.",
+            "translation": "Mit steigendem Niveau wächst auch der Wortschatz."
           }
         },
         "n1": {
           "g1": {
-            "label": "Besorgniserregend / vorbei",
-            "explanation": "Wird für Debatten oder Probleme rund um ein Thema verwendet.",
+            "label": "Rund um / bezüglich",
+            "explanation": "Für Debatten oder Streitfragen rund um ein Thema.",
             "translation": "Die Debatte über die Bildungsreform geht weiter."
           },
           "g2": {
-            "label": "Ich kann nicht anders",
+            "label": "Nicht umhinkönnen",
             "explanation": "Drückt ein unwiderstehliches Gefühl oder eine unwiderstehliche Reaktion aus.",
-            "translation": "Ich kann nicht anders, als überrascht zu sein, wenn ich diese Geschichte höre."
+            "translation": "Wenn ich diese Geschichte höre, kann ich nicht anders, als überrascht zu sein."
           }
         }
       }
     },
     "ai": {
       "eyebrow": "KI",
-      "title": "Angetrieben durch KI",
-      "description": "Tippen Sie auf einer beliebigen Karteikarte auf die KI-Schaltfläche, um eine klare, kontextbezogene Erklärung zu erhalten, die von Google Gemini generiert wird – direkt in der App, keine zusätzliche Suche erforderlich.",
+      "title": "Mit KI-Unterstützung",
+      "description": "Tippen Sie auf einer beliebigen Lernkarte auf die KI-Schaltfläche und erhalten Sie eine klare Erklärung passend zum Kontext, erstellt von Google Gemini – direkt in der App, ganz ohne zusätzliche Suche.",
       "wordMeaning": "Vage, mehrdeutig",
-      "askAi": "Fragen Sie die KI",
-      "analyzing": "Analysieren...",
-      "resultHeader": "Sukuro AI · Erklärung",
+      "askAi": "KI fragen",
+      "analyzing": "Wird analysiert...",
+      "resultHeader": "Sukuro KI · Erklärung",
       "s1Title": "Bedeutung",
-      "s1Body": "曖昧 (aimai) bezieht sich auf etwas Unbestimmtes, Mehrdeutiges oder Unklares. Es kann eine Antwort, ein Gefühl, eine Regel oder eine Situation beschreiben, die nicht klar definiert ist. Das Kanji 曖 vermittelt die Nuance von etwas Düsterem oder Verborgenem, während 昧 Dunkelheit hervorruft – zusammen zeichnen sie ein Bild absichtlicher oder zufälliger Unbestimmtheit.",
+      "s1Body": "曖昧 (aimai) bezeichnet etwas Vages, Mehrdeutiges oder Unklares. Es kann eine Antwort, ein Gefühl, eine Regel oder eine Situation beschreiben, die nicht klar definiert ist. Das Kanji 曖 trägt die Nuance von etwas Trübem oder Verborgenem, während 昧 an Dunkelheit denken lässt – zusammen zeichnen sie das Bild einer gewollten oder ungewollten Unklarheit.",
       "s2Title": "Verwendung",
-      "s2Body": "曖昧 ist ein な-Adjektiv, daher verbindet es sich direkt mit Substantiven (曖昧な + Substantiv) und wird mit に (曖昧に + Verb) zu einem Adverb. Sie werden es oft in Formulierungen wie 曖昧な返事 (eine vage Antwort), 曖昧な態度 (eine unverbindliche Haltung) oder 曖昧に答える (eine vage Antwort) antreffen.",
-      "s3Title": "Kulturelle Anmerkung",
-      "s3Body": "In der japanischen Kommunikation wird ein direktes „Nein“ oft vermieden, um die soziale Harmonie (和, wa) zu wahren. 曖昧な言い方 – eine mehrdeutige Ausdrucksweise – ist daher in höflichen oder beruflichen Kontexten sehr verbreitet. Das Erlernen des Lesens dieser subtilen, indirekten Signale ist der Schlüssel zum wirklichen Verständnis des echten Japanisch.",
+      "s2Body": "曖昧 ist ein な-Adjektiv: Es verbindet sich direkt mit Substantiven (曖昧な + Substantiv) und wird mit に zum Adverb (曖昧に + Verb). Sie begegnen ihm oft in Wendungen wie 曖昧な返事 (eine vage Antwort), 曖昧な態度 (eine unverbindliche Haltung) oder 曖昧に答える (ausweichend antworten).",
+      "s3Title": "Kultureller Hinweis",
+      "s3Body": "In der japanischen Kommunikation wird ein direktes „Nein“ oft vermieden, um die soziale Harmonie (和, wa) zu wahren. 曖昧な言い方 – eine mehrdeutige Ausdrucksweise – ist daher in höflichen oder beruflichen Situationen sehr verbreitet. Wer diese feinen, indirekten Signale zu deuten lernt, versteht echtes Japanisch wirklich.",
       "ex1Trans": "Er gab eine vage Antwort.",
-      "ex2Trans": "Diese Regel ist nicht eindeutig.",
-      "ex3Trans": "Sie lächelte zweideutig.",
+      "ex2Trans": "Diese Regel ist unklar.",
+      "ex3Trans": "Sie lächelte vieldeutig.",
       "reset": "Erneut versuchen",
       "examplesLabel": "Beispiele"
     },
     "cta": {
-      "eyebrow": "Fangen Sie an",
-      "title": "Bereit, mit dem Lernen zu beginnen?",
-      "description": "Laden Sie Sukuro kostenlos auf Android oder iOS herunter und beginnen Sie noch heute Ihre japanische Reise."
+      "eyebrow": "Jetzt starten",
+      "title": "Bereit, mit dem Lernen anzufangen?",
+      "description": "Laden Sie Sukuro kostenlos für Android oder iOS herunter und beginnen Sie noch heute, Japanisch zu lernen."
     }
   },
   "footer": {
     "rights": "© 2026 Sukuro. Alle Rechte vorbehalten.",
     "links": "Links",
-    "social": "Sozial"
+    "social": "Soziale Medien"
   },
   "privacy": {
-    "title": "Datenschutzrichtlinie",
-    "lastUpdated": "Letzte Aktualisierung: 24. Dezember 2026",
+    "title": "Datenschutzerklärung",
+    "lastUpdated": "Letzte Aktualisierung: 30. Dezember 2026",
     "intro": {
       "title": "1. Einführung",
       "text": "Diese Richtlinie beschreibt, wie Sukuro — die mobile App und die Website www.sukuro.org — Informationen verarbeitet. Verantwortlicher ist Florian Budniewski, unabhängiger Entwickler. Sukuro verlangt kein Konto. Die App ist kostenlos und wird durch Werbung finanziert."
@@ -436,9 +381,10 @@
     "data": {
       "title": "2. Verarbeitete Daten",
       "text": "Sukuro fragt weder Ihren Namen noch Ihre E-Mail-Adresse oder Kontodaten ab. Betroffen sind diese Informationen:",
-      "local": "Lerneinstellungen und Fortschritt (Favoriten, Filter, Sprache, Darstellung und gemeldete Karten): bleiben auf Ihrem Gerät. Sie werden nicht als Profil an unsere Server gesendet.",
+      "local": "Lerneinstellungen und Fortschritt (Favoriten, persönliche Notizen, Filter, Sprache, Darstellung und gemeldete Karten): bleiben auf Ihrem Gerät. Sie werden nicht als Profil an unsere Server gesendet.",
       "account": "Anonymes Konto (ab Version 1.5.0): Wenn Sie zum ersten Mal eine KI-Funktion nutzen, erstellt die App ein anonymes Konto, also eine zufällige Kennung ohne Ihren Namen oder Ihre E-Mail-Adresse. Damit verknüpft sind Ihr KI-Guthaben, Anzahl und Zeitpunkte Ihrer KI-Anfragen sowie die Werbevideos, die Sie für Guthaben ansehen. Hatte die App bereits ein früheres anonymes Konto, wird dessen Kennung beim neuen gespeichert. Um Missbrauch zu begrenzen, speichern wir außerdem einen Fingerabdruck Ihrer IP-Adresse, nicht die Adresse selbst.",
-      "reports": "Inhaltszähler: Wird eine Karte angezeigt, sendet die App ihre Kennung, um Aufrufe zu zählen. Wenn Sie eine Karte melden, sendet die App ihre Kennung und die gewählten Begründungstypen, um einen Zähler auf dieser Karte zu erhöhen. Diese Anfragen enthalten weder Ihren Namen noch ein Konto oder eine Gerätekennung, die wir speichern.",
+      "cards": "Laden und Suchen von Karten (ab Version 1.6.0): Unser Server zählt die Anfragen derselben IP-Adresse, wenn die App Karten lädt oder sucht oder prüft, ob es eine Ankündigung gibt. So begrenzen wir Missbrauch. Wir speichern etwa 2 Tage lang einen Fingerabdruck der IP-Adresse, nicht die Adresse selbst. Ihre Suchbegriffe dienen nur dazu, Karten zu finden, und werden nicht gespeichert.",
+      "reports": "Inhaltszähler (Versionen vor 1.6.0): Wird eine Karte angezeigt, sendet die App ihre Kennung, um Aufrufe zu zählen. Wenn Sie eine Karte melden, sendet die App ihre Kennung und die gewählten Begründungstypen, um einen Zähler auf dieser Karte zu erhöhen. Diese Anfragen enthalten weder Ihren Namen noch ein Konto oder eine Gerätekennung, die wir speichern.",
       "technical": "Technische Daten: Google Play oder der App Store können Absturzberichte und einfache Nutzungsstatistiken nach ihren eigenen Richtlinien erfassen. Sukuro nutzt keinen eigenen Analysedienst.",
       "ads": "Werbung: Google AdMob kann Ihre Werbekennung (IDFA unter iOS, Werbe-ID unter Android), Geräteinformationen, die IP-Adresse (ungefährer Standort und Betrugsprävention) sowie Anzeigeninteraktionen (Einblendungen, Klicks) verarbeiten. Im Europäischen Wirtschaftsraum und im Vereinigten Königreich wird vor der Werbung ein Einwilligungsformular angezeigt. Lehnen Sie ab, wo eine Einwilligung erforderlich ist, werden keine Anzeigen geladen. Unter iOS erscheint die Abfrage zu App Tracking Transparency nur, wenn diese Einwilligung Tracking erlaubt. In den betroffenen US-Bundesstaaten wird die Meldung nicht beim Start angezeigt: Über Datenschutzoptionen in den Einstellungen können Sie personalisierte Werbung ablehnen, und die Anzeigen werden weiter geladen. Sie können diese Wahl später in den App-Einstellungen ändern, wenn der Eintrag für Datenschutzoptionen angezeigt wird.",
       "website": "Website: www.sukuro.org speichert ein Cookie namens sukuro_locale, um die Sprache zu merken. Es dient weder der Werbung noch der Reichweitenmessung. Die Website nutzt kein Tracking- oder Analysewerkzeug."
@@ -453,7 +399,7 @@
       "title": "4. Zwecke und Rechtsgrundlagen",
       "text": "Soweit die DSGVO oder die britische DSGVO gilt:",
       "point1": "Die Bereitstellung der App, der von Ihnen angeforderten KI-Inhalte und Ihres KI-Guthabens ist zur Erfüllung des Dienstes erforderlich.",
-      "point2": "Aufruf- und Meldezähler beruhen auf unserem berechtigten Interesse, Karten zu korrigieren und zu beobachten. Gespeichert wird ein Zähler an der Karte, kein Profil von Ihnen. Auch die Begrenzung von Missbrauch der KI-Funktionen, einschließlich des Fingerabdrucks der IP-Adresse, beruht auf unserem berechtigten Interesse.",
+      "point2": "Aufruf- und Meldezähler beruhen auf unserem berechtigten Interesse, Karten zu korrigieren und zu beobachten. Gespeichert wird ein Zähler an der Karte, kein Profil von Ihnen. Auch die Begrenzung von Missbrauch der KI-Funktionen sowie des Ladens und Suchens von Karten, einschließlich des Fingerabdrucks der IP-Adresse, beruht auf unserem berechtigten Interesse.",
       "point3": "Personalisierte Werbung und Tracking beruhen auf Ihrer Einwilligung, eingeholt über das Formular von Google und unter iOS über App Tracking Transparency. In den betroffenen US-Bundesstaaten ermöglichen dieselben Datenschutzoptionen, personalisierte Werbung abzulehnen. Sie können diese Wahl in den Datenschutzoptionen der App ändern, wenn sie angezeigt werden.",
       "point4": "Das Sprach-Cookie beruht auf unserem berechtigten Interesse, die Website in der gewählten Sprache anzuzeigen."
     },
@@ -485,21 +431,20 @@
     "contact": {
       "title": "10. Kontakt",
       "text": "Für eine Frage zu dieser Richtlinie oder ein Anliegen zu Ihren Daten:",
-      "name": "Florian Budniewski",
-      "email": "E-Mail: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {
-    "title": "Unterstützung",
+    "title": "Support",
     "contact": {
-      "title": "Kontaktieren Sie uns",
-      "description": "Brauchen Sie Hilfe bei Sukuro? Nehmen Sie Kontakt mit uns auf.",
+      "title": "Kontakt",
+      "description": "Brauchen Sie Hilfe mit Sukuro? Schreiben Sie uns.",
       "text": "Wenn Sie Fragen, Probleme oder Feedback haben, zögern Sie bitte nicht, uns per E-Mail zu kontaktieren:"
     },
     "faq": {
       "title": "Häufig gestellte Fragen",
       "q1": {
-        "q": "Wird mein Lernfortschritt gespeichert, wenn ich das Gerät wechsle?",
+        "q": "Bleibt mein Lernfortschritt erhalten, wenn ich das Gerät wechsle?",
         "a": "Ihr Fortschritt wird derzeit lokal auf Ihrem Gerät gespeichert. Wenn Sie zu einem neuen Gerät wechseln oder die App neu installieren, wird Ihr Fortschritt zurückgesetzt. Die geräteübergreifende Synchronisierung wird möglicherweise in einem zukünftigen Update hinzugefügt."
       },
       "q2": {

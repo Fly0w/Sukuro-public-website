@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Trang chủ",
-    "about": "Giới thiệu",
     "privacy": "Chính sách bảo mật",
     "support": "Hỗ trợ"
   },
   "landing": {
     "hero": {
       "title": "Học tiếng Nhật cùng Sukuro",
-      "subtitle": "Nắm vững từ vựng, kanji và ngữ pháp với thẻ ghi nhớ thông minh và giải thích bằng AI của chúng tôi.",
-      "getApp": "Tải ứng dụng"
+      "subtitle": "Nắm vững từ vựng, kanji và ngữ pháp với thẻ ghi nhớ thông minh và giải thích bằng AI của chúng tôi."
     },
     "creator": {
       "title": "Lời từ người sáng tạo",
@@ -18,13 +16,13 @@
     }
   },
   "footer": {
-    "rights": "© 2026 Sukuro. Đã đăng ký Bản quyền.",
+    "rights": "© 2026 Sukuro. Mọi quyền được bảo lưu.",
     "links": "Liên kết",
     "social": "Mạng xã hội"
   },
   "privacy": {
     "title": "Chính sách bảo mật",
-    "lastUpdated": "Cập nhật lần cuối: ngày 24 tháng 12 năm 2026",
+    "lastUpdated": "Cập nhật lần cuối: ngày 30 tháng 12 năm 2026",
     "intro": {
       "title": "1. Giới thiệu",
       "text": "Chính sách này mô tả cách Sukuro — ứng dụng di động và trang web www.sukuro.org — xử lý thông tin. Bên kiểm soát là Florian Budniewski, nhà phát triển độc lập. Sukuro không yêu cầu tạo tài khoản. Ứng dụng miễn phí và được duy trì bằng quảng cáo."
@@ -32,9 +30,10 @@
     "data": {
       "title": "2. Dữ liệu chúng tôi xử lý",
       "text": "Sukuro không hỏi tên, địa chỉ email hay thông tin đăng nhập tài khoản. Thông tin liên quan là:",
-      "local": "Tùy chọn và tiến trình học (mục yêu thích, bộ lọc, ngôn ngữ, cách hiển thị và các thẻ bạn đã báo cáo): nằm trên thiết bị của bạn. Chúng không được gửi tới máy chủ của chúng tôi như một hồ sơ.",
+      "local": "Tùy chọn và tiến trình học (mục yêu thích, ghi chú cá nhân, bộ lọc, ngôn ngữ, cách hiển thị và các thẻ bạn đã báo cáo): nằm trên thiết bị của bạn. Chúng không được gửi tới máy chủ của chúng tôi như một hồ sơ.",
       "account": "Tài khoản ẩn danh (từ phiên bản 1.5.0): lần đầu bạn dùng một tính năng AI, ứng dụng tạo một tài khoản ẩn danh, tức là một mã định danh ngẫu nhiên không có tên hay địa chỉ email của bạn. Tài khoản này gắn với tín dụng AI, số lần và ngày bạn gửi yêu cầu AI, cùng các quảng cáo có thưởng bạn xem để nhận tín dụng. Nếu trước đó ứng dụng đã có một tài khoản ẩn danh, mã định danh cũ được giữ cùng tài khoản mới. Để hạn chế lạm dụng, chúng tôi cũng lưu dấu vân tay (giá trị đối chiếu) của địa chỉ IP, không lưu chính địa chỉ đó.",
-      "reports": "Bộ đếm nội dung: khi một thẻ được hiển thị, ứng dụng gửi mã định danh của thẻ để đếm số lần xuất hiện. Khi bạn báo cáo một thẻ, ứng dụng gửi mã định danh và các nhóm lý do đã chọn, để tăng bộ đếm trên thẻ đó. Các yêu cầu này không gồm tên, tài khoản, hay mã định danh thiết bị mà chúng tôi lưu.",
+      "cards": "Tải và tìm kiếm thẻ (từ phiên bản 1.6.0): máy chủ của chúng tôi đếm số yêu cầu đến từ cùng một địa chỉ IP khi ứng dụng tải hoặc tìm thẻ, hoặc kiểm tra xem có thông báo hay không. Việc này giúp hạn chế lạm dụng. Chúng tôi lưu dấu vân tay của địa chỉ IP trong khoảng 2 ngày, không lưu chính địa chỉ đó. Những từ bạn tìm chỉ được dùng để tìm thẻ và không được lưu lại.",
+      "reports": "Bộ đếm nội dung (các phiên bản trước 1.6.0): khi một thẻ được hiển thị, ứng dụng gửi mã định danh của thẻ để đếm số lần xuất hiện. Khi bạn báo cáo một thẻ, ứng dụng gửi mã định danh và các nhóm lý do đã chọn, để tăng bộ đếm trên thẻ đó. Các yêu cầu này không gồm tên, tài khoản, hay mã định danh thiết bị mà chúng tôi lưu.",
       "technical": "Dữ liệu kỹ thuật: Google Play hoặc App Store có thể thu thập báo cáo sự cố và thống kê sử dụng cơ bản theo chính sách của họ. Sukuro không dùng dịch vụ phân tích riêng.",
       "ads": "Quảng cáo: Google AdMob có thể xử lý mã định danh quảng cáo (IDFA trên iOS, ID quảng cáo trên Android), thông tin thiết bị, địa chỉ IP (vị trí gần đúng và chống gian lận) cùng tương tác với quảng cáo (lượt hiển thị, lượt nhấp). Tại Khu vực Kinh tế Châu Âu và Vương quốc Anh, một biểu mẫu đồng ý hiện ra trước quảng cáo. Nếu bạn từ chối khi cần có sự đồng ý, quảng cáo không được tải. Trên iOS, hộp thoại App Tracking Transparency chỉ hiện nếu sự đồng ý đó cho phép theo dõi. Tại các tiểu bang Hoa Kỳ áp dụng, thông báo không hiện lúc mở ứng dụng: mục Tùy chọn quyền riêng tư trong phần cài đặt cho phép từ chối quảng cáo được cá nhân hóa, và quảng cáo vẫn được tải. Bạn có thể đổi các lựa chọn này sau trong phần cài đặt ứng dụng, khi mục tùy chọn quyền riêng tư được hiển thị.",
       "website": "Trang web: www.sukuro.org lưu một cookie tên sukuro_locale để nhớ ngôn ngữ. Cookie này không dùng cho quảng cáo hay phân tích. Trang không dùng công cụ theo dõi hoặc phân tích."
@@ -49,7 +48,7 @@
       "title": "4. Mục đích và cơ sở pháp lý",
       "text": "Khi GDPR hoặc GDPR của Vương quốc Anh được áp dụng:",
       "point1": "Việc cung cấp ứng dụng, nội dung AI mà bạn yêu cầu và tín dụng AI của bạn là cần thiết để thực hiện dịch vụ.",
-      "point2": "Bộ đếm lượt xuất hiện và báo cáo dựa trên lợi ích chính đáng của chúng tôi trong việc sửa và theo dõi thẻ. Dữ liệu được lưu là bộ đếm gắn với thẻ, không phải hồ sơ của bạn. Việc hạn chế lạm dụng các tính năng AI, kể cả bằng dấu vân tay của địa chỉ IP, cũng dựa trên lợi ích chính đáng của chúng tôi.",
+      "point2": "Bộ đếm lượt xuất hiện và báo cáo dựa trên lợi ích chính đáng của chúng tôi trong việc sửa và theo dõi thẻ. Dữ liệu được lưu là bộ đếm gắn với thẻ, không phải hồ sơ của bạn. Việc hạn chế lạm dụng các tính năng AI cũng như việc tải và tìm kiếm thẻ, kể cả bằng dấu vân tay của địa chỉ IP, cũng dựa trên lợi ích chính đáng của chúng tôi.",
       "point3": "Quảng cáo được cá nhân hóa và việc theo dõi dựa trên sự đồng ý của bạn, thu qua biểu mẫu của Google và trên iOS qua App Tracking Transparency. Tại các tiểu bang Hoa Kỳ áp dụng, cùng các tùy chọn đó cho phép từ chối cá nhân hóa quảng cáo. Bạn có thể đổi các lựa chọn này trong tùy chọn quyền riêng tư của ứng dụng khi chúng được hiển thị.",
       "point4": "Cookie ngôn ngữ dựa trên lợi ích chính đáng của chúng tôi trong việc hiển thị trang bằng ngôn ngữ đã chọn."
     },
@@ -81,8 +80,7 @@
     "contact": {
       "title": "10. Liên hệ",
       "text": "Để hỏi về chính sách này, hoặc để gửi yêu cầu về dữ liệu của bạn:",
-      "name": "Florian Budniewski",
-      "email": "Email: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {
@@ -105,13 +103,6 @@
     }
   },
   "about": {
-    "seoDescription": "Khám phá cách Sukuro giúp bạn làm chủ từ vựng, kanji và ngữ pháp tiếng Nhật với thẻ ghi nhớ thông minh và giải thích bằng AI.",
-    "hero": {
-      "eyebrow": "Về Sukuro",
-      "titleBefore": "Người đồng hành thông minh để",
-      "titleHighlight": "học tiếng Nhật",
-      "subtitle": "Sukuro kết hợp thẻ ghi nhớ JLPT, học kanji có hệ thống, mẫu ngữ pháp và giải thích AI — tất cả trong một ứng dụng tập trung."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Từ vựng",
@@ -130,22 +121,6 @@
       "eyebrow": "Từ vựng",
       "title": "Xây dựng vốn từ",
       "description": "Học từ mới với hiragana, romaji và nghĩa. Mỗi thẻ có câu ví dụ để bạn thấy từ trong ngữ cảnh.",
-      "water": {
-        "meaning": "Nước",
-        "exampleMeaning": "uống nước"
-      },
-      "eat": {
-        "meaning": "Ăn",
-        "exampleMeaning": "ăn sáng"
-      },
-      "school": {
-        "meaning": "Trường học",
-        "exampleMeaning": "đi học"
-      },
-      "friend": {
-        "meaning": "Bạn bè",
-        "exampleMeaning": "chơi với bạn"
-      },
       "levelLabel": "Chọn cấp JLPT cho ví dụ từ vựng:"
     },
     "kanji": {
@@ -154,54 +129,18 @@
       "description": "Mỗi kanji hiển thị on'yomi, kun'yomi, nghĩa cốt lõi và cấp JLPT — đủ thông tin trong một lần nhìn.",
       "onLabel": "On:",
       "kunLabel": "Kun:",
-      "sun": {
-        "meaning": "Mặt trời · ngày"
-      },
-      "moon": {
-        "meaning": "Mặt trăng · tháng"
-      },
-      "mountain": {
-        "meaning": "Núi"
-      },
-      "river": {
-        "meaning": "Sông"
-      },
-      "person": {
-        "meaning": "Người"
-      },
       "levelLabel": "Chọn cấp JLPT cho ví dụ kanji:"
     },
     "grammar": {
       "eyebrow": "Ngữ pháp",
       "title": "Học mẫu câu",
       "description": "Ngữ pháp trong Sukuro được dạy qua mẫu thực tế: cấu trúc, cách dùng và câu ví dụ có bản dịch.",
-      "p1": {
-        "label": "Khẳng định cơ bản",
-        "explanation": "Diễn đạt sự kiện hoặc mô tả sự vật. Đây là cấu trúc câu nền tảng nhất trong tiếng Nhật.",
-        "translation": "Đây là một cuốn sách."
-      },
-      "p2": {
-        "label": "Hành động đang diễn ra",
-        "explanation": "Diễn tả hành động đang xảy ra hoặc trạng thái tiếp diễn tại thời điểm nói.",
-        "translation": "Tôi đang học tiếng Nhật."
-      },
-      "p3": {
-        "label": "Thể hiện sở thích",
-        "explanation": "Dùng để nói bạn thích điều gì hoặc ai đó.",
-        "translation": "Tôi thích tiếng Nhật."
-      },
       "levelLabel": "Chọn cấp JLPT cho ví dụ ngữ pháp:"
     },
     "ai": {
       "eyebrow": "AI",
       "title": "Nhờ sức mạnh AI",
-      "description": "Khi bạn sai hoặc chưa hiểu khái niệm, AI của Sukuro (Google Gemini) tạo giải thích rõ ràng, bám ngữ cảnh — ngay trong app, không cần tìm thêm.",
-      "chatHeader": "Sukuro AI · Giải thích",
-      "userQuestion": "Sự khác biệt giữa は (wa) và が (ga) là gì?",
-      "waExplanation": "đánh dấu chủ đề của câu.",
-      "gaExplanation": "đánh dấu chủ ngữ — người hoặc vật thực hiện hành động.",
-      "example1Note": "Mèo ăn cá. (chủ đề: mèo)",
-      "example2Note": "Mèo đến. (chủ ngữ: mèo)",
+      "description": "Nhấn nút AI trên bất kỳ thẻ nào để nhận giải thích rõ ràng, bám sát ngữ cảnh do Google Gemini tạo ra — ngay trong ứng dụng, không cần tìm kiếm thêm.",
       "wordMeaning": "Mơ hồ, không rõ ràng",
       "askAi": "Hỏi AI",
       "analyzing": "Đang phân tích...",
@@ -440,7 +379,7 @@
             "meaning": "Cân nhắc"
           },
           "k3": {
-            "meaning": "Theo"
+            "meaning": "Đi theo"
           },
           "k4": {
             "meaning": "Tinh tế · Chi tiết"

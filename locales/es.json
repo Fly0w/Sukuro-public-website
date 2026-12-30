@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Inicio",
-    "about": "Acerca de",
     "privacy": "Política de privacidad",
     "support": "Soporte"
   },
   "landing": {
     "hero": {
       "title": "Aprende japonés con Sukuro",
-      "subtitle": "Domina el vocabulario, los kanjis y la gramática con nuestras tarjetas inteligentes y explicaciones de IA.",
-      "getApp": "Obtener la aplicación"
+      "subtitle": "Domina el vocabulario, los kanjis y la gramática con nuestras tarjetas inteligentes y explicaciones de IA."
     },
     "creator": {
       "title": "Unas palabras del creador",
@@ -24,7 +22,7 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "lastUpdated": "Última actualización: 24 de diciembre de 2026",
+    "lastUpdated": "Última actualización: 30 de diciembre de 2026",
     "intro": {
       "title": "1. Introducción",
       "text": "Esta política describe cómo Sukuro — la aplicación móvil y el sitio www.sukuro.org — trata la información. El responsable del tratamiento es Florian Budniewski, desarrollador independiente. Sukuro no pide crear una cuenta. La aplicación es gratuita y se financia con publicidad."
@@ -32,9 +30,10 @@
     "data": {
       "title": "2. Datos que tratamos",
       "text": "Sukuro no pide tu nombre, tu correo electrónico ni credenciales de cuenta. La información afectada es:",
-      "local": "Preferencias y progreso de aprendizaje (favoritos, filtros, idioma, visualización y las tarjetas que has denunciado): permanecen en tu dispositivo. No se envían a nuestros servidores como un perfil.",
+      "local": "Preferencias y progreso de aprendizaje (favoritos, notas personales, filtros, idioma, visualización y las tarjetas que has denunciado): permanecen en tu dispositivo. No se envían a nuestros servidores como un perfil.",
       "account": "Cuenta anónima (a partir de la versión 1.5.0): la primera vez que usas una función de IA, la aplicación crea una cuenta anónima, es decir, un identificador aleatorio sin tu nombre ni tu correo electrónico. Está vinculada a tus créditos de IA, al número y las fechas de tus solicitudes a la IA y a los anuncios con recompensa que ves para ganar créditos. Si la aplicación ya había tenido una cuenta anónima, su identificador se conserva junto con el de la nueva. Para limitar los abusos, también guardamos una huella de tu dirección IP, no la dirección en sí.",
-      "reports": "Contadores de contenido: cuando se muestra una tarjeta, la aplicación envía su identificador para contar las apariciones. Cuando denuncias una tarjeta, la aplicación envía su identificador y las categorías de motivo elegidas, para aumentar un contador de esa tarjeta. Estos envíos no incluyen tu nombre, una cuenta ni un identificador de dispositivo que conservemos.",
+      "cards": "Carga y búsqueda de tarjetas (a partir de la versión 1.6.0): nuestro servidor cuenta las solicitudes que llegan desde una misma dirección IP cuando la aplicación carga o busca tarjetas, o comprueba si hay un anuncio informativo. Así limitamos los abusos. Guardamos una huella de la dirección IP durante unos 2 días, no la dirección en sí. Las palabras que buscas solo se usan para encontrar tarjetas y no se guardan.",
+      "reports": "Contadores de contenido (versiones anteriores a la 1.6.0): cuando se muestra una tarjeta, la aplicación envía su identificador para contar las apariciones. Cuando denuncias una tarjeta, la aplicación envía su identificador y las categorías de motivo elegidas, para aumentar un contador de esa tarjeta. Estos envíos no incluyen tu nombre, una cuenta ni un identificador de dispositivo que conservemos.",
       "technical": "Datos técnicos: Google Play o la App Store pueden recoger informes de fallos y estadísticas de uso básicas según sus propias políticas. Sukuro no utiliza un servicio de analítica propio.",
       "ads": "Publicidad: Google AdMob puede tratar tu identificador publicitario (IDFA en iOS, ID de publicidad en Android), información del dispositivo, la dirección IP (ubicación aproximada y prevención del fraude) y las interacciones con los anuncios (impresiones y clics). En el Espacio Económico Europeo y el Reino Unido se muestra un formulario de consentimiento antes de los anuncios. Si rechazas el consentimiento cuando es necesario, los anuncios no se cargan. En iOS, el aviso de App Tracking Transparency solo aparece si ese consentimiento permite el seguimiento. En los estados de EE. UU. aplicables, el mensaje no aparece al inicio: Opciones de privacidad, en los ajustes, permite rechazar los anuncios personalizados, que siguen cargándose. Puedes cambiar estas elecciones más tarde en los ajustes de la aplicación, cuando se muestre la entrada de opciones de privacidad.",
       "website": "Sitio web: www.sukuro.org guarda una cookie llamada sukuro_locale para recordar el idioma. No se usa para publicidad ni para analítica. El sitio no utiliza una herramienta de seguimiento o de analítica."
@@ -49,7 +48,7 @@
       "title": "4. Finalidades y bases jurídicas",
       "text": "Cuando se aplica el RGPD o el RGPD del Reino Unido:",
       "point1": "Ofrecer la aplicación, los contenidos de IA que solicitas y tus créditos de IA es necesario para prestar el servicio.",
-      "point2": "Los contadores de apariciones y de denuncias se basan en nuestro interés legítimo de corregir y seguir las tarjetas. El dato almacenado es un contador vinculado a la tarjeta, no un perfil tuyo. Limitar los abusos de las funciones de IA, incluso con la huella de la dirección IP, también se basa en nuestro interés legítimo.",
+      "point2": "Los contadores de apariciones y de denuncias se basan en nuestro interés legítimo de corregir y seguir las tarjetas. El dato almacenado es un contador vinculado a la tarjeta, no un perfil tuyo. Limitar los abusos de las funciones de IA y de la carga y búsqueda de tarjetas, incluso con la huella de la dirección IP, también se basa en nuestro interés legítimo.",
       "point3": "La publicidad personalizada y el seguimiento se basan en tu consentimiento, recogido mediante el formulario de Google y, en iOS, mediante App Tracking Transparency. En los estados de EE. UU. aplicables, esas mismas opciones permiten rechazar la personalización publicitaria. Puedes cambiar estas elecciones desde las opciones de privacidad de la aplicación, cuando se muestren.",
       "point4": "La cookie de idioma se basa en nuestro interés legítimo de mostrar el sitio en el idioma elegido."
     },
@@ -81,22 +80,21 @@
     "contact": {
       "title": "10. Contacto",
       "text": "Para una pregunta sobre esta política o una solicitud sobre tus datos:",
-      "name": "Florian Budniewski",
-      "email": "Correo electrónico: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {
     "title": "Soporte",
     "contact": {
-      "title": "Contáctenos",
-      "description": "¿Necesita ayuda con Sukuro? Póngase en contacto con nosotros.",
-      "text": "Si tiene alguna pregunta, problema o comentario, no dude en comunicarse con nosotros por correo electrónico:"
+      "title": "Contacto",
+      "description": "¿Necesitas ayuda con Sukuro? Ponte en contacto con nosotros.",
+      "text": "Si tienes alguna pregunta, problema o comentario, no dudes en escribirnos por correo electrónico:"
     },
     "faq": {
       "title": "Preguntas frecuentes",
       "q1": {
         "q": "¿Se guarda mi progreso si cambio de dispositivo?",
-        "a": "Su progreso se almacena actualmente de forma local en su dispositivo. Cambiar de dispositivo o reinstalar la aplicación restablecerá el progreso. La sincronización entre dispositivos podría añadirse en una futura actualización."
+        "a": "Por ahora, tu progreso se guarda localmente en tu dispositivo. Si cambias de dispositivo o reinstalas la aplicación, el progreso se restablecerá. La sincronización entre dispositivos podría añadirse en una futura actualización."
       },
       "q2": {
         "q": "¿Sukuro recopila datos personales?",
@@ -105,13 +103,6 @@
     }
   },
   "about": {
-    "seoDescription": "Descubra cómo Sukuro le ayuda a dominar vocabulario, kanji y gramática japoneses con tarjetas inteligentes y explicaciones con IA.",
-    "hero": {
-      "eyebrow": "Acerca de Sukuro",
-      "titleBefore": "Tu compañero inteligente para",
-      "titleHighlight": "aprender japonés",
-      "subtitle": "Sukuro combina tarjetas JLPT, estudio estructurado de kanji, patrones gramaticales y explicaciones con IA, todo en una sola app enfocada."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Vocabulario",
@@ -130,22 +121,6 @@
       "eyebrow": "Vocabulario",
       "title": "Amplía tu léxico",
       "description": "Aprende palabras nuevas con hiragana, rōmaji y significado. Cada tarjeta incluye una frase de ejemplo para ver la palabra en contexto.",
-      "water": {
-        "meaning": "Agua",
-        "exampleMeaning": "beber agua"
-      },
-      "eat": {
-        "meaning": "Comer",
-        "exampleMeaning": "desayunar"
-      },
-      "school": {
-        "meaning": "Escuela",
-        "exampleMeaning": "ir al colegio"
-      },
-      "friend": {
-        "meaning": "Amigo / amiga",
-        "exampleMeaning": "jugar con un amigo"
-      },
       "levelLabel": "Elige el nivel JLPT para los ejemplos de vocabulario:"
     },
     "kanji": {
@@ -154,54 +129,18 @@
       "description": "Cada kanji muestra on'yomi, kun'yomi, significado central y nivel JLPT: lo esencial de un vistazo.",
       "onLabel": "On:",
       "kunLabel": "Kun:",
-      "sun": {
-        "meaning": "Sol · día"
-      },
-      "moon": {
-        "meaning": "Luna · mes"
-      },
-      "mountain": {
-        "meaning": "Montaña"
-      },
-      "river": {
-        "meaning": "Río"
-      },
-      "person": {
-        "meaning": "Persona"
-      },
       "levelLabel": "Elige el nivel JLPT para los ejemplos de kanji:"
     },
     "grammar": {
       "eyebrow": "Gramática",
       "title": "Aprende patrones de frases",
       "description": "En Sukuro la gramática se enseña con patrones prácticos: estructura, uso y frase de ejemplo con traducción.",
-      "p1": {
-        "label": "Afirmación básica",
-        "explanation": "Enuncia un hecho o describe algo. Es la estructura más fundamental del japonés.",
-        "translation": "Esto es un libro."
-      },
-      "p2": {
-        "label": "Acción en curso",
-        "explanation": "Expresa una acción en curso o un estado que continúa en el momento de hablar.",
-        "translation": "Estoy estudiando japonés."
-      },
-      "p3": {
-        "label": "Expresar gustos",
-        "explanation": "Sirve para decir que te gusta algo o alguien.",
-        "translation": "Me gusta el japonés."
-      },
       "levelLabel": "Elige el nivel JLPT para los ejemplos de gramática:"
     },
     "ai": {
       "eyebrow": "IA",
       "title": "Impulsado por IA",
-      "description": "Si te equivocas o no entiendes un concepto, la IA de Sukuro (Google Gemini) genera una explicación clara y contextualizada dentro de la app, sin buscar en otro sitio.",
-      "chatHeader": "Sukuro IA · Explicación",
-      "userQuestion": "¿Cuál es la diferencia entre は (wa) y が (ga)?",
-      "waExplanation": "marca el tema de la frase.",
-      "gaExplanation": "marca el sujeto, quien realiza la acción.",
-      "example1Note": "El gato come pescado. (tema: gato)",
-      "example2Note": "El gato llegó. (sujeto: gato)",
+      "description": "Toca el botón de IA en cualquier tarjeta para obtener una explicación clara y adaptada al contexto, generada por Google Gemini, directamente en la aplicación y sin buscar en otro sitio.",
       "wordMeaning": "Vago, ambiguo",
       "askAi": "Preguntar a la IA",
       "analyzing": "Analizando...",
@@ -310,7 +249,7 @@
         },
         "n3": {
           "w1": {
-            "meaning": "Entorno",
+            "meaning": "Medio ambiente",
             "exampleMeaning": "pensar en problemas medioambientales"
           },
           "w2": {
@@ -490,7 +429,7 @@
         "n2": {
           "g1": {
             "label": "Nada más que",
-            "explanation": "Enfatiza que algo es solamente eso.",
+            "explanation": "Enfatiza que algo es solo eso y nada más.",
             "translation": "Esto no es más que un ejemplo."
           },
           "g2": {

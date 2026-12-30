@@ -1,15 +1,13 @@
 {
   "nav": {
     "home": "Beranda",
-    "about": "Tentang",
     "privacy": "Kebijakan Privasi",
     "support": "Bantuan"
   },
   "landing": {
     "hero": {
       "title": "Belajar bahasa Jepang dengan Sukuro",
-      "subtitle": "Kuasai kosakata, kanji, dan tata bahasa dengan kartu flash pintar dan penjelasan AI kami.",
-      "getApp": "Unduh aplikasinya"
+      "subtitle": "Kuasai kosakata, kanji, dan tata bahasa dengan kartu flash pintar dan penjelasan AI kami."
     },
     "creator": {
       "title": "Sepatah kata dari pembuatnya",
@@ -18,13 +16,6 @@
     }
   },
   "about": {
-    "seoDescription": "Temukan bagaimana Sukuro membantu Anda menguasai kosakata, kanji, dan tata bahasa Jepang dengan kartu flash pintar dan penjelasan berbasis AI.",
-    "hero": {
-      "eyebrow": "Tentang Sukuro",
-      "titleBefore": "Teman pintar Anda untuk",
-      "titleHighlight": "belajar bahasa Jepang",
-      "subtitle": "Sukuro memadukan kartu flash JLPT, pembelajaran kanji yang terstruktur, pola tata bahasa, dan penjelasan berbasis AI — semuanya dalam satu aplikasi yang fokus."
-    },
     "pillars": {
       "vocabulary": {
         "title": "Kosakata",
@@ -43,23 +34,7 @@
       "eyebrow": "Kosakata",
       "title": "Perkaya perbendaharaan kata Anda",
       "levelLabel": "Pilih level JLPT untuk contoh kosakata:",
-      "description": "Pelajari kata baru beserta cara baca hiragana, romaji, dan artinya. Setiap kartu menyertakan contoh kalimat sehingga Anda melihat kata tersebut dalam konteks.",
-      "water": {
-        "meaning": "Air",
-        "exampleMeaning": "minum air"
-      },
-      "eat": {
-        "meaning": "Makan",
-        "exampleMeaning": "makan sarapan"
-      },
-      "school": {
-        "meaning": "Sekolah",
-        "exampleMeaning": "pergi ke sekolah"
-      },
-      "friend": {
-        "meaning": "Teman",
-        "exampleMeaning": "bermain dengan teman"
-      }
+      "description": "Pelajari kata baru beserta cara baca hiragana, romaji, dan artinya. Setiap kartu menyertakan contoh kalimat sehingga Anda melihat kata tersebut dalam konteks."
     },
     "kanji": {
       "eyebrow": "Kanji",
@@ -67,33 +42,13 @@
       "levelLabel": "Pilih level JLPT untuk contoh kanji:",
       "description": "Setiap kanji disajikan dengan on'yomi (cara baca Tionghoa), kun'yomi (cara baca Jepang), arti inti, dan level JLPT — semua yang Anda butuhkan dalam sekali lihat.",
       "onLabel": "On:",
-      "kunLabel": "Kun:",
-      "sun": { "meaning": "Matahari · Hari" },
-      "moon": { "meaning": "Bulan (benda langit) · Bulan (kalender)" },
-      "mountain": { "meaning": "Gunung" },
-      "river": { "meaning": "Sungai" },
-      "person": { "meaning": "Orang" }
+      "kunLabel": "Kun:"
     },
     "grammar": {
       "eyebrow": "Tata bahasa",
       "title": "Pelajari pola kalimat",
       "levelLabel": "Pilih level JLPT untuk contoh tata bahasa:",
-      "description": "Tata bahasa di Sukuro diajarkan lewat pola yang praktis. Setiap pelajaran menampilkan strukturnya, menjelaskan penggunaannya, dan memberikan contoh kalimat nyata beserta terjemahannya.",
-      "p1": {
-        "label": "Pernyataan dasar",
-        "explanation": "Menyatakan fakta atau menggambarkan sesuatu. Struktur kalimat paling mendasar dalam bahasa Jepang.",
-        "translation": "Ini adalah buku."
-      },
-      "p2": {
-        "label": "Aksi yang sedang berlangsung",
-        "explanation": "Menyatakan tindakan yang sedang berlangsung atau keadaan yang berlanjut pada saat berbicara.",
-        "translation": "Saya sedang belajar bahasa Jepang."
-      },
-      "p3": {
-        "label": "Menyatakan kesukaan",
-        "explanation": "Dipakai untuk menyatakan bahwa Anda menyukai atau menyayangi sesuatu atau seseorang.",
-        "translation": "Saya suka bahasa Jepang."
-      }
+      "description": "Tata bahasa di Sukuro diajarkan lewat pola yang praktis. Setiap pelajaran menampilkan strukturnya, menjelaskan penggunaannya, dan memberikan contoh kalimat nyata beserta terjemahannya."
     },
     "kana": {
       "eyebrow": "Kana",
@@ -308,7 +263,7 @@
   },
   "privacy": {
     "title": "Kebijakan Privasi",
-    "lastUpdated": "Terakhir diperbarui: 24 Desember 2026",
+    "lastUpdated": "Terakhir diperbarui: 30 Desember 2026",
     "intro": {
       "title": "1. Pendahuluan",
       "text": "Kebijakan ini menjelaskan bagaimana Sukuro — aplikasi seluler dan situs web www.sukuro.org — menangani informasi. Pengendali datanya adalah Florian Budniewski, seorang pengembang independen. Sukuro tidak meminta Anda membuat akun. Aplikasi ini gratis dan didanai oleh iklan."
@@ -316,9 +271,10 @@
     "data": {
       "title": "2. Data yang kami proses",
       "text": "Sukuro tidak meminta nama, alamat email, atau kredensial akun Anda. Informasi yang terlibat adalah:",
-      "local": "Preferensi dan kemajuan belajar (favorit, filter, pengaturan bahasa dan tampilan, serta kartu mana yang telah Anda laporkan): disimpan di perangkat Anda. Data ini tidak dikirim ke server kami sebagai profil.",
+      "local": "Preferensi dan kemajuan belajar (favorit, catatan pribadi, filter, pengaturan bahasa dan tampilan, serta kartu mana yang telah Anda laporkan): disimpan di perangkat Anda. Data ini tidak dikirim ke server kami sebagai profil.",
       "account": "Akun anonim (mulai versi 1.5.0): saat pertama kali Anda menggunakan fitur AI, aplikasi membuat akun anonim, yaitu pengenal acak tanpa nama atau alamat email Anda. Akun ini ditautkan dengan kredit AI Anda, jumlah dan tanggal permintaan AI Anda, serta iklan berhadiah yang Anda tonton untuk mendapatkan kredit. Jika aplikasi sudah memiliki akun anonim sebelumnya, pengenal akun tersebut disimpan bersama yang baru. Untuk membatasi penyalahgunaan, kami juga menyimpan sidik digital dari alamat IP Anda, bukan alamat IP itu sendiri.",
-      "reports": "Penghitung konten: saat sebuah kartu ditampilkan, aplikasi mengirim pengenal kartu tersebut agar kami dapat menghitung jumlah tampilannya. Saat Anda melaporkan sebuah kartu, aplikasi mengirim pengenalnya dan kategori alasan yang Anda pilih, agar kami dapat menambah penghitung pada kartu itu. Permintaan ini tidak menyertakan nama Anda, akun, atau pengenal perangkat yang kami simpan.",
+      "cards": "Pemuatan dan pencarian kartu (mulai versi 1.6.0): server kami menghitung permintaan dari alamat IP yang sama saat aplikasi memuat atau mencari kartu, atau memeriksa apakah ada pengumuman. Ini membatasi penyalahgunaan. Kami menyimpan sidik digital dari alamat IP selama sekitar 2 hari, bukan alamat IP itu sendiri. Kata yang Anda cari hanya digunakan untuk menemukan kartu dan tidak disimpan.",
+      "reports": "Penghitung konten (versi sebelum 1.6.0): saat sebuah kartu ditampilkan, aplikasi mengirim pengenal kartu tersebut agar kami dapat menghitung jumlah tampilannya. Saat Anda melaporkan sebuah kartu, aplikasi mengirim pengenalnya dan kategori alasan yang Anda pilih, agar kami dapat menambah penghitung pada kartu itu. Permintaan ini tidak menyertakan nama Anda, akun, atau pengenal perangkat yang kami simpan.",
       "technical": "Data teknis: Google Play atau App Store dapat mengumpulkan laporan kerusakan dan statistik penggunaan dasar berdasarkan kebijakan privasi mereka sendiri. Sukuro tidak menggunakan layanan analitik terpisah.",
       "ads": "Iklan: Google AdMob dapat memproses pengenal iklan Anda (IDFA di iOS, ID iklan di Android), informasi perangkat, alamat IP (digunakan untuk perkiraan lokasi kasar dan pencegahan penipuan), serta interaksi iklan (tayangan dan klik). Di Wilayah Ekonomi Eropa dan Britania Raya, formulir persetujuan ditampilkan sebelum iklan. Jika Anda menolak di tempat yang mewajibkan persetujuan, iklan tidak dimuat. Di iOS, permintaan App Tracking Transparency hanya muncul jika persetujuan tersebut mengizinkan pelacakan. Di negara bagian AS yang memberlakukan aturan ini, pesan tersebut tidak ditampilkan saat aplikasi dibuka: Pilihan privasi di pengaturan aplikasi memungkinkan Anda menolak iklan yang dipersonalisasi, dan iklan tetap dimuat. Anda dapat mengubah pilihan ini nanti di pengaturan aplikasi, saat entri opsi privasi ditampilkan.",
       "website": "Situs web: www.sukuro.org menyimpan cookie bernama sukuro_locale untuk mengingat bahasa Anda. Cookie ini tidak digunakan untuk iklan atau analitik. Situs ini tidak menggunakan alat pelacakan atau analitik."
@@ -333,7 +289,7 @@
       "title": "4. Tujuan dan dasar hukum",
       "text": "Jika GDPR atau UK GDPR berlaku:",
       "point1": "Penyediaan aplikasi, konten AI yang Anda minta, dan kredit AI Anda diperlukan untuk menjalankan layanan.",
-      "point2": "Penghitung tampilan dan laporan didasarkan pada kepentingan sah kami untuk mengoreksi dan memantau kartu flash. Data yang disimpan adalah penghitung pada kartu, bukan profil tentang Anda. Pembatasan penyalahgunaan fitur AI, termasuk dengan sidik digital alamat IP, juga didasarkan pada kepentingan sah kami.",
+      "point2": "Penghitung tampilan dan laporan didasarkan pada kepentingan sah kami untuk mengoreksi dan memantau kartu flash. Data yang disimpan adalah penghitung pada kartu, bukan profil tentang Anda. Pembatasan penyalahgunaan fitur AI serta pemuatan dan pencarian kartu, termasuk dengan sidik digital alamat IP, juga didasarkan pada kepentingan sah kami.",
       "point3": "Iklan yang dipersonalisasi dan pelacakan bergantung pada persetujuan Anda, yang dikumpulkan melalui formulir persetujuan Google dan, di iOS, App Tracking Transparency. Di negara bagian AS yang memberlakukan aturan ini, pilihan privasi yang sama memungkinkan Anda menolak personalisasi iklan. Anda dapat mengubah pilihan ini dari opsi privasi aplikasi saat opsi tersebut ditampilkan.",
       "point4": "Cookie bahasa didasarkan pada kepentingan sah kami untuk menampilkan situs dalam bahasa yang Anda pilih."
     },
@@ -365,8 +321,7 @@
     "contact": {
       "title": "10. Kontak",
       "text": "Untuk pertanyaan tentang kebijakan ini, atau permintaan mengenai data Anda:",
-      "name": "Florian Budniewski",
-      "email": "Email: {email}"
+      "name": "Florian Budniewski"
     }
   },
   "support": {
