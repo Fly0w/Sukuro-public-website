@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "Hơn 11.000 thẻ, từ JLPT N5 đến N1. Không cần đăng ký.",
+    "cta": "Tải ứng dụng miễn phí",
+    "otherStore": "Cũng có trên {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

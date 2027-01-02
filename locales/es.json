@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "Más de 11 000 tarjetas, del JLPT N5 al N1. Sin registro.",
+    "cta": "Descargar la app gratis",
+    "otherStore": "También en {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

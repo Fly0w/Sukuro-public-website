@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "Mahigit 11,000 card, mula JLPT N5 hanggang N1. Hindi kailangang mag-sign up.",
+    "cta": "Kunin ang libreng app",
+    "otherStore": "Nasa {store} din"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

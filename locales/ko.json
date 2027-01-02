@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "JLPT N5부터 N1까지 11,000장 이상의 카드. 가입 없이 바로 시작하세요.",
+    "cta": "무료 앱 받기",
+    "otherStore": "{store}에서도 이용 가능"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

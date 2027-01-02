@@ -15,6 +15,11 @@
       "message": "Il giapponese è una lingua fatta di sfumature, spesso difficile da padroneggiare se non si è cresciuti in Giappone. Tra una grammatica complessa e kanji con più letture, la frustrazione può arrivare in fretta.\n\nSukuro cambia le regole del gioco. Grazie alla sua IA, l'app decifra i termini più legati al contesto e rende il tuo percorso di apprendimento più chiaro e semplice.\n\nSei in treno? In pausa caffè? Trasforma ogni momento libero in un passo avanti con le nostre flashcard intelligenti."
     }
   },
+  "go": {
+    "subtitle": "Oltre 11.000 carte, dal JLPT N5 al N1. Nessuna registrazione.",
+    "cta": "Scarica l'app gratis",
+    "otherStore": "Anche su {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

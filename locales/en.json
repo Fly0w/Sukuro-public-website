@@ -15,6 +15,11 @@
       "message": "Japanese is a language of nuance, often difficult to master unless you grew up in Japan. Between complex grammar and kanji with multiple readings, frustration can come quickly.\n\nSukuro changes the game. Thanks to its AI, the app deciphers highly contextual terms and makes your learning path clearer and simpler.\n\nOn a train ride? Coffee break? Turn every spare moment into progress with our smart flashcards."
     }
   },
+  "go": {
+    "subtitle": "11,000+ cards, from JLPT N5 to N1. No sign-up needed.",
+    "cta": "Get the free app",
+    "otherStore": "Also on {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

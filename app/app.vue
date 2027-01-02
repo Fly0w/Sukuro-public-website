@@ -33,7 +33,7 @@ useSeoMeta({
   ogSiteName: 'Sukuro',
   ogUrl: computed(() => `${SITE_URL}${route.path}`),
   twitterCard: 'summary',
-  twitterSite: '@sukuroapp',
+  twitterSite: '@sukuro_official',
   twitterTitle: 'Sukuro - Learn Japanese',
   twitterDescription: 'Master Japanese vocabulary, kanji, and grammar with Sukuro.',
   twitterImage: `${SITE_URL}/app_icon.png`,

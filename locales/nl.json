@@ -15,6 +15,11 @@
       "message": "Japans is een taal vol nuances, die vaak moeilijk onder de knie te krijgen is als je niet in Japan bent opgegroeid. Tussen de ingewikkelde grammatica en de kanji met meerdere lezingen kan de frustratie snel toeslaan.\n\nSukuro verandert dat. Dankzij AI ontcijfert de app sterk contextgebonden termen en maakt hij je leerpad helderder en eenvoudiger.\n\nZit je in de trein? Even koffiepauze? Maak met onze slimme flashcards van elk vrij moment een stap vooruit."
     }
   },
+  "go": {
+    "subtitle": "Meer dan 11.000 kaarten, van JLPT N5 tot N1. Geen registratie nodig.",
+    "cta": "Download de gratis app",
+    "otherStore": "Ook verkrijgbaar: {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

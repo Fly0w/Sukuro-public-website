@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "11,000 多张卡片，涵盖 JLPT N5 至 N1。无需注册。",
+    "cta": "免费下载应用",
+    "otherStore": "也可在 {store} 下载"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

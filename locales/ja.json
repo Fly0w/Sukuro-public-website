@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "JLPT N5からN1まで、11,000枚以上のカードを収録。会員登録は不要です。",
+    "cta": "無料アプリをダウンロード",
+    "otherStore": "{store}でも配信中です"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

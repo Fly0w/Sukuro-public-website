@@ -1,7 +1,15 @@
 <script setup lang="ts">
 const { t } = useI18n()
 const localePath = useLocalePath()
-const appConfig = useAppConfig()
+const { links } = useAppConfig().sukuro
+
+const networks = [
+  { name: 'Instagram', url: links.instagram, icon: 'lucide:instagram' },
+  { name: 'TikTok', url: links.tiktok, icon: 'lucide:video' },
+  { name: 'YouTube', url: links.youtube, icon: 'lucide:youtube' },
+  { name: 'Facebook', url: links.facebook, icon: 'lucide:facebook' },
+  { name: 'X', url: links.x, icon: 'lucide:twitter' }
+]
 </script>
 
 <template>
@@ -75,24 +83,12 @@ const appConfig = useAppConfig()
         <div>
           <p class="font-semibold mb-3 text-xs uppercase tracking-widest text-foreground">{{ t('footer.social') }}</p>
           <ul class="space-y-2.5">
-            <li>
-              <a :href="appConfig.sukuro.links.instagram" target="_blank" rel="noopener noreferrer" class="text-sm text-muted-foreground hover:text-primary transition-colors duration-150 flex items-center gap-2 group/social">
-                <Icon name="lucide:instagram" class="w-3.5 h-3.5 shrink-0 transition-transform duration-150 group-hover/social:scale-110" />
-                Instagram
+            <li v-for="network in networks" :key="network.name">
+              <a :href="network.url" target="_blank" rel="noopener noreferrer" class="text-sm text-muted-foreground hover:text-primary transition-colors duration-150 flex items-center gap-2 group/social">
+                <Icon :name="network.icon" class="w-3.5 h-3.5 shrink-0 transition-transform duration-150 group-hover/social:scale-110" />
+                {{ network.name }}
               </a>
             </li>
-            <!-- <li>
-              <a :href="appConfig.sukuro.links.x" target="_blank" rel="noopener noreferrer" class="text-sm text-muted-foreground hover:text-primary transition-colors duration-150 flex items-center gap-2 group/social">
-                <Icon name="lucide:twitter" class="w-3.5 h-3.5 shrink-0 transition-transform duration-150 group-hover/social:scale-110" />
-                X (Twitter)
-              </a>
-            </li>-->
-            <li>
-              <a :href="appConfig.sukuro.links.tiktok" target="_blank" rel="noopener noreferrer" class="text-sm text-muted-foreground hover:text-primary transition-colors duration-150 flex items-center gap-2 group/social">
-                <Icon name="lucide:video" class="w-3.5 h-3.5 shrink-0 transition-transform duration-150 group-hover/social:scale-110" />
-                TikTok
-              </a>
-            </li> 
           </ul>
         </div>
 

@@ -15,6 +15,11 @@
       "message": "O japonês é uma língua cheia de nuances, muitas vezes difícil de dominar para quem não cresceu no Japão. Entre uma gramática complexa e kanji com várias leituras, a frustração pode chegar depressa.\n\nO Sukuro muda o jogo. Graças à sua IA, o app decifra termos que dependem muito do contexto e torna o seu caminho de aprendizado mais claro e simples.\n\nEstá no trem? Na pausa para o café? Transforme cada momento livre em progresso com nossos flashcards inteligentes."
     }
   },
+  "go": {
+    "subtitle": "Mais de 11.000 cards, do JLPT N5 ao N1. Sem cadastro.",
+    "cta": "Baixar o app grátis",
+    "otherStore": "Também disponível: {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

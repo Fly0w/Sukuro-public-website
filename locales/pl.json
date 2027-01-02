@@ -15,6 +15,11 @@
       "message": "Japoński to język pełen niuansów, który często trudno opanować, jeśli nie dorastało się w Japonii. Przy złożonej gramatyce i kanji o wielu czytaniach łatwo o frustrację.\n\nSukuro to zmienia. Dzięki AI aplikacja rozszyfrowuje wyrażenia silnie zależne od kontekstu i sprawia, że twoja ścieżka nauki staje się jaśniejsza i prostsza.\n\nPodróż pociągiem? Przerwa na kawę? Zamień każdą wolną chwilę w postęp z naszymi inteligentnymi fiszkami."
     }
   },
+  "go": {
+    "subtitle": "Ponad 11 000 kart, od JLPT N5 do N1. Bez rejestracji.",
+    "cta": "Pobierz darmową aplikację",
+    "otherStore": "Dostępne też w {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

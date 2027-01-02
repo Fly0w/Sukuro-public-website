@@ -15,6 +15,11 @@
       "message": "Japanisch ist eine Sprache voller Nuancen und oft schwer zu meistern, wenn man nicht in Japan aufgewachsen ist. Zwischen komplexer Grammatik und Kanji mit mehreren Lesungen kommt schnell Frust auf.\n\nSukuro ändert das. Dank KI entschlüsselt die App stark kontextabhängige Begriffe und macht Ihren Lernweg klarer und einfacher.\n\nEine Zugfahrt? Eine Kaffeepause? Machen Sie mit unseren intelligenten Lernkarten aus jeder freien Minute einen Fortschritt."
     }
   },
+  "go": {
+    "subtitle": "Über 11.000 Karten, von JLPT N5 bis N1. Ohne Anmeldung.",
+    "cta": "Kostenlose App holen",
+    "otherStore": "Auch verfügbar: {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

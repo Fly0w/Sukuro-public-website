@@ -16,6 +16,13 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
 
+  // Pages des réseaux sociaux : aucun lien du site n'y mène, il faut donc les générer explicitement.
+  nitro: {
+    prerender: {
+      routes: ['/ig', '/tt', '/yt', '/fb', '/x'],
+    },
+  },
+
   app: {
     head: {
       charset: 'utf-8',

@@ -15,6 +15,11 @@
       "message": "Japonca ince anlam farklarıyla dolu bir dildir; Japonya'da büyümediyseniz ona hâkim olmak çoğu zaman zordur. Karmaşık dil bilgisi ve birden fazla okunuşu olan kanjiler arasında insan kolayca yılabilir.\n\nSukuro işleri değiştiriyor. Uygulama, yapay zekası sayesinde anlamı büyük ölçüde bağlama bağlı ifadeleri çözer ve öğrenme yolunuzu daha anlaşılır ve sade hale getirir.\n\nTren yolculuğunda mısınız? Kahve molasında mı? Akıllı kartlarımızla her boş anınızı ilerlemeye dönüştürün."
     }
   },
+  "go": {
+    "subtitle": "JLPT N5'ten N1'e 11.000'den fazla kart. Kayıt gerekmez.",
+    "cta": "Ücretsiz uygulamayı indir",
+    "otherStore": "Şurada da var: {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

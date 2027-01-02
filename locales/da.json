@@ -15,6 +15,11 @@
       "message": "Japansk er et sprog fuldt af nuancer, som ofte er svært at mestre, medmindre man er vokset op i Japan. Med kompleks grammatik og kanji, der kan læses på flere måder, kan frustrationen hurtigt melde sig.\n\nSukuro ændrer spillereglerne. Takket være sin AI afkoder appen udtryk, der afhænger stærkt af konteksten, og gør din vej gennem sproget klarere og enklere.\n\nSidder du i toget? Holder du kaffepause? Gør hvert ledigt øjeblik til fremskridt med vores smarte flashcards."
     }
   },
+  "go": {
+    "subtitle": "Over 11.000 kort, fra JLPT N5 til N1. Ingen tilmelding.",
+    "cta": "Hent den gratis app",
+    "otherStore": "Findes også i {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

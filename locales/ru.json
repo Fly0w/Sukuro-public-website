@@ -102,6 +102,11 @@
       }
     }
   },
+  "go": {
+    "subtitle": "Более 11 000 карточек, от JLPT N5 до N1. Без регистрации.",
+    "cta": "Скачать бесплатно",
+    "otherStore": "Также в {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {

@@ -15,6 +15,11 @@
       "message": "Bahasa Jepang adalah bahasa yang penuh nuansa, sering kali sulit dikuasai jika Anda tidak dibesarkan di Jepang. Di tengah tata bahasa yang rumit dan kanji dengan banyak cara baca, rasa frustrasi bisa cepat muncul.\n\nSukuro mengubah keadaan. Berkat AI-nya, aplikasi ini mengurai istilah yang sangat bergantung pada konteks dan membuat jalur belajar Anda lebih jelas dan sederhana.\n\nSedang naik kereta? Rehat kopi? Ubah setiap waktu luang menjadi kemajuan dengan kartu flash pintar kami."
     }
   },
+  "go": {
+    "subtitle": "Lebih dari 11.000 kartu, dari JLPT N5 hingga N1. Tanpa perlu mendaftar.",
+    "cta": "Unduh aplikasi gratis",
+    "otherStore": "Juga tersedia di {store}"
+  },
   "about": {
     "pillars": {
       "vocabulary": {
